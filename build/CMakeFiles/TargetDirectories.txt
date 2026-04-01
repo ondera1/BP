@@ -1,0 +1,7 @@
+/home/ondera1/BP/build/CMakeFiles/baseStation.dir
+/home/ondera1/BP/build/CMakeFiles/edit_cache.dir
+/home/ondera1/BP/build/CMakeFiles/rebuild_cache.dir
+/home/ondera1/BP/build/CMakeFiles/list_install_components.dir
+/home/ondera1/BP/build/CMakeFiles/install.dir
+/home/ondera1/BP/build/CMakeFiles/install/local.dir
+/home/ondera1/BP/build/CMakeFiles/install/strip.dir

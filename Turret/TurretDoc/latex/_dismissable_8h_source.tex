@@ -1,0 +1,29 @@
+\hypertarget{_dismissable_8h_source}{}\doxysection{Dismissable.\+h}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{1 \textcolor{preprocessor}{\#ifndef DISMISSABLE\_H}}
+\DoxyCodeLine{2 \textcolor{preprocessor}{\#define DISMISSABLE\_H}}
+\DoxyCodeLine{3 }
+\DoxyCodeLine{4 \textcolor{preprocessor}{\#include <mutex>}}
+\DoxyCodeLine{5 }
+\DoxyCodeLine{12 \textcolor{keyword}{class }\mbox{\hyperlink{class_dismissable}{Dismissable}} \{}
+\DoxyCodeLine{13 \textcolor{keyword}{public}:}
+\DoxyCodeLine{17     \textcolor{keyword}{explicit} \mbox{\hyperlink{class_dismissable_a8a76f68b5d5a3197a2c470d0e3422763}{Dismissable}}() : \mbox{\hyperlink{class_dismissable_a3e5a3c849bf93d6db0bde3bc1aefbbd9}{loop}}(true) \{\}}
+\DoxyCodeLine{18 }
+\DoxyCodeLine{22     \textcolor{keyword}{virtual} \textcolor{keywordtype}{void} \mbox{\hyperlink{class_dismissable_af0c07d9a4742232aa78d6af9ec8a292a}{dismiss}}() \{}
+\DoxyCodeLine{23         std::lock\_guard<std::mutex> lock(\mbox{\hyperlink{class_dismissable_ad0df5de7fcf3a99fe13ba8c4c52fe1db}{mutex}});}
+\DoxyCodeLine{24         \mbox{\hyperlink{class_dismissable_a3e5a3c849bf93d6db0bde3bc1aefbbd9}{loop}} = \textcolor{keyword}{false};}
+\DoxyCodeLine{25     \}}
+\DoxyCodeLine{26 }
+\DoxyCodeLine{32     \textcolor{keywordtype}{bool} \mbox{\hyperlink{class_dismissable_a778566bbdc8883e7df262d4bb45d0750}{shouldContinue}}()\textcolor{keyword}{ const }\{}
+\DoxyCodeLine{33         std::lock\_guard<std::mutex> lock(\mbox{\hyperlink{class_dismissable_ad0df5de7fcf3a99fe13ba8c4c52fe1db}{mutex}});}
+\DoxyCodeLine{34         \textcolor{keywordflow}{return} \mbox{\hyperlink{class_dismissable_a3e5a3c849bf93d6db0bde3bc1aefbbd9}{loop}};}
+\DoxyCodeLine{35     \}}
+\DoxyCodeLine{36 }
+\DoxyCodeLine{37     \textcolor{keywordtype}{bool} \mbox{\hyperlink{class_dismissable_a3e5a3c849bf93d6db0bde3bc1aefbbd9}{loop}}; }
+\DoxyCodeLine{38     \textcolor{keyword}{mutable} std::mutex \mbox{\hyperlink{class_dismissable_ad0df5de7fcf3a99fe13ba8c4c52fe1db}{mutex}}; }
+\DoxyCodeLine{39 \};}
+\DoxyCodeLine{40 }
+\DoxyCodeLine{41 \textcolor{preprocessor}{\#endif }\textcolor{comment}{// DISMISSABLE\_H}}
+
+\end{DoxyCode}

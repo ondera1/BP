@@ -1,0 +1,53 @@
+.TH "Observer" 3 "Sun Apr 28 2024" "Turret" \" -*- nroff -*-
+.ad l
+.nh
+.SH NAME
+Observer \- Interface for observer objects\&.  
+
+.SH SYNOPSIS
+.br
+.PP
+.PP
+\fC#include <Observer\&.h>\fP
+.PP
+Inherited by \fBCameraObserver\fP, \fBClientObserver\fP, and \fBClientObserverSH\fP\&.
+.SS "Public Member Functions"
+
+.in +1c
+.ti -1c
+.RI "virtual void \fBupdate\fP (\fBSubject\fP *subject)=0"
+.br
+.RI "Updates the observer with changes in the subject\&. "
+.in -1c
+.SS "Public Attributes"
+
+.in +1c
+.ti -1c
+.RI "int \fBid\fP"
+.br
+.RI "Unique identifier for the observer\&. "
+.in -1c
+.SH "Detailed Description"
+.PP 
+Interface for observer objects\&. 
+
+This interface defines a method for updating observers with changes in the subject\&. 
+.SH "Member Function Documentation"
+.PP 
+.SS "virtual void Observer::update (\fBSubject\fP * subject)\fC [pure virtual]\fP"
+
+.PP
+Updates the observer with changes in the subject\&. 
+.PP
+\fBParameters\fP
+.RS 4
+\fIsubject\fP Pointer to the subject object\&. 
+.RE
+.PP
+
+.PP
+Implemented in \fBCameraObserver\fP, \fBClientObserver\fP, and \fBClientObserverSH\fP\&.
+
+.SH "Author"
+.PP 
+Generated automatically by Doxygen for Turret from the source code\&.

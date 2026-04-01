@@ -1,0 +1,219 @@
+\hypertarget{class_turret}{}\doxysection{Turret Class Reference}
+\label{class_turret}\index{Turret@{Turret}}
+
+
+Class representing a turret system.  
+
+
+
+
+{\ttfamily \#include $<$Turret.\+h$>$}
+
+\doxysubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{class_turret_a41d120e3f40430e64bd05c3d73c99e8c}\label{class_turret_a41d120e3f40430e64bd05c3d73c99e8c}} 
+{\bfseries Turret} ()=default
+\begin{DoxyCompactList}\small\item\em Constructs a new \mbox{\hyperlink{class_turret}{Turret}} object. \end{DoxyCompactList}\item 
+\mbox{\Hypertarget{class_turret_af883eba712d8aa065d3095b3bc7a7572}\label{class_turret_af883eba712d8aa065d3095b3bc7a7572}} 
+void {\bfseries run} ()
+\begin{DoxyCompactList}\small\item\em Runs the turret system. \end{DoxyCompactList}\item 
+\mbox{\Hypertarget{class_turret_af16f7b89b3fcda8575f0e02407b3a932}\label{class_turret_af16f7b89b3fcda8575f0e02407b3a932}} 
+void {\bfseries go\+Idle} ()
+\begin{DoxyCompactList}\small\item\em Puts the turret system into idle state. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_turret_ad589d1742a0a260ae17f7fa28c3acce1}{set\+Client}} (std\+::unique\+\_\+ptr$<$ \mbox{\hyperlink{class_client}{Client}} $>$ client)
+\begin{DoxyCompactList}\small\item\em Sets the client of the turret system. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_turret_a699ece6a3b9a13f54e051b43284982ca}{set\+Camera}} (std\+::unique\+\_\+ptr$<$ \mbox{\hyperlink{class_camera}{Camera}} $>$ camera)
+\begin{DoxyCompactList}\small\item\em Sets the camera of the turret system. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_turret_a95978770baccdba86cac4cf67d22d547}{add\+Motor}} (std\+::unique\+\_\+ptr$<$ \mbox{\hyperlink{class_motor}{Motor}} $>$ motor)
+\begin{DoxyCompactList}\small\item\em Adds a motor to the turret system. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_turret_a5acb611da0e71c4d8f6dfa67d9a42849}{set\+Trigger}} (std\+::unique\+\_\+ptr$<$ \mbox{\hyperlink{class_trigger}{Trigger}} $>$ trigger)
+\begin{DoxyCompactList}\small\item\em Sets the trigger of the turret system. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_turret_ada8f743de214bdc3e9ff84b7007d74a4}{set\+Command\+Handler}} (std\+::unique\+\_\+ptr$<$ \mbox{\hyperlink{class_command_handler}{Command\+Handler}} $>$ cmd\+Handler)
+\begin{DoxyCompactList}\small\item\em Sets the command handler of the turret system. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_turret_ac86fc29c6e2152a6e8d53ba30b67dc84}{set\+Setting\+Handler}} (std\+::unique\+\_\+ptr$<$ \mbox{\hyperlink{class_setting_handler}{Setting\+Handler}} $>$ set\+Handler)
+\begin{DoxyCompactList}\small\item\em Sets the settings handler of the turret system. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_turret_a14ae67dea98975664712c98ae4f13f5b}{set\+Threads\+Manager}} (std\+::unique\+\_\+ptr$<$ \mbox{\hyperlink{class_threads_manager}{Threads\+Manager}} $>$ t\+Manager)
+\begin{DoxyCompactList}\small\item\em Sets the threads manager of the turret system. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_client}{Client}} $\ast$ \mbox{\hyperlink{class_turret_a1ef991dc61c87bb1fecc3ce6c2b7d0c9}{get\+Client}} ()
+\begin{DoxyCompactList}\small\item\em Gets the client of the turret system. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_camera}{Camera}} $\ast$ \mbox{\hyperlink{class_turret_af708f2e32973976613c637f8710bc999}{get\+Camera}} ()
+\begin{DoxyCompactList}\small\item\em Gets the camera of the turret system. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_command_handler}{Command\+Handler}} $\ast$ \mbox{\hyperlink{class_turret_a560779c884b627e9f3f5e44b5e17ce7f}{get\+Cmd\+Handler}} ()
+\begin{DoxyCompactList}\small\item\em Gets the command handler of the turret system. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_setting_handler}{Setting\+Handler}} $\ast$ \mbox{\hyperlink{class_turret_a21bf7b3620bbb9423e966a4044f9b899}{get\+Set\+Handler}} ()
+\begin{DoxyCompactList}\small\item\em Gets the command handler of the turret system. \end{DoxyCompactList}\item 
+\mbox{\Hypertarget{class_turret_add5c91873b2baa27a3aa7a2a4c55e58c}\label{class_turret_add5c91873b2baa27a3aa7a2a4c55e58c}} 
+{\bfseries $\sim$\+Turret} ()
+\begin{DoxyCompactList}\small\item\em Destroys the \mbox{\hyperlink{class_turret}{Turret}} object. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Class representing a turret system. 
+
+This class orchestrates the operation of a turret system, including controlling the client, camera, motors, trigger, command handler, and threads manager. 
+
+\doxysubsection{Member Function Documentation}
+\mbox{\Hypertarget{class_turret_a95978770baccdba86cac4cf67d22d547}\label{class_turret_a95978770baccdba86cac4cf67d22d547}} 
+\index{Turret@{Turret}!addMotor@{addMotor}}
+\index{addMotor@{addMotor}!Turret@{Turret}}
+\doxysubsubsection{\texorpdfstring{addMotor()}{addMotor()}}
+{\footnotesize\ttfamily void Turret\+::add\+Motor (\begin{DoxyParamCaption}\item[{std\+::unique\+\_\+ptr$<$ \mbox{\hyperlink{class_motor}{Motor}} $>$}]{motor }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Adds a motor to the turret system. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em motor} & Pointer to the motor object to be added. \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{class_turret_af708f2e32973976613c637f8710bc999}\label{class_turret_af708f2e32973976613c637f8710bc999}} 
+\index{Turret@{Turret}!getCamera@{getCamera}}
+\index{getCamera@{getCamera}!Turret@{Turret}}
+\doxysubsubsection{\texorpdfstring{getCamera()}{getCamera()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{class_camera}{Camera}} $\ast$ Turret\+::get\+Camera (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Gets the camera of the turret system. 
+
+\begin{DoxyReturn}{Returns}
+Pointer to the camera object. 
+\end{DoxyReturn}
+\mbox{\Hypertarget{class_turret_a1ef991dc61c87bb1fecc3ce6c2b7d0c9}\label{class_turret_a1ef991dc61c87bb1fecc3ce6c2b7d0c9}} 
+\index{Turret@{Turret}!getClient@{getClient}}
+\index{getClient@{getClient}!Turret@{Turret}}
+\doxysubsubsection{\texorpdfstring{getClient()}{getClient()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{class_client}{Client}} $\ast$ Turret\+::get\+Client (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Gets the client of the turret system. 
+
+\begin{DoxyReturn}{Returns}
+Pointer to the client object. 
+\end{DoxyReturn}
+\mbox{\Hypertarget{class_turret_a560779c884b627e9f3f5e44b5e17ce7f}\label{class_turret_a560779c884b627e9f3f5e44b5e17ce7f}} 
+\index{Turret@{Turret}!getCmdHandler@{getCmdHandler}}
+\index{getCmdHandler@{getCmdHandler}!Turret@{Turret}}
+\doxysubsubsection{\texorpdfstring{getCmdHandler()}{getCmdHandler()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{class_command_handler}{Command\+Handler}} $\ast$ Turret\+::get\+Cmd\+Handler (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Gets the command handler of the turret system. 
+
+\begin{DoxyReturn}{Returns}
+Pointer to the command handler object. 
+\end{DoxyReturn}
+\mbox{\Hypertarget{class_turret_a21bf7b3620bbb9423e966a4044f9b899}\label{class_turret_a21bf7b3620bbb9423e966a4044f9b899}} 
+\index{Turret@{Turret}!getSetHandler@{getSetHandler}}
+\index{getSetHandler@{getSetHandler}!Turret@{Turret}}
+\doxysubsubsection{\texorpdfstring{getSetHandler()}{getSetHandler()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{class_setting_handler}{Setting\+Handler}} $\ast$ Turret\+::get\+Set\+Handler (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Gets the command handler of the turret system. 
+
+\begin{DoxyReturn}{Returns}
+Pointer to the command handler object. 
+\end{DoxyReturn}
+\mbox{\Hypertarget{class_turret_a699ece6a3b9a13f54e051b43284982ca}\label{class_turret_a699ece6a3b9a13f54e051b43284982ca}} 
+\index{Turret@{Turret}!setCamera@{setCamera}}
+\index{setCamera@{setCamera}!Turret@{Turret}}
+\doxysubsubsection{\texorpdfstring{setCamera()}{setCamera()}}
+{\footnotesize\ttfamily void Turret\+::set\+Camera (\begin{DoxyParamCaption}\item[{std\+::unique\+\_\+ptr$<$ \mbox{\hyperlink{class_camera}{Camera}} $>$}]{camera }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Sets the camera of the turret system. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em camera} & Pointer to the camera object. \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{class_turret_ad589d1742a0a260ae17f7fa28c3acce1}\label{class_turret_ad589d1742a0a260ae17f7fa28c3acce1}} 
+\index{Turret@{Turret}!setClient@{setClient}}
+\index{setClient@{setClient}!Turret@{Turret}}
+\doxysubsubsection{\texorpdfstring{setClient()}{setClient()}}
+{\footnotesize\ttfamily void Turret\+::set\+Client (\begin{DoxyParamCaption}\item[{std\+::unique\+\_\+ptr$<$ \mbox{\hyperlink{class_client}{Client}} $>$}]{client }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Sets the client of the turret system. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em client} & Pointer to the client object. \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{class_turret_ada8f743de214bdc3e9ff84b7007d74a4}\label{class_turret_ada8f743de214bdc3e9ff84b7007d74a4}} 
+\index{Turret@{Turret}!setCommandHandler@{setCommandHandler}}
+\index{setCommandHandler@{setCommandHandler}!Turret@{Turret}}
+\doxysubsubsection{\texorpdfstring{setCommandHandler()}{setCommandHandler()}}
+{\footnotesize\ttfamily void Turret\+::set\+Command\+Handler (\begin{DoxyParamCaption}\item[{std\+::unique\+\_\+ptr$<$ \mbox{\hyperlink{class_command_handler}{Command\+Handler}} $>$}]{cmd\+Handler }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Sets the command handler of the turret system. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em cmd\+Handler} & Pointer to the command handler object. \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{class_turret_ac86fc29c6e2152a6e8d53ba30b67dc84}\label{class_turret_ac86fc29c6e2152a6e8d53ba30b67dc84}} 
+\index{Turret@{Turret}!setSettingHandler@{setSettingHandler}}
+\index{setSettingHandler@{setSettingHandler}!Turret@{Turret}}
+\doxysubsubsection{\texorpdfstring{setSettingHandler()}{setSettingHandler()}}
+{\footnotesize\ttfamily void Turret\+::set\+Setting\+Handler (\begin{DoxyParamCaption}\item[{std\+::unique\+\_\+ptr$<$ \mbox{\hyperlink{class_setting_handler}{Setting\+Handler}} $>$}]{set\+Handler }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Sets the settings handler of the turret system. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em cmd\+Handler} & Pointer to the command handler object. \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{class_turret_a14ae67dea98975664712c98ae4f13f5b}\label{class_turret_a14ae67dea98975664712c98ae4f13f5b}} 
+\index{Turret@{Turret}!setThreadsManager@{setThreadsManager}}
+\index{setThreadsManager@{setThreadsManager}!Turret@{Turret}}
+\doxysubsubsection{\texorpdfstring{setThreadsManager()}{setThreadsManager()}}
+{\footnotesize\ttfamily void Turret\+::set\+Threads\+Manager (\begin{DoxyParamCaption}\item[{std\+::unique\+\_\+ptr$<$ \mbox{\hyperlink{class_threads_manager}{Threads\+Manager}} $>$}]{t\+Manager }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Sets the threads manager of the turret system. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em t\+Manager} & Pointer to the threads manager object. \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{class_turret_a5acb611da0e71c4d8f6dfa67d9a42849}\label{class_turret_a5acb611da0e71c4d8f6dfa67d9a42849}} 
+\index{Turret@{Turret}!setTrigger@{setTrigger}}
+\index{setTrigger@{setTrigger}!Turret@{Turret}}
+\doxysubsubsection{\texorpdfstring{setTrigger()}{setTrigger()}}
+{\footnotesize\ttfamily void Turret\+::set\+Trigger (\begin{DoxyParamCaption}\item[{std\+::unique\+\_\+ptr$<$ \mbox{\hyperlink{class_trigger}{Trigger}} $>$}]{trigger }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Sets the trigger of the turret system. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em trigger} & Pointer to the trigger object. \\
+\hline
+\end{DoxyParams}
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+Turret.\+h\item 
+Turret.\+cpp\end{DoxyCompactItemize}

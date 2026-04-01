@@ -1,0 +1,79 @@
+.TH "Motor" 3 "Sun Apr 28 2024" "Turret" \" -*- nroff -*-
+.ad l
+.nh
+.SH NAME
+Motor \- Abstract class representing a motor\&.  
+
+.SH SYNOPSIS
+.br
+.PP
+.PP
+\fC#include <Motor\&.h>\fP
+.PP
+Inherits \fBDismissable\fP\&.
+.PP
+Inherited by \fBServo\fP, and \fBStepper\fP\&.
+.SS "Public Member Functions"
+
+.in +1c
+.ti -1c
+.RI "virtual void \fBmove_cw\fP ()=0"
+.br
+.RI "Moves the motor clockwise\&. "
+.ti -1c
+.RI "virtual void \fBmove_ccw\fP ()=0"
+.br
+.RI "Moves the motor counter-clockwise\&. "
+.ti -1c
+.RI "virtual void \fBset_sensitivity\fP (int sensitivity)=0"
+.br
+.RI "Sets the sensitivity of the motor\&. "
+.ti -1c
+.RI "virtual \fB~Motor\fP ()"
+.br
+.RI "Virtual destructor for \fBMotor\fP class\&. "
+.in -1c
+.SS "Public Attributes"
+
+.in +1c
+.ti -1c
+.RI "int \fBmotorType\fP"
+.br
+.RI "Type of the motor (\fBServo\fP or \fBStepper\fP)\&. "
+.in -1c
+.SH "Detailed Description"
+.PP 
+Abstract class representing a motor\&. 
+
+This class defines common interface for motor operations\&. Subclasses must implement specific movement and sensitivity adjustment methods\&. 
+.SH "Member Function Documentation"
+.PP 
+.SS "virtual void Motor::move_ccw ()\fC [pure virtual]\fP"
+
+.PP
+Moves the motor counter-clockwise\&. 
+.PP
+Implemented in \fBServo\fP, and \fBStepper\fP\&.
+.SS "virtual void Motor::move_cw ()\fC [pure virtual]\fP"
+
+.PP
+Moves the motor clockwise\&. 
+.PP
+Implemented in \fBServo\fP, and \fBStepper\fP\&.
+.SS "virtual void Motor::set_sensitivity (int sensitivity)\fC [pure virtual]\fP"
+
+.PP
+Sets the sensitivity of the motor\&. 
+.PP
+\fBParameters\fP
+.RS 4
+\fIsensitivity\fP The sensitivity value to be set\&. 
+.RE
+.PP
+
+.PP
+Implemented in \fBServo\fP, and \fBStepper\fP\&.
+
+.SH "Author"
+.PP 
+Generated automatically by Doxygen for Turret from the source code\&.

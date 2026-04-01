@@ -1,0 +1,52 @@
+\hypertarget{_client_8h_source}{}\doxysection{Client.\+h}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{1 \textcolor{preprocessor}{\#ifndef CLIENT\_H}}
+\DoxyCodeLine{2 \textcolor{preprocessor}{\#define CLIENT\_H}}
+\DoxyCodeLine{3 }
+\DoxyCodeLine{4 \textcolor{preprocessor}{\#include <iostream>}}
+\DoxyCodeLine{5 \textcolor{preprocessor}{\#include <vector>}}
+\DoxyCodeLine{6 \textcolor{preprocessor}{\#include <cstring>}}
+\DoxyCodeLine{7 \textcolor{preprocessor}{\#include <arpa/inet.h>}}
+\DoxyCodeLine{8 \textcolor{preprocessor}{\#include <unistd.h>}}
+\DoxyCodeLine{9 \textcolor{preprocessor}{\#include <fcntl.h>}}
+\DoxyCodeLine{10 }
+\DoxyCodeLine{11 \textcolor{preprocessor}{\#include "{}Subject.h"{}}}
+\DoxyCodeLine{12 \textcolor{preprocessor}{\#include "{}Dismissable.h"{}}}
+\DoxyCodeLine{13 \textcolor{preprocessor}{\#include "{}Config.h"{}}}
+\DoxyCodeLine{14 }
+\DoxyCodeLine{20 \textcolor{keyword}{class }\mbox{\hyperlink{class_client}{Client}} : \textcolor{keyword}{public} \mbox{\hyperlink{class_subject}{Subject}}, \textcolor{keyword}{public} \mbox{\hyperlink{class_dismissable}{Dismissable}} \{}
+\DoxyCodeLine{21 \textcolor{keyword}{public}:}
+\DoxyCodeLine{22     \textcolor{comment}{// CONSTRUCTOR}}
+\DoxyCodeLine{26 \textcolor{comment}{}    \mbox{\hyperlink{class_client_ae51af7aa6b8f591496a8f6a4a87a14bf}{Client}}();}
+\DoxyCodeLine{27 }
+\DoxyCodeLine{28     \textcolor{keywordtype}{void} createSocket(\textcolor{keywordtype}{int} port);}
+\DoxyCodeLine{29 }
+\DoxyCodeLine{35     \textcolor{keywordtype}{void} \mbox{\hyperlink{class_client_a295ad322b3058176ab66a39ba0362233}{createServerAddress}}(\textcolor{keywordtype}{int} port);}
+\DoxyCodeLine{36 }
+\DoxyCodeLine{37     \textcolor{comment}{// METHODS}}
+\DoxyCodeLine{45 \textcolor{comment}{}    \textcolor{keywordtype}{size\_t} \mbox{\hyperlink{class_client_ab766fd85c3b8ba1987e94fdb622a71f2}{sendData}}(\textcolor{keyword}{const} \textcolor{keywordtype}{char}* data, \textcolor{keywordtype}{int} socketIndex);}
+\DoxyCodeLine{46 }
+\DoxyCodeLine{54     \textcolor{keywordtype}{size\_t} \mbox{\hyperlink{class_client_ab766fd85c3b8ba1987e94fdb622a71f2}{sendData}}(std::vector<char> data, \textcolor{keywordtype}{int} socketIndex);}
+\DoxyCodeLine{55 }
+\DoxyCodeLine{62     \textcolor{keywordtype}{void}* \mbox{\hyperlink{class_client_a8f7364c121c2922dab42aac2f4960054}{receiveData}}(\textcolor{keywordtype}{int} addressIndex);}
+\DoxyCodeLine{63 }
+\DoxyCodeLine{70     \textcolor{keyword}{static} \textcolor{keywordtype}{void}* \mbox{\hyperlink{class_client_a09876eeeb6d6b5919974e6871cd626cd}{receiveDataStatic}}(\textcolor{keywordtype}{void}* context);}
+\DoxyCodeLine{71 }
+\DoxyCodeLine{72     \textcolor{comment}{// DESTRUCTOR}}
+\DoxyCodeLine{76 \textcolor{comment}{}    \mbox{\hyperlink{class_client_a840e519ca781888cbd54181572ebe3a7}{\string~Client}}();}
+\DoxyCodeLine{77 }
+\DoxyCodeLine{78     \textcolor{comment}{// GETTERS}}
+\DoxyCodeLine{79     std::vector<char> getComBuffer() \{ \textcolor{keywordflow}{return} this-\/>com\_buffer; \}}
+\DoxyCodeLine{80     std::string getSetBuffer() \{ \textcolor{keywordflow}{return} this-\/>set\_buffer; \}}
+\DoxyCodeLine{81 }
+\DoxyCodeLine{82 \textcolor{keyword}{private}:}
+\DoxyCodeLine{83     std::vector<int> sockets; }
+\DoxyCodeLine{84     std::vector<char> com\_buffer; }
+\DoxyCodeLine{85     std::string set\_buffer; }
+\DoxyCodeLine{86     std::vector<struct sockaddr\_in> server\_addresses; }
+\DoxyCodeLine{87 \};}
+\DoxyCodeLine{88 }
+\DoxyCodeLine{89 \textcolor{preprocessor}{\#endif }\textcolor{comment}{// CLIENT\_H}}
+
+\end{DoxyCode}

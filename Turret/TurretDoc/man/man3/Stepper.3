@@ -1,0 +1,105 @@
+.TH "Stepper" 3 "Sun Apr 28 2024" "Turret" \" -*- nroff -*-
+.ad l
+.nh
+.SH NAME
+Stepper \- Class representing a stepper motor\&.  
+
+.SH SYNOPSIS
+.br
+.PP
+.PP
+\fC#include <Stepper\&.h>\fP
+.PP
+Inherits \fBMotor\fP\&.
+.SS "Public Member Functions"
+
+.in +1c
+.ti -1c
+.RI "\fBStepper\fP ()"
+.br
+.RI "Constructs a new \fBStepper\fP object\&. "
+.ti -1c
+.RI "void * \fBmove_handler\fP ()"
+.br
+.ti -1c
+.RI "void \fBmove_cw\fP () override"
+.br
+.RI "Moves the stepper motor clockwise\&. "
+.ti -1c
+.RI "void \fBmove_ccw\fP () override"
+.br
+.RI "Moves the stepper motor counter-clockwise\&. "
+.ti -1c
+.RI "void \fBstop\fP ()"
+.br
+.RI "Stops the stepper motor\&. "
+.ti -1c
+.RI "void \fBset_sensitivity\fP (int sensitivity) override"
+.br
+.RI "Sets the sensitivity of the stepper motor\&. "
+.ti -1c
+.RI "\fB~Stepper\fP () override"
+.br
+.RI "Destroys the \fBStepper\fP object\&. "
+.in -1c
+.SS "Static Public Member Functions"
+
+.in +1c
+.ti -1c
+.RI "static void * \fBmove_handlerStatic\fP (void *context)"
+.br
+.RI "Static method for handling stepper movement (to be used with threads)\&. "
+.in -1c
+.SS "Additional Inherited Members"
+.SH "Detailed Description"
+.PP 
+Class representing a stepper motor\&. 
+
+This class inherits from the \fBMotor\fP class and provides functionality to control a stepper motor, including movement and sensitivity adjustment\&. 
+.SH "Member Function Documentation"
+.PP 
+.SS "void Stepper::move_ccw ()\fC [override]\fP, \fC [virtual]\fP"
+
+.PP
+Moves the stepper motor counter-clockwise\&. 
+.PP
+Implements \fBMotor\fP\&.
+.SS "void Stepper::move_cw ()\fC [override]\fP, \fC [virtual]\fP"
+
+.PP
+Moves the stepper motor clockwise\&. 
+.PP
+Implements \fBMotor\fP\&.
+.SS "void * Stepper::move_handlerStatic (void * context)\fC [static]\fP"
+
+.PP
+Static method for handling stepper movement (to be used with threads)\&. 
+.PP
+\fBParameters\fP
+.RS 4
+\fIcontext\fP A pointer to the \fBStepper\fP object\&. 
+.RE
+.PP
+\fBReturns\fP
+.RS 4
+A pointer to void\&. 
+.RE
+.PP
+
+.SS "void Stepper::set_sensitivity (int sensitivity)\fC [inline]\fP, \fC [override]\fP, \fC [virtual]\fP"
+
+.PP
+Sets the sensitivity of the stepper motor\&. 
+.PP
+\fBParameters\fP
+.RS 4
+\fIsensitivity\fP The sensitivity value to be set\&. 
+.RE
+.PP
+
+.PP
+Implements \fBMotor\fP\&.
+
+.SH "Author"
+.PP 
+Generated automatically by Doxygen for Turret from the source code\&.

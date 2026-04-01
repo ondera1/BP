@@ -1,0 +1,67 @@
+[
+{
+  "directory": "/home/ondera1/BP/build",
+  "command": "/usr/bin/g++ -isystem /usr/include/opencv4 -g -std=gnu++20 -o CMakeFiles/baseStation.dir/BaseStation.cpp.o -c /home/ondera1/BP/TurretBaseStation/BaseStation.cpp",
+  "file": "/home/ondera1/BP/TurretBaseStation/BaseStation.cpp"
+},
+{
+  "directory": "/home/ondera1/BP/build",
+  "command": "/usr/bin/g++ -isystem /usr/include/opencv4 -g -std=gnu++20 -o CMakeFiles/baseStation.dir/BaseStationBuilder.cpp.o -c /home/ondera1/BP/TurretBaseStation/BaseStationBuilder.cpp",
+  "file": "/home/ondera1/BP/TurretBaseStation/BaseStationBuilder.cpp"
+},
+{
+  "directory": "/home/ondera1/BP/build",
+  "command": "/usr/bin/g++ -isystem /usr/include/opencv4 -g -std=gnu++20 -o CMakeFiles/baseStation.dir/Director.cpp.o -c /home/ondera1/BP/TurretBaseStation/Director.cpp",
+  "file": "/home/ondera1/BP/TurretBaseStation/Director.cpp"
+},
+{
+  "directory": "/home/ondera1/BP/build",
+  "command": "/usr/bin/g++ -isystem /usr/include/opencv4 -g -std=gnu++20 -o CMakeFiles/baseStation.dir/Display.cpp.o -c /home/ondera1/BP/TurretBaseStation/Display.cpp",
+  "file": "/home/ondera1/BP/TurretBaseStation/Display.cpp"
+},
+{
+  "directory": "/home/ondera1/BP/build",
+  "command": "/usr/bin/g++ -isystem /usr/include/opencv4 -g -std=gnu++20 -o CMakeFiles/baseStation.dir/Include/ABE_ADCPi.cpp.o -c /home/ondera1/BP/TurretBaseStation/Include/ABE_ADCPi.cpp",
+  "file": "/home/ondera1/BP/TurretBaseStation/Include/ABE_ADCPi.cpp"
+},
+{
+  "directory": "/home/ondera1/BP/build",
+  "command": "/usr/bin/g++ -isystem /usr/include/opencv4 -g -std=gnu++20 -o CMakeFiles/baseStation.dir/Joystick.cpp.o -c /home/ondera1/BP/TurretBaseStation/Joystick.cpp",
+  "file": "/home/ondera1/BP/TurretBaseStation/Joystick.cpp"
+},
+{
+  "directory": "/home/ondera1/BP/build",
+  "command": "/usr/bin/g++ -isystem /usr/include/opencv4 -g -std=gnu++20 -o CMakeFiles/baseStation.dir/JoystickObserver.cpp.o -c /home/ondera1/BP/TurretBaseStation/JoystickObserver.cpp",
+  "file": "/home/ondera1/BP/TurretBaseStation/JoystickObserver.cpp"
+},
+{
+  "directory": "/home/ondera1/BP/build",
+  "command": "/usr/bin/g++ -isystem /usr/include/opencv4 -g -std=gnu++20 -o CMakeFiles/baseStation.dir/Server.cpp.o -c /home/ondera1/BP/TurretBaseStation/Server.cpp",
+  "file": "/home/ondera1/BP/TurretBaseStation/Server.cpp"
+},
+{
+  "directory": "/home/ondera1/BP/build",
+  "command": "/usr/bin/g++ -isystem /usr/include/opencv4 -g -std=gnu++20 -o CMakeFiles/baseStation.dir/ServerObserver.cpp.o -c /home/ondera1/BP/TurretBaseStation/ServerObserver.cpp",
+  "file": "/home/ondera1/BP/TurretBaseStation/ServerObserver.cpp"
+},
+{
+  "directory": "/home/ondera1/BP/build",
+  "command": "/usr/bin/g++ -isystem /usr/include/opencv4 -g -std=gnu++20 -o CMakeFiles/baseStation.dir/Subject.cpp.o -c /home/ondera1/BP/TurretBaseStation/Subject.cpp",
+  "file": "/home/ondera1/BP/TurretBaseStation/Subject.cpp"
+},
+{
+  "directory": "/home/ondera1/BP/build",
+  "command": "/usr/bin/g++ -isystem /usr/include/opencv4 -g -std=gnu++20 -o CMakeFiles/baseStation.dir/ThreadsManager.cpp.o -c /home/ondera1/BP/TurretBaseStation/ThreadsManager.cpp",
+  "file": "/home/ondera1/BP/TurretBaseStation/ThreadsManager.cpp"
+},
+{
+  "directory": "/home/ondera1/BP/build",
+  "command": "/usr/bin/g++ -isystem /usr/include/opencv4 -g -std=gnu++20 -o CMakeFiles/baseStation.dir/Utilities.cpp.o -c /home/ondera1/BP/TurretBaseStation/Utilities.cpp",
+  "file": "/home/ondera1/BP/TurretBaseStation/Utilities.cpp"
+},
+{
+  "directory": "/home/ondera1/BP/build",
+  "command": "/usr/bin/g++ -isystem /usr/include/opencv4 -g -std=gnu++20 -o CMakeFiles/baseStation.dir/main.cpp.o -c /home/ondera1/BP/TurretBaseStation/main.cpp",
+  "file": "/home/ondera1/BP/TurretBaseStation/main.cpp"
+}
+]

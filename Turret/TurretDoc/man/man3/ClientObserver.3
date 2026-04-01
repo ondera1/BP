@@ -1,0 +1,63 @@
+.TH "ClientObserver" 3 "Sun Apr 28 2024" "Turret" \" -*- nroff -*-
+.ad l
+.nh
+.SH NAME
+ClientObserver \- Class representing an observer for the \fBClient\fP class\&.  
+
+.SH SYNOPSIS
+.br
+.PP
+.PP
+\fC#include <ClientObserver\&.h>\fP
+.PP
+Inherits \fBObserver\fP\&.
+.SS "Public Member Functions"
+
+.in +1c
+.ti -1c
+.RI "\fBClientObserver\fP (\fBCommandHandler\fP *ch)"
+.br
+.RI "Constructs a new \fBClientObserver\fP object\&. "
+.ti -1c
+.RI "void \fBupdate\fP (\fBSubject\fP *subject) override"
+.br
+.RI "Updates the observer with information from the subject\&. "
+.in -1c
+.SS "Additional Inherited Members"
+.SH "Detailed Description"
+.PP 
+Class representing an observer for the \fBClient\fP class\&. 
+
+This class implements the \fBObserver\fP interface and acts as an observer for changes in the \fBClient\fP class\&. It is responsible for updating the associated \fBCommandHandler\fP with information obtained from the client\&. 
+.SH "Constructor & Destructor Documentation"
+.PP 
+.SS "ClientObserver::ClientObserver (\fBCommandHandler\fP * ch)\fC [inline]\fP"
+
+.PP
+Constructs a new \fBClientObserver\fP object\&. 
+.PP
+\fBParameters\fP
+.RS 4
+\fIch\fP Pointer to the associated \fBCommandHandler\fP\&. 
+.RE
+.PP
+
+.SH "Member Function Documentation"
+.PP 
+.SS "void ClientObserver::update (\fBSubject\fP * subject)\fC [override]\fP, \fC [virtual]\fP"
+
+.PP
+Updates the observer with information from the subject\&. 
+.PP
+\fBParameters\fP
+.RS 4
+\fIsubject\fP Pointer to the subject being observed\&. 
+.RE
+.PP
+
+.PP
+Implements \fBObserver\fP\&.
+
+.SH "Author"
+.PP 
+Generated automatically by Doxygen for Turret from the source code\&.

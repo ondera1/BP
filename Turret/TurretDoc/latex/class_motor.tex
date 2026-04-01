@@ -1,0 +1,95 @@
+\hypertarget{class_motor}{}\doxysection{Motor Class Reference}
+\label{class_motor}\index{Motor@{Motor}}
+
+
+Abstract class representing a motor.  
+
+
+
+
+{\ttfamily \#include $<$Motor.\+h$>$}
+
+Inheritance diagram for Motor\+:\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[height=3.000000cm]{class_motor}
+\end{center}
+\end{figure}
+\doxysubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+virtual void \mbox{\hyperlink{class_motor_a86395caddf79893ca3597f1ba8fb7f2e}{move\+\_\+cw}} ()=0
+\begin{DoxyCompactList}\small\item\em Moves the motor clockwise. \end{DoxyCompactList}\item 
+virtual void \mbox{\hyperlink{class_motor_a4c45dc991b1799a90a7b7ce2de9629d7}{move\+\_\+ccw}} ()=0
+\begin{DoxyCompactList}\small\item\em Moves the motor counter-\/clockwise. \end{DoxyCompactList}\item 
+virtual void \mbox{\hyperlink{class_motor_ae25cd74ba4ecc325bcd39b6a3e3e709f}{set\+\_\+sensitivity}} (int sensitivity)=0
+\begin{DoxyCompactList}\small\item\em Sets the sensitivity of the motor. \end{DoxyCompactList}\item 
+\mbox{\Hypertarget{class_motor_a3135cf1bc9a3c68e1db0214c00a2b50f}\label{class_motor_a3135cf1bc9a3c68e1db0214c00a2b50f}} 
+virtual {\bfseries $\sim$\+Motor} ()
+\begin{DoxyCompactList}\small\item\em Virtual destructor for \mbox{\hyperlink{class_motor}{Motor}} class. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Public Attributes}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{class_motor_a023a4bd534083f87becaef565b8415c7}\label{class_motor_a023a4bd534083f87becaef565b8415c7}} 
+int {\bfseries motor\+Type}
+\begin{DoxyCompactList}\small\item\em Type of the motor (\mbox{\hyperlink{class_servo}{Servo}} or \mbox{\hyperlink{class_stepper}{Stepper}}). \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Abstract class representing a motor. 
+
+This class defines common interface for motor operations. Subclasses must implement specific movement and sensitivity adjustment methods. 
+
+\doxysubsection{Member Function Documentation}
+\mbox{\Hypertarget{class_motor_a4c45dc991b1799a90a7b7ce2de9629d7}\label{class_motor_a4c45dc991b1799a90a7b7ce2de9629d7}} 
+\index{Motor@{Motor}!move\_ccw@{move\_ccw}}
+\index{move\_ccw@{move\_ccw}!Motor@{Motor}}
+\doxysubsubsection{\texorpdfstring{move\_ccw()}{move\_ccw()}}
+{\footnotesize\ttfamily virtual void Motor\+::move\+\_\+ccw (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+
+
+Moves the motor counter-\/clockwise. 
+
+
+
+Implemented in \mbox{\hyperlink{class_servo_ae46316bd214e9d0ce1a6e6e0e0dfddf4}{Servo}}, and \mbox{\hyperlink{class_stepper_a64887bf33b0724cd841a9d969098f432}{Stepper}}.
+
+\mbox{\Hypertarget{class_motor_a86395caddf79893ca3597f1ba8fb7f2e}\label{class_motor_a86395caddf79893ca3597f1ba8fb7f2e}} 
+\index{Motor@{Motor}!move\_cw@{move\_cw}}
+\index{move\_cw@{move\_cw}!Motor@{Motor}}
+\doxysubsubsection{\texorpdfstring{move\_cw()}{move\_cw()}}
+{\footnotesize\ttfamily virtual void Motor\+::move\+\_\+cw (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+
+
+Moves the motor clockwise. 
+
+
+
+Implemented in \mbox{\hyperlink{class_servo_a0c723ba16444c90137e322f338382b92}{Servo}}, and \mbox{\hyperlink{class_stepper_a7d048db78e20e9892c804658f6c46309}{Stepper}}.
+
+\mbox{\Hypertarget{class_motor_ae25cd74ba4ecc325bcd39b6a3e3e709f}\label{class_motor_ae25cd74ba4ecc325bcd39b6a3e3e709f}} 
+\index{Motor@{Motor}!set\_sensitivity@{set\_sensitivity}}
+\index{set\_sensitivity@{set\_sensitivity}!Motor@{Motor}}
+\doxysubsubsection{\texorpdfstring{set\_sensitivity()}{set\_sensitivity()}}
+{\footnotesize\ttfamily virtual void Motor\+::set\+\_\+sensitivity (\begin{DoxyParamCaption}\item[{int}]{sensitivity }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+
+
+Sets the sensitivity of the motor. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em sensitivity} & The sensitivity value to be set. \\
+\hline
+\end{DoxyParams}
+
+
+Implemented in \mbox{\hyperlink{class_servo_ae99bd55a6d4a811361b1aa301f7a9199}{Servo}}, and \mbox{\hyperlink{class_stepper_ae222bb9ec7f6fe59fa9f230208d67f58}{Stepper}}.
+
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+Motor.\+h\end{DoxyCompactItemize}

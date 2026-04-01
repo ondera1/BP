@@ -1,0 +1,170 @@
+\hypertarget{class_servo}{}\doxysection{Servo Class Reference}
+\label{class_servo}\index{Servo@{Servo}}
+
+
+Class representing a servo motor.  
+
+
+
+
+{\ttfamily \#include $<$Servo.\+h$>$}
+
+Inheritance diagram for Servo\+:\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[height=3.000000cm]{class_servo}
+\end{center}
+\end{figure}
+\doxysubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{class_servo_a70b2b17657cf258cdcb57503bcf62cd2}\label{class_servo_a70b2b17657cf258cdcb57503bcf62cd2}} 
+{\bfseries Servo} ()
+\begin{DoxyCompactList}\small\item\em Constructs a new \mbox{\hyperlink{class_servo}{Servo}} object. \end{DoxyCompactList}\item 
+\mbox{\Hypertarget{class_servo_a4dd8c2263a175e817cf878e40a3754db}\label{class_servo_a4dd8c2263a175e817cf878e40a3754db}} 
+void $\ast$ {\bfseries move\+\_\+handler} ()
+\item 
+void \mbox{\hyperlink{class_servo_a0c723ba16444c90137e322f338382b92}{move\+\_\+cw}} () override
+\begin{DoxyCompactList}\small\item\em Moves the servo motor clockwise. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_servo_ae46316bd214e9d0ce1a6e6e0e0dfddf4}{move\+\_\+ccw}} () override
+\begin{DoxyCompactList}\small\item\em Moves the servo motor counter-\/clockwise. \end{DoxyCompactList}\item 
+\mbox{\Hypertarget{class_servo_a5488c84e54eeccd4bd7d481fdc961719}\label{class_servo_a5488c84e54eeccd4bd7d481fdc961719}} 
+void {\bfseries reset} ()
+\begin{DoxyCompactList}\small\item\em Resets the servo motor to its initial state. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_servo_af5ec79884a66db475de9bc864e9f6100}{set\+\_\+pulse\+Width}} (int pulse\+Width)
+\begin{DoxyCompactList}\small\item\em Sets the pulse width of the servo motor. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_servo_ae99bd55a6d4a811361b1aa301f7a9199}{set\+\_\+sensitivity}} (int sensitivity) override
+\begin{DoxyCompactList}\small\item\em Sets the sensitivity of the servo motor. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{class_servo_a8cf1f4cf918497afeec5aa77035a654a}{get\+\_\+pulse\+Width}} ()
+\begin{DoxyCompactList}\small\item\em Gets the pulse width of the servo motor. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{class_servo_afb3bc677d1d5f4310369acb79a6d50c8}{get\+\_\+sensitivity}} ()
+\begin{DoxyCompactList}\small\item\em Gets the sensitivity of the servo motor. \end{DoxyCompactList}\item 
+\mbox{\Hypertarget{class_servo_af35d51d683c1bc48d0ecc9643c62bb04}\label{class_servo_af35d51d683c1bc48d0ecc9643c62bb04}} 
+{\bfseries $\sim$\+Servo} () override
+\begin{DoxyCompactList}\small\item\em Destroys the \mbox{\hyperlink{class_servo}{Servo}} object. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Static Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+static void $\ast$ \mbox{\hyperlink{class_servo_ac8038ef5a39881476cdc2deed63a27d2}{move\+\_\+handler\+Static}} (void $\ast$context)
+\begin{DoxyCompactList}\small\item\em Static method for handling servo movement (to be used with threads). \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Additional Inherited Members}
+
+
+\doxysubsection{Detailed Description}
+Class representing a servo motor. 
+
+This class inherits from the \mbox{\hyperlink{class_motor}{Motor}} class and provides functionality to control a servo motor, including movement and sensitivity adjustment. 
+
+\doxysubsection{Member Function Documentation}
+\mbox{\Hypertarget{class_servo_a8cf1f4cf918497afeec5aa77035a654a}\label{class_servo_a8cf1f4cf918497afeec5aa77035a654a}} 
+\index{Servo@{Servo}!get\_pulseWidth@{get\_pulseWidth}}
+\index{get\_pulseWidth@{get\_pulseWidth}!Servo@{Servo}}
+\doxysubsubsection{\texorpdfstring{get\_pulseWidth()}{get\_pulseWidth()}}
+{\footnotesize\ttfamily int Servo\+::get\+\_\+pulse\+Width (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Gets the pulse width of the servo motor. 
+
+\begin{DoxyReturn}{Returns}
+The pulse width of the servo motor. 
+\end{DoxyReturn}
+\mbox{\Hypertarget{class_servo_afb3bc677d1d5f4310369acb79a6d50c8}\label{class_servo_afb3bc677d1d5f4310369acb79a6d50c8}} 
+\index{Servo@{Servo}!get\_sensitivity@{get\_sensitivity}}
+\index{get\_sensitivity@{get\_sensitivity}!Servo@{Servo}}
+\doxysubsubsection{\texorpdfstring{get\_sensitivity()}{get\_sensitivity()}}
+{\footnotesize\ttfamily int Servo\+::get\+\_\+sensitivity (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Gets the sensitivity of the servo motor. 
+
+\begin{DoxyReturn}{Returns}
+The sensitivity of the servo motor. 
+\end{DoxyReturn}
+\mbox{\Hypertarget{class_servo_ae46316bd214e9d0ce1a6e6e0e0dfddf4}\label{class_servo_ae46316bd214e9d0ce1a6e6e0e0dfddf4}} 
+\index{Servo@{Servo}!move\_ccw@{move\_ccw}}
+\index{move\_ccw@{move\_ccw}!Servo@{Servo}}
+\doxysubsubsection{\texorpdfstring{move\_ccw()}{move\_ccw()}}
+{\footnotesize\ttfamily void Servo\+::move\+\_\+ccw (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Moves the servo motor counter-\/clockwise. 
+
+
+
+Implements \mbox{\hyperlink{class_motor_a4c45dc991b1799a90a7b7ce2de9629d7}{Motor}}.
+
+\mbox{\Hypertarget{class_servo_a0c723ba16444c90137e322f338382b92}\label{class_servo_a0c723ba16444c90137e322f338382b92}} 
+\index{Servo@{Servo}!move\_cw@{move\_cw}}
+\index{move\_cw@{move\_cw}!Servo@{Servo}}
+\doxysubsubsection{\texorpdfstring{move\_cw()}{move\_cw()}}
+{\footnotesize\ttfamily void Servo\+::move\+\_\+cw (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Moves the servo motor clockwise. 
+
+
+
+Implements \mbox{\hyperlink{class_motor_a86395caddf79893ca3597f1ba8fb7f2e}{Motor}}.
+
+\mbox{\Hypertarget{class_servo_ac8038ef5a39881476cdc2deed63a27d2}\label{class_servo_ac8038ef5a39881476cdc2deed63a27d2}} 
+\index{Servo@{Servo}!move\_handlerStatic@{move\_handlerStatic}}
+\index{move\_handlerStatic@{move\_handlerStatic}!Servo@{Servo}}
+\doxysubsubsection{\texorpdfstring{move\_handlerStatic()}{move\_handlerStatic()}}
+{\footnotesize\ttfamily void $\ast$ Servo\+::move\+\_\+handler\+Static (\begin{DoxyParamCaption}\item[{void $\ast$}]{context }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+
+
+Static method for handling servo movement (to be used with threads). 
+
+
+\begin{DoxyParams}{Parameters}
+{\em context} & A pointer to the \mbox{\hyperlink{class_servo}{Servo}} object. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+A pointer to void. 
+\end{DoxyReturn}
+\mbox{\Hypertarget{class_servo_af5ec79884a66db475de9bc864e9f6100}\label{class_servo_af5ec79884a66db475de9bc864e9f6100}} 
+\index{Servo@{Servo}!set\_pulseWidth@{set\_pulseWidth}}
+\index{set\_pulseWidth@{set\_pulseWidth}!Servo@{Servo}}
+\doxysubsubsection{\texorpdfstring{set\_pulseWidth()}{set\_pulseWidth()}}
+{\footnotesize\ttfamily void Servo\+::set\+\_\+pulse\+Width (\begin{DoxyParamCaption}\item[{int}]{pulse\+Width }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Sets the pulse width of the servo motor. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em pulse\+Width} & The pulse width to be set. \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{class_servo_ae99bd55a6d4a811361b1aa301f7a9199}\label{class_servo_ae99bd55a6d4a811361b1aa301f7a9199}} 
+\index{Servo@{Servo}!set\_sensitivity@{set\_sensitivity}}
+\index{set\_sensitivity@{set\_sensitivity}!Servo@{Servo}}
+\doxysubsubsection{\texorpdfstring{set\_sensitivity()}{set\_sensitivity()}}
+{\footnotesize\ttfamily void Servo\+::set\+\_\+sensitivity (\begin{DoxyParamCaption}\item[{int}]{sensitivity }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Sets the sensitivity of the servo motor. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em sensitivity} & The sensitivity value to be set. \\
+\hline
+\end{DoxyParams}
+
+
+Implements \mbox{\hyperlink{class_motor_ae25cd74ba4ecc325bcd39b6a3e3e709f}{Motor}}.
+
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+Servo.\+h\item 
+Servo.\+cpp\end{DoxyCompactItemize}

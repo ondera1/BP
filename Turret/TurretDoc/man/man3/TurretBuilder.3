@@ -1,0 +1,141 @@
+.TH "TurretBuilder" 3 "Sun Apr 28 2024" "Turret" \" -*- nroff -*-
+.ad l
+.nh
+.SH NAME
+TurretBuilder \- Class representing a builder for constructing a turret system\&.  
+
+.SH SYNOPSIS
+.br
+.PP
+.PP
+\fC#include <TurretBuilder\&.h>\fP
+.PP
+Inherits \fBBuilder\fP\&.
+.SS "Public Member Functions"
+
+.in +1c
+.ti -1c
+.RI "\fBTurretBuilder\fP ()"
+.br
+.RI "Constructs a new \fBTurretBuilder\fP object\&. "
+.ti -1c
+.RI "void \fBproduceClient\fP () override"
+.br
+.RI "Produces a client for the turret system\&. "
+.ti -1c
+.RI "void \fBproduceCamera\fP () override"
+.br
+.RI "Produces a camera for the turret system\&. "
+.ti -1c
+.RI "void \fBproduceServoMotor\fP () override"
+.br
+.RI "Produces a servo motor for the turret system\&. "
+.ti -1c
+.RI "void \fBproduceStepperMotor\fP () override"
+.br
+.RI "Produces a stepper motor for the turret system\&. "
+.ti -1c
+.RI "void \fBproduceTrigger\fP () override"
+.br
+.RI "Produces a trigger mechanism for the turret system\&. "
+.ti -1c
+.RI "void \fBproduceCommandHandler\fP () override"
+.br
+.RI "Produces a command handler for the turret system\&. "
+.ti -1c
+.RI "void \fBproduceSettingHandler\fP () override"
+.br
+.RI "Produces a settings handler for the turret system\&. "
+.ti -1c
+.RI "void \fBproduceThreadsManager\fP () override"
+.br
+.RI "Produces a threads manager for the turret system\&. "
+.ti -1c
+.RI "void \fBattachObservers\fP () override"
+.br
+.RI "Attaches observers to the components of the turret system\&. "
+.ti -1c
+.RI "void \fBreset\fP ()"
+.br
+.RI "Resets the builder to its initial state\&. "
+.ti -1c
+.RI "std::unique_ptr< \fBTurret\fP > \fBgetProduct\fP ()"
+.br
+.RI "Gets the product constructed by the builder\&. "
+.in -1c
+.SH "Detailed Description"
+.PP 
+Class representing a builder for constructing a turret system\&. 
+
+This class inherits from the \fBBuilder\fP interface and provides methods to construct various components of a turret system and assemble them into a complete \fBTurret\fP object\&. 
+.SH "Member Function Documentation"
+.PP 
+.SS "void TurretBuilder::attachObservers ()\fC [override]\fP, \fC [virtual]\fP"
+
+.PP
+Attaches observers to the components of the turret system\&. 
+.PP
+Implements \fBBuilder\fP\&.
+.SS "std::unique_ptr< \fBTurret\fP > TurretBuilder::getProduct ()\fC [inline]\fP"
+
+.PP
+Gets the product constructed by the builder\&. 
+.PP
+\fBReturns\fP
+.RS 4
+A unique pointer to the constructed \fBTurret\fP object\&. 
+.RE
+.PP
+
+.SS "void TurretBuilder::produceCamera ()\fC [override]\fP, \fC [virtual]\fP"
+
+.PP
+Produces a camera for the turret system\&. 
+.PP
+Implements \fBBuilder\fP\&.
+.SS "void TurretBuilder::produceClient ()\fC [override]\fP, \fC [virtual]\fP"
+
+.PP
+Produces a client for the turret system\&. 
+.PP
+Implements \fBBuilder\fP\&.
+.SS "void TurretBuilder::produceCommandHandler ()\fC [override]\fP, \fC [virtual]\fP"
+
+.PP
+Produces a command handler for the turret system\&. 
+.PP
+Implements \fBBuilder\fP\&.
+.SS "void TurretBuilder::produceServoMotor ()\fC [override]\fP, \fC [virtual]\fP"
+
+.PP
+Produces a servo motor for the turret system\&. 
+.PP
+Implements \fBBuilder\fP\&.
+.SS "void TurretBuilder::produceSettingHandler ()\fC [override]\fP, \fC [virtual]\fP"
+
+.PP
+Produces a settings handler for the turret system\&. 
+.PP
+Implements \fBBuilder\fP\&.
+.SS "void TurretBuilder::produceStepperMotor ()\fC [override]\fP, \fC [virtual]\fP"
+
+.PP
+Produces a stepper motor for the turret system\&. 
+.PP
+Implements \fBBuilder\fP\&.
+.SS "void TurretBuilder::produceThreadsManager ()\fC [override]\fP, \fC [virtual]\fP"
+
+.PP
+Produces a threads manager for the turret system\&. 
+.PP
+Implements \fBBuilder\fP\&.
+.SS "void TurretBuilder::produceTrigger ()\fC [override]\fP, \fC [virtual]\fP"
+
+.PP
+Produces a trigger mechanism for the turret system\&. 
+.PP
+Implements \fBBuilder\fP\&.
+
+.SH "Author"
+.PP 
+Generated automatically by Doxygen for Turret from the source code\&.

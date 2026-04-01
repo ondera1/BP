@@ -1,0 +1,49 @@
+.TH "Director" 3 "Sun Apr 28 2024" "Turret" \" -*- nroff -*-
+.ad l
+.nh
+.SH NAME
+Director \- Class responsible for directing the construction process using a \fBBuilder\fP\&.  
+
+.SH SYNOPSIS
+.br
+.PP
+.PP
+\fC#include <Director\&.h>\fP
+.SS "Public Member Functions"
+
+.in +1c
+.ti -1c
+.RI "\fBDirector\fP ()"
+.br
+.RI "Constructs a new \fBDirector\fP object\&. "
+.ti -1c
+.RI "void \fBbuildMinimalTurret\fP ()"
+.br
+.RI "Builds a minimal turret using the assigned \fBBuilder\fP\&. "
+.ti -1c
+.RI "void \fBsetBuilder\fP (\fBBuilder\fP *builder)"
+.br
+.RI "Sets the \fBBuilder\fP to be used by the \fBDirector\fP\&. "
+.in -1c
+.SH "Detailed Description"
+.PP 
+Class responsible for directing the construction process using a \fBBuilder\fP\&. 
+
+This class coordinates the building process by invoking methods of a \fBBuilder\fP object to construct a complex object step by step\&. 
+.SH "Member Function Documentation"
+.PP 
+.SS "void Director::setBuilder (\fBBuilder\fP * builder)\fC [inline]\fP"
+
+.PP
+Sets the \fBBuilder\fP to be used by the \fBDirector\fP\&. 
+.PP
+\fBParameters\fP
+.RS 4
+\fIbuilder\fP Pointer to the \fBBuilder\fP object\&. 
+.RE
+.PP
+
+
+.SH "Author"
+.PP 
+Generated automatically by Doxygen for Turret from the source code\&.

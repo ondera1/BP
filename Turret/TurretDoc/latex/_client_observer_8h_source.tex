@@ -1,0 +1,23 @@
+\hypertarget{_client_observer_8h_source}{}\doxysection{Client\+Observer.\+h}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{1 \textcolor{preprocessor}{\#ifndef CLIENT\_OBSERVER\_H}}
+\DoxyCodeLine{2 \textcolor{preprocessor}{\#define CLIENT\_OBSERVER\_H}}
+\DoxyCodeLine{3 }
+\DoxyCodeLine{4 \textcolor{preprocessor}{\#include "{}Observer.h"{}}}
+\DoxyCodeLine{5 \textcolor{preprocessor}{\#include "{}CommandHandler.h"{}}}
+\DoxyCodeLine{6 \textcolor{preprocessor}{\#include "{}Client.h"{}}}
+\DoxyCodeLine{7 }
+\DoxyCodeLine{15 \textcolor{keyword}{class }\mbox{\hyperlink{class_client_observer}{ClientObserver}} : \textcolor{keyword}{public} \mbox{\hyperlink{class_observer}{Observer}} \{}
+\DoxyCodeLine{16 \textcolor{keyword}{public}:}
+\DoxyCodeLine{22     \mbox{\hyperlink{class_client_observer_a6c955a244c25d442133f90f41336281c}{ClientObserver}}(\mbox{\hyperlink{class_command_handler}{CommandHandler}}* ch) : ch(ch) \{\}}
+\DoxyCodeLine{23 }
+\DoxyCodeLine{29     \textcolor{keywordtype}{void} \mbox{\hyperlink{class_client_observer_a9aaab5a27d22cf5d89c0f28c84f587ee}{update}}(\mbox{\hyperlink{class_subject}{Subject}}* subject) \textcolor{keyword}{override};}
+\DoxyCodeLine{30 }
+\DoxyCodeLine{31 \textcolor{keyword}{private}:}
+\DoxyCodeLine{32     \mbox{\hyperlink{class_command_handler}{CommandHandler}}* ch; }
+\DoxyCodeLine{33 \};}
+\DoxyCodeLine{34 }
+\DoxyCodeLine{35 \textcolor{preprocessor}{\#endif }\textcolor{comment}{// CLIENT\_OBSERVER\_H}}
+
+\end{DoxyCode}

@@ -1,0 +1,63 @@
+.TH "Dismissable" 3 "Sun Apr 28 2024" "Turret" \" -*- nroff -*-
+.ad l
+.nh
+.SH NAME
+Dismissable \- Interface representing an object that can be dismissed\&.  
+
+.SH SYNOPSIS
+.br
+.PP
+.PP
+\fC#include <Dismissable\&.h>\fP
+.PP
+Inherited by \fBCamera\fP, \fBClient\fP, \fBMotor\fP, and \fBTrigger\fP\&.
+.SS "Public Member Functions"
+
+.in +1c
+.ti -1c
+.RI "\fBDismissable\fP ()"
+.br
+.RI "Constructs a new \fBDismissable\fP object with the loop flag set to true\&. "
+.ti -1c
+.RI "virtual void \fBdismiss\fP ()"
+.br
+.RI "Dismisses the object by setting the loop flag to false\&. "
+.ti -1c
+.RI "bool \fBshouldContinue\fP () const"
+.br
+.RI "Checks if the object should continue its operation\&. "
+.in -1c
+.SS "Public Attributes"
+
+.in +1c
+.ti -1c
+.RI "bool \fBloop\fP"
+.br
+.RI "Flag indicating whether the object should continue\&. "
+.ti -1c
+.RI "std::mutex \fBmutex\fP"
+.br
+.RI "Mutex to ensure thread safety\&. "
+.in -1c
+.SH "Detailed Description"
+.PP 
+Interface representing an object that can be dismissed\&. 
+
+This interface provides functionality to control the dismissal state of an object\&. It includes methods for dismissing the object and checking whether it should continue\&. 
+.SH "Member Function Documentation"
+.PP 
+.SS "bool Dismissable::shouldContinue () const\fC [inline]\fP"
+
+.PP
+Checks if the object should continue its operation\&. 
+.PP
+\fBReturns\fP
+.RS 4
+True if the object should continue, false otherwise\&. 
+.RE
+.PP
+
+
+.SH "Author"
+.PP 
+Generated automatically by Doxygen for Turret from the source code\&.

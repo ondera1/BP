@@ -1,0 +1,149 @@
+.TH "Client" 3 "Sun Apr 28 2024" "Turret" \" -*- nroff -*-
+.ad l
+.nh
+.SH NAME
+Client \- Class representing a client for sending and receiving data over sockets\&.  
+
+.SH SYNOPSIS
+.br
+.PP
+.PP
+\fC#include <Client\&.h>\fP
+.PP
+Inherits \fBSubject\fP, and \fBDismissable\fP\&.
+.SS "Public Member Functions"
+
+.in +1c
+.ti -1c
+.RI "\fBClient\fP ()"
+.br
+.RI "Constructs a new \fBClient\fP object\&. "
+.ti -1c
+.RI "void \fBcreateSocket\fP (int port)"
+.br
+.ti -1c
+.RI "void \fBcreateServerAddress\fP (int port)"
+.br
+.RI "Creates server addresses based on the given port\&. "
+.ti -1c
+.RI "size_t \fBsendData\fP (const char *data, int socketIndex)"
+.br
+.RI "Sends data over a socket to the specified socket index\&. "
+.ti -1c
+.RI "size_t \fBsendData\fP (std::vector< char > data, int socketIndex)"
+.br
+.RI "Sends data over a socket to the specified socket index\&. "
+.ti -1c
+.RI "void * \fBreceiveData\fP (int addressIndex)"
+.br
+.RI "Receives data from the specified address index\&. "
+.ti -1c
+.RI "\fB~Client\fP ()"
+.br
+.RI "Destroys the \fBClient\fP object and closes the client socket\&. "
+.ti -1c
+.RI "std::vector< char > \fBgetComBuffer\fP ()"
+.br
+.ti -1c
+.RI "std::string \fBgetSetBuffer\fP ()"
+.br
+.in -1c
+.SS "Static Public Member Functions"
+
+.in +1c
+.ti -1c
+.RI "static void * \fBreceiveDataStatic\fP (void *context)"
+.br
+.RI "Static method for receiving data (to be used with threads)\&. "
+.in -1c
+.SS "Additional Inherited Members"
+.SH "Detailed Description"
+.PP 
+Class representing a client for sending and receiving data over sockets\&. 
+
+This class inherits from \fBSubject\fP and \fBDismissable\fP classes\&. 
+.SH "Member Function Documentation"
+.PP 
+.SS "void Client::createServerAddress (int port)"
+
+.PP
+Creates server addresses based on the given port\&. 
+.PP
+\fBParameters\fP
+.RS 4
+\fIport\fP Port number for the server\&. 
+.RE
+.PP
+
+.SS "void * Client::receiveData (int addressIndex)"
+
+.PP
+Receives data from the specified address index\&. 
+.PP
+\fBParameters\fP
+.RS 4
+\fIaddressIndex\fP Index of the address from which data is to be received\&. 
+.RE
+.PP
+\fBReturns\fP
+.RS 4
+A pointer to the received data\&. 
+.RE
+.PP
+
+.SS "void * Client::receiveDataStatic (void * context)\fC [static]\fP"
+
+.PP
+Static method for receiving data (to be used with threads)\&. 
+.PP
+\fBParameters\fP
+.RS 4
+\fIcontext\fP A pointer to the \fBClient\fP object\&. 
+.RE
+.PP
+\fBReturns\fP
+.RS 4
+A pointer to void\&. 
+.RE
+.PP
+
+.SS "size_t Client::sendData (const char * data, int socketIndex)"
+
+.PP
+Sends data over a socket to the specified socket index\&. 
+.PP
+\fBParameters\fP
+.RS 4
+\fIdata\fP Pointer to the data to be sent\&. 
+.br
+\fIsocketIndex\fP Index of the socket to which data is to be sent\&. 
+.RE
+.PP
+\fBReturns\fP
+.RS 4
+The number of bytes sent\&. 
+.RE
+.PP
+
+.SS "size_t Client::sendData (std::vector< char > data, int socketIndex)"
+
+.PP
+Sends data over a socket to the specified socket index\&. 
+.PP
+\fBParameters\fP
+.RS 4
+\fIdata\fP Vector containing the data to be sent\&. 
+.br
+\fIsocketIndex\fP Index of the socket to which data is to be sent\&. 
+.RE
+.PP
+\fBReturns\fP
+.RS 4
+The number of bytes sent\&. 
+.RE
+.PP
+
+
+.SH "Author"
+.PP 
+Generated automatically by Doxygen for Turret from the source code\&.

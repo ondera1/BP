@@ -1,0 +1,78 @@
+\hypertarget{class_client_observer_s_h}{}\doxysection{Client\+Observer\+SH Class Reference}
+\label{class_client_observer_s_h}\index{ClientObserverSH@{ClientObserverSH}}
+
+
+\mbox{\hyperlink{class_observer}{Observer}} for managing client settings through \mbox{\hyperlink{class_setting_handler}{Setting\+Handler}}.  
+
+
+
+
+{\ttfamily \#include $<$Client\+Observer\+SH.\+h$>$}
+
+Inheritance diagram for Client\+Observer\+SH\+:\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[height=2.000000cm]{class_client_observer_s_h}
+\end{center}
+\end{figure}
+\doxysubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{class_client_observer_s_h_a92ed238e2d4234cf008e234f528b039c}{Client\+Observer\+SH}} (\mbox{\hyperlink{class_setting_handler}{Setting\+Handler}} $\ast$sh)
+\begin{DoxyCompactList}\small\item\em Constructs a new \mbox{\hyperlink{class_client_observer_s_h}{Client\+Observer\+SH}} object. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_client_observer_s_h_a115d3322021c46fbe735b8dd96272927}{update}} (\mbox{\hyperlink{class_subject}{Subject}} $\ast$subject) override
+\begin{DoxyCompactList}\small\item\em Updates client settings. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Additional Inherited Members}
+
+
+\doxysubsection{Detailed Description}
+\mbox{\hyperlink{class_observer}{Observer}} for managing client settings through \mbox{\hyperlink{class_setting_handler}{Setting\+Handler}}. 
+
+This class acts as an observer to update settings. 
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\mbox{\Hypertarget{class_client_observer_s_h_a92ed238e2d4234cf008e234f528b039c}\label{class_client_observer_s_h_a92ed238e2d4234cf008e234f528b039c}} 
+\index{ClientObserverSH@{ClientObserverSH}!ClientObserverSH@{ClientObserverSH}}
+\index{ClientObserverSH@{ClientObserverSH}!ClientObserverSH@{ClientObserverSH}}
+\doxysubsubsection{\texorpdfstring{ClientObserverSH()}{ClientObserverSH()}}
+{\footnotesize\ttfamily Client\+Observer\+SH\+::\+Client\+Observer\+SH (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{class_setting_handler}{Setting\+Handler}} $\ast$}]{sh }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Constructs a new \mbox{\hyperlink{class_client_observer_s_h}{Client\+Observer\+SH}} object. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em sh} & A pointer to the \mbox{\hyperlink{class_setting_handler}{Setting\+Handler}} object. \\
+\hline
+\end{DoxyParams}
+
+
+\doxysubsection{Member Function Documentation}
+\mbox{\Hypertarget{class_client_observer_s_h_a115d3322021c46fbe735b8dd96272927}\label{class_client_observer_s_h_a115d3322021c46fbe735b8dd96272927}} 
+\index{ClientObserverSH@{ClientObserverSH}!update@{update}}
+\index{update@{update}!ClientObserverSH@{ClientObserverSH}}
+\doxysubsubsection{\texorpdfstring{update()}{update()}}
+{\footnotesize\ttfamily void Client\+Observer\+SH\+::update (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{class_subject}{Subject}} $\ast$}]{subject }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Updates client settings. 
+
+This method is called when the subject notifies observers of a change. It updates passes the recieved buffer to Settings\+Handler.
+
+
+\begin{DoxyParams}{Parameters}
+{\em subject} & A pointer to the \mbox{\hyperlink{class_subject}{Subject}} object. \\
+\hline
+\end{DoxyParams}
+
+
+Implements \mbox{\hyperlink{class_observer_ae57eaed66de8024b3fe57df52755b11e}{Observer}}.
+
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+Client\+Observer\+SH.\+h\item 
+Client\+Observer\+SH.\+cpp\end{DoxyCompactItemize}

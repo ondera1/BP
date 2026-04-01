@@ -1,0 +1,29 @@
+\hypertarget{_camera_observer_8h_source}{}\doxysection{Camera\+Observer.\+h}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{1 \textcolor{preprocessor}{\#ifndef CAMERA\_OBSERVER\_H}}
+\DoxyCodeLine{2 \textcolor{preprocessor}{\#define CAMERA\_OBSERVER\_H}}
+\DoxyCodeLine{3 }
+\DoxyCodeLine{4 \textcolor{preprocessor}{\#include <iostream>}}
+\DoxyCodeLine{5 \textcolor{preprocessor}{\#include <math.h>}}
+\DoxyCodeLine{6 \textcolor{preprocessor}{\#include <mutex>}}
+\DoxyCodeLine{7 \textcolor{preprocessor}{\#include <string>}}
+\DoxyCodeLine{8 }
+\DoxyCodeLine{9 \textcolor{preprocessor}{\#include "{}Observer.h"{}}}
+\DoxyCodeLine{10 \textcolor{preprocessor}{\#include "{}Client.h"{}}}
+\DoxyCodeLine{11 \textcolor{preprocessor}{\#include "{}Camera.h"{}}}
+\DoxyCodeLine{12 \textcolor{preprocessor}{\#include "{}Config.h"{}}}
+\DoxyCodeLine{13 }
+\DoxyCodeLine{21 \textcolor{keyword}{class }\mbox{\hyperlink{class_camera_observer}{CameraObserver}} : \textcolor{keyword}{public} \mbox{\hyperlink{class_observer}{Observer}} \{}
+\DoxyCodeLine{22 \textcolor{keyword}{public}:}
+\DoxyCodeLine{28     \textcolor{keyword}{explicit} \mbox{\hyperlink{class_camera_observer_a037e5a76d0acc2caf659a1de5e91a46f}{CameraObserver}}(\mbox{\hyperlink{class_client}{Client}}* client) : client(client) \{\};}
+\DoxyCodeLine{29 }
+\DoxyCodeLine{35     \textcolor{keywordtype}{void} \mbox{\hyperlink{class_camera_observer_a37bb569edd619e01ea3bcf341b4e76de}{update}}(\mbox{\hyperlink{class_subject}{Subject}}* subject) \textcolor{keyword}{override};}
+\DoxyCodeLine{36 }
+\DoxyCodeLine{37 \textcolor{keyword}{private}:}
+\DoxyCodeLine{38     \mbox{\hyperlink{class_client}{Client}}* client; }
+\DoxyCodeLine{39 \};}
+\DoxyCodeLine{40 }
+\DoxyCodeLine{41 \textcolor{preprocessor}{\#endif }\textcolor{comment}{// CAMERA\_OBSERVER\_H}}
+
+\end{DoxyCode}

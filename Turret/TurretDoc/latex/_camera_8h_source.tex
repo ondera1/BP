@@ -1,0 +1,47 @@
+\hypertarget{_camera_8h_source}{}\doxysection{Camera.\+h}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{1 \textcolor{preprocessor}{\#ifndef CAMERA\_H}}
+\DoxyCodeLine{2 \textcolor{preprocessor}{\#define CAMERA\_H}}
+\DoxyCodeLine{3 }
+\DoxyCodeLine{4 \textcolor{preprocessor}{\#include <iostream>}}
+\DoxyCodeLine{5 \textcolor{preprocessor}{\#include <fstream>}}
+\DoxyCodeLine{6 \textcolor{preprocessor}{\#include <vector>}}
+\DoxyCodeLine{7 \textcolor{preprocessor}{\#include <unistd.h>}}
+\DoxyCodeLine{8 \textcolor{preprocessor}{\#include <sys/wait.h>}}
+\DoxyCodeLine{9 \textcolor{preprocessor}{\#include <raspicam/raspicam.h>}}
+\DoxyCodeLine{10 \textcolor{preprocessor}{\#include <opencv2/opencv.hpp>}}
+\DoxyCodeLine{11 }
+\DoxyCodeLine{12 \textcolor{preprocessor}{\#include "{}Config.h"{}}}
+\DoxyCodeLine{13 \textcolor{preprocessor}{\#include "{}Dismissable.h"{}}}
+\DoxyCodeLine{14 \textcolor{preprocessor}{\#include "{}Subject.h"{}}}
+\DoxyCodeLine{15 }
+\DoxyCodeLine{22 \textcolor{keyword}{class }\mbox{\hyperlink{class_camera}{Camera}} : \textcolor{keyword}{public} \mbox{\hyperlink{class_subject}{Subject}}, \textcolor{keyword}{public} \mbox{\hyperlink{class_dismissable}{Dismissable}} \{}
+\DoxyCodeLine{23 \textcolor{keyword}{public}:}
+\DoxyCodeLine{24     \textcolor{comment}{// CONSTRUCTOR}}
+\DoxyCodeLine{28 \textcolor{comment}{}    \mbox{\hyperlink{class_camera_a01f94c3543f56ede7af49dc778f19331}{Camera}}();}
+\DoxyCodeLine{29 }
+\DoxyCodeLine{30     \textcolor{comment}{// METHODS}}
+\DoxyCodeLine{36 \textcolor{comment}{}    \textcolor{keywordtype}{void}* \mbox{\hyperlink{class_camera_a291bc4adef6f3a8c9b05357156fd8bc3}{cap\_video}}();}
+\DoxyCodeLine{37 }
+\DoxyCodeLine{44     \textcolor{keyword}{static} \textcolor{keywordtype}{void}* \mbox{\hyperlink{class_camera_a0bd4e3060ce379722d003f27589d1170}{cap\_videoStatic}}(\textcolor{keywordtype}{void}* context);}
+\DoxyCodeLine{45 }
+\DoxyCodeLine{46     \textcolor{comment}{// GETTERS}}
+\DoxyCodeLine{52 \textcolor{comment}{}    std::vector<unsigned char> \mbox{\hyperlink{class_camera_a919c9236260b23134ad3e71bf068c7c3}{get\_img\_buffer}}() \{ \textcolor{keywordflow}{return} this-\/>img\_buffer; \}}
+\DoxyCodeLine{53 }
+\DoxyCodeLine{59     uint16\_t \mbox{\hyperlink{class_camera_a4ffae6ef2c16661a0180544bbe0cfa53}{getWidth}}() \{ \textcolor{keywordflow}{return} this-\/>width; \}}
+\DoxyCodeLine{65     uint16\_t \mbox{\hyperlink{class_camera_a91117b4f794ca9367a0f2410656253d0}{getHeight}}() \{ \textcolor{keywordflow}{return} this-\/>height; \}}
+\DoxyCodeLine{66 }
+\DoxyCodeLine{67 \textcolor{keyword}{private}:}
+\DoxyCodeLine{68     uint16\_t width; }
+\DoxyCodeLine{69     uint16\_t height; }
+\DoxyCodeLine{70     \textcolor{keywordtype}{int} quality; }
+\DoxyCodeLine{71 }
+\DoxyCodeLine{72     std::vector<unsigned char> img\_buffer; }
+\DoxyCodeLine{73 }
+\DoxyCodeLine{74     raspicam::RaspiCam cam; }
+\DoxyCodeLine{75 \};}
+\DoxyCodeLine{76 }
+\DoxyCodeLine{77 \textcolor{preprocessor}{\#endif }\textcolor{comment}{// CAMERA\_H}}
+
+\end{DoxyCode}

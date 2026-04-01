@@ -1,0 +1,118 @@
+.TH "Trigger" 3 "Sun Apr 28 2024" "Turret" \" -*- nroff -*-
+.ad l
+.nh
+.SH NAME
+Trigger \- Class for handling trigger operations\&.  
+
+.SH SYNOPSIS
+.br
+.PP
+.PP
+\fC#include <Trigger\&.h>\fP
+.PP
+Inherits \fBDismissable\fP\&.
+.SS "Public Member Functions"
+
+.in +1c
+.ti -1c
+.RI "\fBTrigger\fP ()"
+.br
+.RI "Constructs a new \fBTrigger\fP object\&. "
+.ti -1c
+.RI "void * \fBhandleTrigger\fP ()"
+.br
+.RI "Handles trigger operations\&. "
+.ti -1c
+.RI "void \fBfire\fP ()"
+.br
+.RI "Fires the trigger\&. "
+.ti -1c
+.RI "void \fBsetSemiAuto\fP ()"
+.br
+.RI "Sets the delay for semi-automatic firing mode\&. "
+.ti -1c
+.RI "void \fBsetFullAuto\fP ()"
+.br
+.RI "Sets the delay for fully automatic firing mode\&. "
+.ti -1c
+.RI "void \fBsetBurst\fP ()"
+.br
+.RI "Sets the delay for burst firing mode\&. "
+.ti -1c
+.RI "int \fBgetDelay\fP ()"
+.br
+.RI "Gets the delay between shots\&. "
+.in -1c
+.SS "Static Public Member Functions"
+
+.in +1c
+.ti -1c
+.RI "static void * \fBhandleTriggerStatic\fP (void *context)"
+.br
+.RI "Static method for handling trigger operations (to be used with threads)\&. "
+.in -1c
+.SS "Additional Inherited Members"
+.SH "Detailed Description"
+.PP 
+Class for handling trigger operations\&. 
+
+This class provides functionality for handling trigger operations such as firing shots\&. It inherits from \fBDismissable\fP class\&. 
+.SH "Member Function Documentation"
+.PP 
+.SS "void Trigger::fire ()"
+
+.PP
+Fires the trigger\&. This method triggers the firing action\&. 
+.SS "int Trigger::getDelay ()\fC [inline]\fP"
+
+.PP
+Gets the delay between shots\&. 
+.PP
+\fBReturns\fP
+.RS 4
+Integer value representing the delay in microseconds\&. 
+.RE
+.PP
+
+.SS "void * Trigger::handleTrigger ()"
+
+.PP
+Handles trigger operations\&. This method is the entry point for trigger handling functionality\&.
+.PP
+\fBReturns\fP
+.RS 4
+A pointer to void\&. 
+.RE
+.PP
+
+.SS "void * Trigger::handleTriggerStatic (void * context)\fC [static]\fP"
+
+.PP
+Static method for handling trigger operations (to be used with threads)\&. 
+.PP
+\fBParameters\fP
+.RS 4
+\fIcontext\fP A pointer to the \fBTrigger\fP object\&. 
+.RE
+.PP
+\fBReturns\fP
+.RS 4
+A pointer to void\&. 
+.RE
+.PP
+
+.SS "void Trigger::setBurst ()\fC [inline]\fP"
+
+.PP
+Sets the delay for burst firing mode\&. 
+.PP
+\fBParameters\fP
+.RS 4
+\fIrounds\fP Number of rounds per burst\&. 
+.RE
+.PP
+
+
+.SH "Author"
+.PP 
+Generated automatically by Doxygen for Turret from the source code\&.

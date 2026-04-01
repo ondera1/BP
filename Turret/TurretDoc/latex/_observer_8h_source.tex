@@ -1,0 +1,18 @@
+\hypertarget{_observer_8h_source}{}\doxysection{Observer.\+h}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{1 \textcolor{preprocessor}{\#ifndef OBSERVER\_H}}
+\DoxyCodeLine{2 \textcolor{preprocessor}{\#define OBSERVER\_H}}
+\DoxyCodeLine{3 }
+\DoxyCodeLine{4 \textcolor{comment}{// Forward declaration of Subject class to avoid circular dependency}}
+\DoxyCodeLine{5 \textcolor{keyword}{class }\mbox{\hyperlink{class_subject}{Subject}};}
+\DoxyCodeLine{6 }
+\DoxyCodeLine{12 \textcolor{keyword}{class }\mbox{\hyperlink{class_observer}{Observer}} \{}
+\DoxyCodeLine{13 \textcolor{keyword}{public}:}
+\DoxyCodeLine{19     \textcolor{keyword}{virtual} \textcolor{keywordtype}{void} \mbox{\hyperlink{class_observer_ae57eaed66de8024b3fe57df52755b11e}{update}}(\mbox{\hyperlink{class_subject}{Subject}}* subject) = 0;}
+\DoxyCodeLine{20     \textcolor{keywordtype}{int} \mbox{\hyperlink{class_observer_ac67c499a5b16953f268840890fd7e6ab}{id}}; }
+\DoxyCodeLine{21 \};}
+\DoxyCodeLine{22 }
+\DoxyCodeLine{23 \textcolor{preprocessor}{\#endif }\textcolor{comment}{// OBSERVER\_H}}
+
+\end{DoxyCode}

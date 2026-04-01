@@ -1,0 +1,63 @@
+.TH "ClientObserverSH" 3 "Sun Apr 28 2024" "Turret" \" -*- nroff -*-
+.ad l
+.nh
+.SH NAME
+ClientObserverSH \- \fBObserver\fP for managing client settings through \fBSettingHandler\fP\&.  
+
+.SH SYNOPSIS
+.br
+.PP
+.PP
+\fC#include <ClientObserverSH\&.h>\fP
+.PP
+Inherits \fBObserver\fP\&.
+.SS "Public Member Functions"
+
+.in +1c
+.ti -1c
+.RI "\fBClientObserverSH\fP (\fBSettingHandler\fP *sh)"
+.br
+.RI "Constructs a new \fBClientObserverSH\fP object\&. "
+.ti -1c
+.RI "void \fBupdate\fP (\fBSubject\fP *subject) override"
+.br
+.RI "Updates client settings\&. "
+.in -1c
+.SS "Additional Inherited Members"
+.SH "Detailed Description"
+.PP 
+\fBObserver\fP for managing client settings through \fBSettingHandler\fP\&. 
+
+This class acts as an observer to update settings\&. 
+.SH "Constructor & Destructor Documentation"
+.PP 
+.SS "ClientObserverSH::ClientObserverSH (\fBSettingHandler\fP * sh)\fC [inline]\fP"
+
+.PP
+Constructs a new \fBClientObserverSH\fP object\&. 
+.PP
+\fBParameters\fP
+.RS 4
+\fIsh\fP A pointer to the \fBSettingHandler\fP object\&. 
+.RE
+.PP
+
+.SH "Member Function Documentation"
+.PP 
+.SS "void ClientObserverSH::update (\fBSubject\fP * subject)\fC [override]\fP, \fC [virtual]\fP"
+
+.PP
+Updates client settings\&. This method is called when the subject notifies observers of a change\&. It updates passes the recieved buffer to SettingsHandler\&.
+.PP
+\fBParameters\fP
+.RS 4
+\fIsubject\fP A pointer to the \fBSubject\fP object\&. 
+.RE
+.PP
+
+.PP
+Implements \fBObserver\fP\&.
+
+.SH "Author"
+.PP 
+Generated automatically by Doxygen for Turret from the source code\&.

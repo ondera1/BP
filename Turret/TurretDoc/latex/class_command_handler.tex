@@ -1,0 +1,88 @@
+\hypertarget{class_command_handler}{}\doxysection{Command\+Handler Class Reference}
+\label{class_command_handler}\index{CommandHandler@{CommandHandler}}
+
+
+Class responsible for handling commands and managing motors.  
+
+
+
+
+{\ttfamily \#include $<$Command\+Handler.\+h$>$}
+
+Inheritance diagram for Command\+Handler\+:\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[height=2.000000cm]{class_command_handler}
+\end{center}
+\end{figure}
+\doxysubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{class_command_handler_aea3c9db85c9c62ddf58d1e9b5695ff1a}\label{class_command_handler_aea3c9db85c9c62ddf58d1e9b5695ff1a}} 
+{\bfseries Command\+Handler} ()=default
+\begin{DoxyCompactList}\small\item\em Constructs a new \mbox{\hyperlink{class_command_handler}{Command\+Handler}} object. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_command_handler_ae6441cc15b6689c4751f5e2b5de7dc74}{handle}} (std\+::string cmd)
+\begin{DoxyCompactList}\small\item\em Handles a command. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_command_handler_a21bed5f1535bc8deea16c8fb80926956}{set\+Trigger}} (\mbox{\hyperlink{class_trigger}{Trigger}} $\ast$trigger)
+\begin{DoxyCompactList}\small\item\em Sets the trigger for the \mbox{\hyperlink{class_command_handler}{Command\+Handler}}. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_command_handler_a31501cb527dff624a696508957b61821}{add\+Motor}} (\mbox{\hyperlink{class_motor}{Motor}} $\ast$m)
+\begin{DoxyCompactList}\small\item\em Adds a motor to the \mbox{\hyperlink{class_command_handler}{Command\+Handler}}. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Class responsible for handling commands and managing motors. 
+
+This class inherits from \mbox{\hyperlink{class_subject}{Subject}} and provides functionality to handle commands and manage motors such as \mbox{\hyperlink{class_servo}{Servo}} and \mbox{\hyperlink{class_stepper}{Stepper}} motors. 
+
+\doxysubsection{Member Function Documentation}
+\mbox{\Hypertarget{class_command_handler_a31501cb527dff624a696508957b61821}\label{class_command_handler_a31501cb527dff624a696508957b61821}} 
+\index{CommandHandler@{CommandHandler}!addMotor@{addMotor}}
+\index{addMotor@{addMotor}!CommandHandler@{CommandHandler}}
+\doxysubsubsection{\texorpdfstring{addMotor()}{addMotor()}}
+{\footnotesize\ttfamily void Command\+Handler\+::add\+Motor (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{class_motor}{Motor}} $\ast$}]{m }\end{DoxyParamCaption})}
+
+
+
+Adds a motor to the \mbox{\hyperlink{class_command_handler}{Command\+Handler}}. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em m} & Pointer to the \mbox{\hyperlink{class_motor}{Motor}} object to be added. \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{class_command_handler_ae6441cc15b6689c4751f5e2b5de7dc74}\label{class_command_handler_ae6441cc15b6689c4751f5e2b5de7dc74}} 
+\index{CommandHandler@{CommandHandler}!handle@{handle}}
+\index{handle@{handle}!CommandHandler@{CommandHandler}}
+\doxysubsubsection{\texorpdfstring{handle()}{handle()}}
+{\footnotesize\ttfamily void Command\+Handler\+::handle (\begin{DoxyParamCaption}\item[{std\+::string}]{cmd }\end{DoxyParamCaption})}
+
+
+
+Handles a command. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em cmd} & The command to be handled. \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{class_command_handler_a21bed5f1535bc8deea16c8fb80926956}\label{class_command_handler_a21bed5f1535bc8deea16c8fb80926956}} 
+\index{CommandHandler@{CommandHandler}!setTrigger@{setTrigger}}
+\index{setTrigger@{setTrigger}!CommandHandler@{CommandHandler}}
+\doxysubsubsection{\texorpdfstring{setTrigger()}{setTrigger()}}
+{\footnotesize\ttfamily void Command\+Handler\+::set\+Trigger (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{class_trigger}{Trigger}} $\ast$}]{trigger }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Sets the trigger for the \mbox{\hyperlink{class_command_handler}{Command\+Handler}}. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em trigger} & Pointer to the \mbox{\hyperlink{class_trigger}{Trigger}} object. \\
+\hline
+\end{DoxyParams}
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+Command\+Handler.\+h\item 
+Command\+Handler.\+cpp\end{DoxyCompactItemize}

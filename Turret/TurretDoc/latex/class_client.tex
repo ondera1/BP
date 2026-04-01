@@ -1,0 +1,154 @@
+\hypertarget{class_client}{}\doxysection{Client Class Reference}
+\label{class_client}\index{Client@{Client}}
+
+
+Class representing a client for sending and receiving data over sockets.  
+
+
+
+
+{\ttfamily \#include $<$Client.\+h$>$}
+
+Inheritance diagram for Client\+:\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[height=2.000000cm]{class_client}
+\end{center}
+\end{figure}
+\doxysubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{class_client_ae51af7aa6b8f591496a8f6a4a87a14bf}\label{class_client_ae51af7aa6b8f591496a8f6a4a87a14bf}} 
+{\bfseries Client} ()
+\begin{DoxyCompactList}\small\item\em Constructs a new \mbox{\hyperlink{class_client}{Client}} object. \end{DoxyCompactList}\item 
+\mbox{\Hypertarget{class_client_a5b30276c1ed1fe35395e5c21dc4672ed}\label{class_client_a5b30276c1ed1fe35395e5c21dc4672ed}} 
+void {\bfseries create\+Socket} (int port)
+\item 
+void \mbox{\hyperlink{class_client_a295ad322b3058176ab66a39ba0362233}{create\+Server\+Address}} (int port)
+\begin{DoxyCompactList}\small\item\em Creates server addresses based on the given port. \end{DoxyCompactList}\item 
+size\+\_\+t \mbox{\hyperlink{class_client_ab766fd85c3b8ba1987e94fdb622a71f2}{send\+Data}} (const char $\ast$data, int socket\+Index)
+\begin{DoxyCompactList}\small\item\em Sends data over a socket to the specified socket index. \end{DoxyCompactList}\item 
+size\+\_\+t \mbox{\hyperlink{class_client_a4c7abcc5a6073c4817719f5d60b2303c}{send\+Data}} (std\+::vector$<$ char $>$ data, int socket\+Index)
+\begin{DoxyCompactList}\small\item\em Sends data over a socket to the specified socket index. \end{DoxyCompactList}\item 
+void $\ast$ \mbox{\hyperlink{class_client_a8f7364c121c2922dab42aac2f4960054}{receive\+Data}} (int address\+Index)
+\begin{DoxyCompactList}\small\item\em Receives data from the specified address index. \end{DoxyCompactList}\item 
+\mbox{\Hypertarget{class_client_a840e519ca781888cbd54181572ebe3a7}\label{class_client_a840e519ca781888cbd54181572ebe3a7}} 
+{\bfseries $\sim$\+Client} ()
+\begin{DoxyCompactList}\small\item\em Destroys the \mbox{\hyperlink{class_client}{Client}} object and closes the client socket. \end{DoxyCompactList}\item 
+\mbox{\Hypertarget{class_client_a55ddb5351835839ecce2e2ae7d5f5919}\label{class_client_a55ddb5351835839ecce2e2ae7d5f5919}} 
+std\+::vector$<$ char $>$ {\bfseries get\+Com\+Buffer} ()
+\item 
+\mbox{\Hypertarget{class_client_adf54d66d62ba1cbbf6db399013d77151}\label{class_client_adf54d66d62ba1cbbf6db399013d77151}} 
+std\+::string {\bfseries get\+Set\+Buffer} ()
+\end{DoxyCompactItemize}
+\doxysubsection*{Static Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+static void $\ast$ \mbox{\hyperlink{class_client_a09876eeeb6d6b5919974e6871cd626cd}{receive\+Data\+Static}} (void $\ast$context)
+\begin{DoxyCompactList}\small\item\em Static method for receiving data (to be used with threads). \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Additional Inherited Members}
+
+
+\doxysubsection{Detailed Description}
+Class representing a client for sending and receiving data over sockets. 
+
+This class inherits from \mbox{\hyperlink{class_subject}{Subject}} and \mbox{\hyperlink{class_dismissable}{Dismissable}} classes. 
+
+\doxysubsection{Member Function Documentation}
+\mbox{\Hypertarget{class_client_a295ad322b3058176ab66a39ba0362233}\label{class_client_a295ad322b3058176ab66a39ba0362233}} 
+\index{Client@{Client}!createServerAddress@{createServerAddress}}
+\index{createServerAddress@{createServerAddress}!Client@{Client}}
+\doxysubsubsection{\texorpdfstring{createServerAddress()}{createServerAddress()}}
+{\footnotesize\ttfamily void Client\+::create\+Server\+Address (\begin{DoxyParamCaption}\item[{int}]{port }\end{DoxyParamCaption})}
+
+
+
+Creates server addresses based on the given port. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em port} & Port number for the server. \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{class_client_a8f7364c121c2922dab42aac2f4960054}\label{class_client_a8f7364c121c2922dab42aac2f4960054}} 
+\index{Client@{Client}!receiveData@{receiveData}}
+\index{receiveData@{receiveData}!Client@{Client}}
+\doxysubsubsection{\texorpdfstring{receiveData()}{receiveData()}}
+{\footnotesize\ttfamily void $\ast$ Client\+::receive\+Data (\begin{DoxyParamCaption}\item[{int}]{address\+Index }\end{DoxyParamCaption})}
+
+
+
+Receives data from the specified address index. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em address\+Index} & Index of the address from which data is to be received. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+A pointer to the received data. 
+\end{DoxyReturn}
+\mbox{\Hypertarget{class_client_a09876eeeb6d6b5919974e6871cd626cd}\label{class_client_a09876eeeb6d6b5919974e6871cd626cd}} 
+\index{Client@{Client}!receiveDataStatic@{receiveDataStatic}}
+\index{receiveDataStatic@{receiveDataStatic}!Client@{Client}}
+\doxysubsubsection{\texorpdfstring{receiveDataStatic()}{receiveDataStatic()}}
+{\footnotesize\ttfamily void $\ast$ Client\+::receive\+Data\+Static (\begin{DoxyParamCaption}\item[{void $\ast$}]{context }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+
+
+Static method for receiving data (to be used with threads). 
+
+
+\begin{DoxyParams}{Parameters}
+{\em context} & A pointer to the \mbox{\hyperlink{class_client}{Client}} object. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+A pointer to void. 
+\end{DoxyReturn}
+\mbox{\Hypertarget{class_client_ab766fd85c3b8ba1987e94fdb622a71f2}\label{class_client_ab766fd85c3b8ba1987e94fdb622a71f2}} 
+\index{Client@{Client}!sendData@{sendData}}
+\index{sendData@{sendData}!Client@{Client}}
+\doxysubsubsection{\texorpdfstring{sendData()}{sendData()}\hspace{0.1cm}{\footnotesize\ttfamily [1/2]}}
+{\footnotesize\ttfamily size\+\_\+t Client\+::send\+Data (\begin{DoxyParamCaption}\item[{const char $\ast$}]{data,  }\item[{int}]{socket\+Index }\end{DoxyParamCaption})}
+
+
+
+Sends data over a socket to the specified socket index. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em data} & Pointer to the data to be sent. \\
+\hline
+{\em socket\+Index} & Index of the socket to which data is to be sent. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+The number of bytes sent. 
+\end{DoxyReturn}
+\mbox{\Hypertarget{class_client_a4c7abcc5a6073c4817719f5d60b2303c}\label{class_client_a4c7abcc5a6073c4817719f5d60b2303c}} 
+\index{Client@{Client}!sendData@{sendData}}
+\index{sendData@{sendData}!Client@{Client}}
+\doxysubsubsection{\texorpdfstring{sendData()}{sendData()}\hspace{0.1cm}{\footnotesize\ttfamily [2/2]}}
+{\footnotesize\ttfamily size\+\_\+t Client\+::send\+Data (\begin{DoxyParamCaption}\item[{std\+::vector$<$ char $>$}]{data,  }\item[{int}]{socket\+Index }\end{DoxyParamCaption})}
+
+
+
+Sends data over a socket to the specified socket index. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em data} & Vector containing the data to be sent. \\
+\hline
+{\em socket\+Index} & Index of the socket to which data is to be sent. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+The number of bytes sent. 
+\end{DoxyReturn}
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+Client.\+h\item 
+Client.\+cpp\end{DoxyCompactItemize}

@@ -1,0 +1,49 @@
+\hypertarget{_servo_8h_source}{}\doxysection{Servo.\+h}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{1 \textcolor{preprocessor}{\#ifndef SERVO\_H}}
+\DoxyCodeLine{2 \textcolor{preprocessor}{\#define SERVO\_H}}
+\DoxyCodeLine{3 }
+\DoxyCodeLine{4 \textcolor{preprocessor}{\#include <iostream>}}
+\DoxyCodeLine{5 \textcolor{preprocessor}{\#include <pigpio.h>}}
+\DoxyCodeLine{6 \textcolor{preprocessor}{\#include <unistd.h>}}
+\DoxyCodeLine{7 }
+\DoxyCodeLine{8 \textcolor{preprocessor}{\#include "{}Motor.h"{}}}
+\DoxyCodeLine{9 \textcolor{preprocessor}{\#include "{}Config.h"{}}}
+\DoxyCodeLine{10 }
+\DoxyCodeLine{17 \textcolor{keyword}{class }\mbox{\hyperlink{class_servo}{Servo}} : \textcolor{keyword}{public} \mbox{\hyperlink{class_motor}{Motor}} \{}
+\DoxyCodeLine{18 \textcolor{keyword}{public}:}
+\DoxyCodeLine{19     \textcolor{comment}{// CONSTRUCTOR}}
+\DoxyCodeLine{23 \textcolor{comment}{}    \mbox{\hyperlink{class_servo_a70b2b17657cf258cdcb57503bcf62cd2}{Servo}}();}
+\DoxyCodeLine{24 }
+\DoxyCodeLine{25     \textcolor{comment}{// MOVEMENT}}
+\DoxyCodeLine{32 \textcolor{comment}{}    \textcolor{keyword}{static} \textcolor{keywordtype}{void}* \mbox{\hyperlink{class_servo_ac8038ef5a39881476cdc2deed63a27d2}{move\_handlerStatic}}(\textcolor{keywordtype}{void}* context);}
+\DoxyCodeLine{33     \textcolor{keywordtype}{void}* move\_handler();}
+\DoxyCodeLine{34 }
+\DoxyCodeLine{38     \textcolor{keywordtype}{void} \mbox{\hyperlink{class_servo_a0c723ba16444c90137e322f338382b92}{move\_cw}}() \textcolor{keyword}{override};}
+\DoxyCodeLine{39 }
+\DoxyCodeLine{43     \textcolor{keywordtype}{void} \mbox{\hyperlink{class_servo_ae46316bd214e9d0ce1a6e6e0e0dfddf4}{move\_ccw}}() \textcolor{keyword}{override};}
+\DoxyCodeLine{44 }
+\DoxyCodeLine{48     \textcolor{keywordtype}{void} \mbox{\hyperlink{class_servo_a5488c84e54eeccd4bd7d481fdc961719}{reset}}();}
+\DoxyCodeLine{49 }
+\DoxyCodeLine{50     \textcolor{comment}{// SETTERS}}
+\DoxyCodeLine{56 \textcolor{comment}{}    \textcolor{keywordtype}{void} \mbox{\hyperlink{class_servo_af5ec79884a66db475de9bc864e9f6100}{set\_pulseWidth}}(\textcolor{keywordtype}{int} pulseWidth) \{ this-\/>pulseWidth = pulseWidth; \}}
+\DoxyCodeLine{57 }
+\DoxyCodeLine{63     \textcolor{keywordtype}{void} \mbox{\hyperlink{class_servo_ae99bd55a6d4a811361b1aa301f7a9199}{set\_sensitivity}}(\textcolor{keywordtype}{int} sensitivity)\textcolor{keyword}{ override }\{ this-\/>sensitivity = sensitivity; \}}
+\DoxyCodeLine{64 }
+\DoxyCodeLine{65     \textcolor{comment}{// GETTERS}}
+\DoxyCodeLine{71 \textcolor{comment}{}    \textcolor{keywordtype}{int} \mbox{\hyperlink{class_servo_a8cf1f4cf918497afeec5aa77035a654a}{get\_pulseWidth}}() \{ \textcolor{keywordflow}{return} this-\/>pulseWidth; \}}
+\DoxyCodeLine{72 }
+\DoxyCodeLine{78     \textcolor{keywordtype}{int} \mbox{\hyperlink{class_servo_afb3bc677d1d5f4310369acb79a6d50c8}{get\_sensitivity}}() \{ \textcolor{keywordflow}{return} this-\/>sensitivity; \}}
+\DoxyCodeLine{79 }
+\DoxyCodeLine{80     \textcolor{comment}{// DESTRUCTOR}}
+\DoxyCodeLine{84 \textcolor{comment}{}    \mbox{\hyperlink{class_servo_af35d51d683c1bc48d0ecc9643c62bb04}{\string~Servo}}() \textcolor{keyword}{override};}
+\DoxyCodeLine{85 }
+\DoxyCodeLine{86 \textcolor{keyword}{private}:}
+\DoxyCodeLine{87     \textcolor{keywordtype}{int} pulseWidth; }
+\DoxyCodeLine{88     \textcolor{keywordtype}{int} sensitivity; }
+\DoxyCodeLine{89 \};}
+\DoxyCodeLine{90 }
+\DoxyCodeLine{91 \textcolor{preprocessor}{\#endif }\textcolor{comment}{// SERVO\_H}}
+
+\end{DoxyCode}

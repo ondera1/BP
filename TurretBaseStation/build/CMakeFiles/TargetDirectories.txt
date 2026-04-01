@@ -1,0 +1,7 @@
+/home/ondera1/BP/TurretBaseStation/build/CMakeFiles/baseStation.dir
+/home/ondera1/BP/TurretBaseStation/build/CMakeFiles/edit_cache.dir
+/home/ondera1/BP/TurretBaseStation/build/CMakeFiles/rebuild_cache.dir
+/home/ondera1/BP/TurretBaseStation/build/CMakeFiles/list_install_components.dir
+/home/ondera1/BP/TurretBaseStation/build/CMakeFiles/install.dir
+/home/ondera1/BP/TurretBaseStation/build/CMakeFiles/install/local.dir
+/home/ondera1/BP/TurretBaseStation/build/CMakeFiles/install/strip.dir

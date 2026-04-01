@@ -1,0 +1,57 @@
+\hypertarget{_turret_builder_8h_source}{}\doxysection{Turret\+Builder.\+h}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{1 \textcolor{preprocessor}{\#ifndef TURRET\_BUILDER\_H}}
+\DoxyCodeLine{2 \textcolor{preprocessor}{\#define TURRET\_BUILDER\_H}}
+\DoxyCodeLine{3 }
+\DoxyCodeLine{4 \textcolor{preprocessor}{\#include <memory>}}
+\DoxyCodeLine{5 }
+\DoxyCodeLine{6 \textcolor{preprocessor}{\#include "{}Builder.h"{}}}
+\DoxyCodeLine{7 \textcolor{preprocessor}{\#include "{}Turret.h"{}}}
+\DoxyCodeLine{8 \textcolor{preprocessor}{\#include "{}Client.h"{}}}
+\DoxyCodeLine{9 \textcolor{preprocessor}{\#include "{}Camera.h"{}}}
+\DoxyCodeLine{10 \textcolor{preprocessor}{\#include "{}Servo.h"{}}}
+\DoxyCodeLine{11 \textcolor{preprocessor}{\#include "{}Stepper.h"{}}}
+\DoxyCodeLine{12 \textcolor{preprocessor}{\#include "{}Trigger.h"{}}}
+\DoxyCodeLine{13 \textcolor{preprocessor}{\#include "{}CommandHandler.h"{}}}
+\DoxyCodeLine{14 \textcolor{preprocessor}{\#include "{}ThreadsManager.h"{}}}
+\DoxyCodeLine{15 \textcolor{preprocessor}{\#include "{}CameraObserver.h"{}}}
+\DoxyCodeLine{16 \textcolor{preprocessor}{\#include "{}ClientObserver.h"{}}}
+\DoxyCodeLine{17 \textcolor{preprocessor}{\#include "{}ClientObserverSH.h"{}}}
+\DoxyCodeLine{18 }
+\DoxyCodeLine{26 \textcolor{keyword}{class }\mbox{\hyperlink{class_turret_builder}{TurretBuilder}} : \textcolor{keyword}{public} \mbox{\hyperlink{class_builder}{Builder}} \{}
+\DoxyCodeLine{27 \textcolor{keyword}{public}:}
+\DoxyCodeLine{28     \textcolor{comment}{// CONSTRUCTOR}}
+\DoxyCodeLine{32 \textcolor{comment}{}    \mbox{\hyperlink{class_turret_builder_ad05fc30ff59b6527779c2d4d8c578f3c}{TurretBuilder}}();}
+\DoxyCodeLine{33 }
+\DoxyCodeLine{34     \textcolor{comment}{// METHODS}}
+\DoxyCodeLine{38 \textcolor{comment}{}    \textcolor{keywordtype}{void} \mbox{\hyperlink{class_turret_builder_a3e06923aebe8920165300235c85571a7}{produceClient}}() \textcolor{keyword}{override};}
+\DoxyCodeLine{39 }
+\DoxyCodeLine{43     \textcolor{keywordtype}{void} \mbox{\hyperlink{class_turret_builder_ac8b8b383bb12bcb4f9f019d4701a7db1}{produceCamera}}() \textcolor{keyword}{override};}
+\DoxyCodeLine{44 }
+\DoxyCodeLine{48     \textcolor{keywordtype}{void} \mbox{\hyperlink{class_turret_builder_a84ba822c8d3388a34b97ce1852f23a14}{produceServoMotor}}() \textcolor{keyword}{override};}
+\DoxyCodeLine{49 }
+\DoxyCodeLine{53     \textcolor{keywordtype}{void} \mbox{\hyperlink{class_turret_builder_a3bfc3184ffa6277624301e575583dd70}{produceStepperMotor}}() \textcolor{keyword}{override};}
+\DoxyCodeLine{54 }
+\DoxyCodeLine{58     \textcolor{keywordtype}{void} \mbox{\hyperlink{class_turret_builder_a6ec376db06b397b0ec7cf9a852f39943}{produceTrigger}}() \textcolor{keyword}{override};}
+\DoxyCodeLine{59 }
+\DoxyCodeLine{63     \textcolor{keywordtype}{void} \mbox{\hyperlink{class_turret_builder_ab51f16cb9001734da5d9d34f39634396}{produceCommandHandler}}() \textcolor{keyword}{override};}
+\DoxyCodeLine{64 }
+\DoxyCodeLine{68     \textcolor{keywordtype}{void} \mbox{\hyperlink{class_turret_builder_abfad3ef1d9124990cdec90e7e88af2b1}{produceSettingHandler}}() \textcolor{keyword}{override};}
+\DoxyCodeLine{69 }
+\DoxyCodeLine{73     \textcolor{keywordtype}{void} \mbox{\hyperlink{class_turret_builder_af54ef1275af073595ac50562957d03b1}{produceThreadsManager}}() \textcolor{keyword}{override};}
+\DoxyCodeLine{74 }
+\DoxyCodeLine{78     \textcolor{keywordtype}{void} \mbox{\hyperlink{class_turret_builder_a2a9e821f1df1d06fd547b07c701a953d}{attachObservers}}() \textcolor{keyword}{override};}
+\DoxyCodeLine{79 }
+\DoxyCodeLine{83     \textcolor{keywordtype}{void} \mbox{\hyperlink{class_turret_builder_a237056e2aa04f24b74a57f36073005d1}{reset}}();}
+\DoxyCodeLine{84 }
+\DoxyCodeLine{85     \textcolor{comment}{// GETTERS}}
+\DoxyCodeLine{91 \textcolor{comment}{}    std::unique\_ptr<Turret> \mbox{\hyperlink{class_turret_builder_a16cbb1128380aa5e9dfd98e1504bcb83}{getProduct}}() \{ \textcolor{keywordflow}{return} std::move(this-\/>turret); \}}
+\DoxyCodeLine{92 }
+\DoxyCodeLine{93 \textcolor{keyword}{private}:}
+\DoxyCodeLine{94     std::unique\_ptr<Turret> turret; }
+\DoxyCodeLine{95 \};}
+\DoxyCodeLine{96 }
+\DoxyCodeLine{97 \textcolor{preprocessor}{\#endif }\textcolor{comment}{// TURRET\_BUILDER\_H}}
+
+\end{DoxyCode}

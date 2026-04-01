@@ -1,0 +1,60 @@
+\hypertarget{class_observer}{}\doxysection{Observer Class Reference}
+\label{class_observer}\index{Observer@{Observer}}
+
+
+Interface for observer objects.  
+
+
+
+
+{\ttfamily \#include $<$Observer.\+h$>$}
+
+Inheritance diagram for Observer\+:\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[height=2.000000cm]{class_observer}
+\end{center}
+\end{figure}
+\doxysubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+virtual void \mbox{\hyperlink{class_observer_ae57eaed66de8024b3fe57df52755b11e}{update}} (\mbox{\hyperlink{class_subject}{Subject}} $\ast$subject)=0
+\begin{DoxyCompactList}\small\item\em Updates the observer with changes in the subject. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Public Attributes}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{class_observer_ac67c499a5b16953f268840890fd7e6ab}\label{class_observer_ac67c499a5b16953f268840890fd7e6ab}} 
+int {\bfseries id}
+\begin{DoxyCompactList}\small\item\em Unique identifier for the observer. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Interface for observer objects. 
+
+This interface defines a method for updating observers with changes in the subject. 
+
+\doxysubsection{Member Function Documentation}
+\mbox{\Hypertarget{class_observer_ae57eaed66de8024b3fe57df52755b11e}\label{class_observer_ae57eaed66de8024b3fe57df52755b11e}} 
+\index{Observer@{Observer}!update@{update}}
+\index{update@{update}!Observer@{Observer}}
+\doxysubsubsection{\texorpdfstring{update()}{update()}}
+{\footnotesize\ttfamily virtual void Observer\+::update (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{class_subject}{Subject}} $\ast$}]{subject }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+
+
+Updates the observer with changes in the subject. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em subject} & Pointer to the subject object. \\
+\hline
+\end{DoxyParams}
+
+
+Implemented in \mbox{\hyperlink{class_camera_observer_a37bb569edd619e01ea3bcf341b4e76de}{Camera\+Observer}}, \mbox{\hyperlink{class_client_observer_a9aaab5a27d22cf5d89c0f28c84f587ee}{Client\+Observer}}, and \mbox{\hyperlink{class_client_observer_s_h_a115d3322021c46fbe735b8dd96272927}{Client\+Observer\+SH}}.
+
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+Observer.\+h\end{DoxyCompactItemize}

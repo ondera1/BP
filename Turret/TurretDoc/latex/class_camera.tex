@@ -1,0 +1,121 @@
+\hypertarget{class_camera}{}\doxysection{Camera Class Reference}
+\label{class_camera}\index{Camera@{Camera}}
+
+
+Class for controlling the Raspberry Pi camera module.  
+
+
+
+
+{\ttfamily \#include $<$Camera.\+h$>$}
+
+Inheritance diagram for Camera\+:\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[height=2.000000cm]{class_camera}
+\end{center}
+\end{figure}
+\doxysubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{class_camera_a01f94c3543f56ede7af49dc778f19331}\label{class_camera_a01f94c3543f56ede7af49dc778f19331}} 
+{\bfseries Camera} ()
+\begin{DoxyCompactList}\small\item\em Constructs a new \mbox{\hyperlink{class_camera}{Camera}} object. \end{DoxyCompactList}\item 
+void $\ast$ \mbox{\hyperlink{class_camera_a291bc4adef6f3a8c9b05357156fd8bc3}{cap\+\_\+video}} ()
+\begin{DoxyCompactList}\small\item\em Captures video using the camera. \end{DoxyCompactList}\item 
+std\+::vector$<$ unsigned char $>$ \mbox{\hyperlink{class_camera_a919c9236260b23134ad3e71bf068c7c3}{get\+\_\+img\+\_\+buffer}} ()
+\begin{DoxyCompactList}\small\item\em Gets the image buffer captured by the camera. \end{DoxyCompactList}\item 
+uint16\+\_\+t \mbox{\hyperlink{class_camera_a4ffae6ef2c16661a0180544bbe0cfa53}{get\+Width}} ()
+\begin{DoxyCompactList}\small\item\em Gets the width of image captured by the camera. \end{DoxyCompactList}\item 
+uint16\+\_\+t \mbox{\hyperlink{class_camera_a91117b4f794ca9367a0f2410656253d0}{get\+Height}} ()
+\begin{DoxyCompactList}\small\item\em Gets the height of image captured by the camera. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Static Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+static void $\ast$ \mbox{\hyperlink{class_camera_a0bd4e3060ce379722d003f27589d1170}{cap\+\_\+video\+Static}} (void $\ast$context)
+\begin{DoxyCompactList}\small\item\em Static method for capturing video (to be used with threads). \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Additional Inherited Members}
+
+
+\doxysubsection{Detailed Description}
+Class for controlling the Raspberry Pi camera module. 
+
+This class provides functionality to capture video using the Raspberry Pi camera module. It inherits from \mbox{\hyperlink{class_subject}{Subject}} and \mbox{\hyperlink{class_dismissable}{Dismissable}} classes. 
+
+\doxysubsection{Member Function Documentation}
+\mbox{\Hypertarget{class_camera_a291bc4adef6f3a8c9b05357156fd8bc3}\label{class_camera_a291bc4adef6f3a8c9b05357156fd8bc3}} 
+\index{Camera@{Camera}!cap\_video@{cap\_video}}
+\index{cap\_video@{cap\_video}!Camera@{Camera}}
+\doxysubsubsection{\texorpdfstring{cap\_video()}{cap\_video()}}
+{\footnotesize\ttfamily void $\ast$ Camera\+::cap\+\_\+video (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Captures video using the camera. 
+
+\begin{DoxyReturn}{Returns}
+A pointer to void. 
+\end{DoxyReturn}
+\mbox{\Hypertarget{class_camera_a0bd4e3060ce379722d003f27589d1170}\label{class_camera_a0bd4e3060ce379722d003f27589d1170}} 
+\index{Camera@{Camera}!cap\_videoStatic@{cap\_videoStatic}}
+\index{cap\_videoStatic@{cap\_videoStatic}!Camera@{Camera}}
+\doxysubsubsection{\texorpdfstring{cap\_videoStatic()}{cap\_videoStatic()}}
+{\footnotesize\ttfamily void $\ast$ Camera\+::cap\+\_\+video\+Static (\begin{DoxyParamCaption}\item[{void $\ast$}]{context }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+
+
+Static method for capturing video (to be used with threads). 
+
+
+\begin{DoxyParams}{Parameters}
+{\em context} & A pointer to the \mbox{\hyperlink{class_camera}{Camera}} object. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+A pointer to void. 
+\end{DoxyReturn}
+\mbox{\Hypertarget{class_camera_a919c9236260b23134ad3e71bf068c7c3}\label{class_camera_a919c9236260b23134ad3e71bf068c7c3}} 
+\index{Camera@{Camera}!get\_img\_buffer@{get\_img\_buffer}}
+\index{get\_img\_buffer@{get\_img\_buffer}!Camera@{Camera}}
+\doxysubsubsection{\texorpdfstring{get\_img\_buffer()}{get\_img\_buffer()}}
+{\footnotesize\ttfamily std\+::vector$<$ unsigned char $>$ Camera\+::get\+\_\+img\+\_\+buffer (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Gets the image buffer captured by the camera. 
+
+\begin{DoxyReturn}{Returns}
+A vector containing the image buffer. 
+\end{DoxyReturn}
+\mbox{\Hypertarget{class_camera_a91117b4f794ca9367a0f2410656253d0}\label{class_camera_a91117b4f794ca9367a0f2410656253d0}} 
+\index{Camera@{Camera}!getHeight@{getHeight}}
+\index{getHeight@{getHeight}!Camera@{Camera}}
+\doxysubsubsection{\texorpdfstring{getHeight()}{getHeight()}}
+{\footnotesize\ttfamily uint16\+\_\+t Camera\+::get\+Height (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Gets the height of image captured by the camera. 
+
+\begin{DoxyReturn}{Returns}
+uint16\+\_\+t value of image height. 
+\end{DoxyReturn}
+\mbox{\Hypertarget{class_camera_a4ffae6ef2c16661a0180544bbe0cfa53}\label{class_camera_a4ffae6ef2c16661a0180544bbe0cfa53}} 
+\index{Camera@{Camera}!getWidth@{getWidth}}
+\index{getWidth@{getWidth}!Camera@{Camera}}
+\doxysubsubsection{\texorpdfstring{getWidth()}{getWidth()}}
+{\footnotesize\ttfamily uint16\+\_\+t Camera\+::get\+Width (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Gets the width of image captured by the camera. 
+
+\begin{DoxyReturn}{Returns}
+uint16\+\_\+t value of image width. 
+\end{DoxyReturn}
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+Camera.\+h\item 
+Camera.\+cpp\end{DoxyCompactItemize}

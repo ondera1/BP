@@ -1,0 +1,76 @@
+\hypertarget{class_client_observer}{}\doxysection{Client\+Observer Class Reference}
+\label{class_client_observer}\index{ClientObserver@{ClientObserver}}
+
+
+Class representing an observer for the \mbox{\hyperlink{class_client}{Client}} class.  
+
+
+
+
+{\ttfamily \#include $<$Client\+Observer.\+h$>$}
+
+Inheritance diagram for Client\+Observer\+:\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[height=2.000000cm]{class_client_observer}
+\end{center}
+\end{figure}
+\doxysubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{class_client_observer_a6c955a244c25d442133f90f41336281c}{Client\+Observer}} (\mbox{\hyperlink{class_command_handler}{Command\+Handler}} $\ast$ch)
+\begin{DoxyCompactList}\small\item\em Constructs a new \mbox{\hyperlink{class_client_observer}{Client\+Observer}} object. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_client_observer_a9aaab5a27d22cf5d89c0f28c84f587ee}{update}} (\mbox{\hyperlink{class_subject}{Subject}} $\ast$subject) override
+\begin{DoxyCompactList}\small\item\em Updates the observer with information from the subject. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Additional Inherited Members}
+
+
+\doxysubsection{Detailed Description}
+Class representing an observer for the \mbox{\hyperlink{class_client}{Client}} class. 
+
+This class implements the \mbox{\hyperlink{class_observer}{Observer}} interface and acts as an observer for changes in the \mbox{\hyperlink{class_client}{Client}} class. It is responsible for updating the associated \mbox{\hyperlink{class_command_handler}{Command\+Handler}} with information obtained from the client. 
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\mbox{\Hypertarget{class_client_observer_a6c955a244c25d442133f90f41336281c}\label{class_client_observer_a6c955a244c25d442133f90f41336281c}} 
+\index{ClientObserver@{ClientObserver}!ClientObserver@{ClientObserver}}
+\index{ClientObserver@{ClientObserver}!ClientObserver@{ClientObserver}}
+\doxysubsubsection{\texorpdfstring{ClientObserver()}{ClientObserver()}}
+{\footnotesize\ttfamily Client\+Observer\+::\+Client\+Observer (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{class_command_handler}{Command\+Handler}} $\ast$}]{ch }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Constructs a new \mbox{\hyperlink{class_client_observer}{Client\+Observer}} object. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em ch} & Pointer to the associated \mbox{\hyperlink{class_command_handler}{Command\+Handler}}. \\
+\hline
+\end{DoxyParams}
+
+
+\doxysubsection{Member Function Documentation}
+\mbox{\Hypertarget{class_client_observer_a9aaab5a27d22cf5d89c0f28c84f587ee}\label{class_client_observer_a9aaab5a27d22cf5d89c0f28c84f587ee}} 
+\index{ClientObserver@{ClientObserver}!update@{update}}
+\index{update@{update}!ClientObserver@{ClientObserver}}
+\doxysubsubsection{\texorpdfstring{update()}{update()}}
+{\footnotesize\ttfamily void Client\+Observer\+::update (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{class_subject}{Subject}} $\ast$}]{subject }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Updates the observer with information from the subject. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em subject} & Pointer to the subject being observed. \\
+\hline
+\end{DoxyParams}
+
+
+Implements \mbox{\hyperlink{class_observer_ae57eaed66de8024b3fe57df52755b11e}{Observer}}.
+
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+Client\+Observer.\+h\item 
+Client\+Observer.\+cpp\end{DoxyCompactItemize}

@@ -1,0 +1,38 @@
+\hypertarget{_setting_handler_8h_source}{}\doxysection{Setting\+Handler.\+h}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{1 \textcolor{preprocessor}{\#ifndef SETTINGS\_HANDLER\_H}}
+\DoxyCodeLine{2 \textcolor{preprocessor}{\#define SETTINGS\_HANDLER\_H}}
+\DoxyCodeLine{3 }
+\DoxyCodeLine{4 \textcolor{preprocessor}{\#include <vector>}}
+\DoxyCodeLine{5 \textcolor{preprocessor}{\#include <string>}}
+\DoxyCodeLine{6 }
+\DoxyCodeLine{7 \textcolor{preprocessor}{\#include "{}Camera.h"{}}}
+\DoxyCodeLine{8 \textcolor{preprocessor}{\#include "{}Servo.h"{}}}
+\DoxyCodeLine{9 \textcolor{preprocessor}{\#include "{}Stepper.h"{}}}
+\DoxyCodeLine{10 \textcolor{preprocessor}{\#include "{}Trigger.h"{}}}
+\DoxyCodeLine{11 \textcolor{preprocessor}{\#include "{}Utilities.h"{}}}
+\DoxyCodeLine{12 }
+\DoxyCodeLine{13 }
+\DoxyCodeLine{14 \textcolor{keyword}{class }\mbox{\hyperlink{class_setting_handler}{SettingHandler}} \{}
+\DoxyCodeLine{15 \textcolor{keyword}{public}:}
+\DoxyCodeLine{16 \textcolor{comment}{// CONSTRUCTOR}}
+\DoxyCodeLine{17     \mbox{\hyperlink{class_setting_handler}{SettingHandler}}() = \textcolor{keywordflow}{default};}
+\DoxyCodeLine{18 }
+\DoxyCodeLine{19 \textcolor{comment}{// METHODS}}
+\DoxyCodeLine{20     \textcolor{keywordtype}{void} set(std::string cmd);}
+\DoxyCodeLine{21 }
+\DoxyCodeLine{22 \textcolor{comment}{// SETTERS}}
+\DoxyCodeLine{23     \textcolor{keywordtype}{void} setCamera(\mbox{\hyperlink{class_camera}{Camera}}* camera) \{ this-\/>camera = camera; \};}
+\DoxyCodeLine{24     \textcolor{keywordtype}{void} setTrigger(\mbox{\hyperlink{class_trigger}{Trigger}}* trigger) \{ this-\/>trigger = trigger;\};}
+\DoxyCodeLine{25     \textcolor{keywordtype}{void} addMotor(\mbox{\hyperlink{class_motor}{Motor}}* motor) \{ this-\/>motors.push\_back(motor); \};}
+\DoxyCodeLine{26 }
+\DoxyCodeLine{27 \textcolor{keyword}{private}:}
+\DoxyCodeLine{28     \mbox{\hyperlink{class_camera}{Camera}}* camera;}
+\DoxyCodeLine{29     \mbox{\hyperlink{class_trigger}{Trigger}}* trigger;}
+\DoxyCodeLine{30     std::vector<Motor*> motors;}
+\DoxyCodeLine{31 \};}
+\DoxyCodeLine{32 }
+\DoxyCodeLine{33 \textcolor{preprocessor}{\#endif }\textcolor{comment}{//SETTINGS\_HANDLER\_H}}
+
+\end{DoxyCode}

@@ -1,0 +1,76 @@
+\hypertarget{class_camera_observer}{}\doxysection{Camera\+Observer Class Reference}
+\label{class_camera_observer}\index{CameraObserver@{CameraObserver}}
+
+
+Class representing an observer for the \mbox{\hyperlink{class_camera}{Camera}} class.  
+
+
+
+
+{\ttfamily \#include $<$Camera\+Observer.\+h$>$}
+
+Inheritance diagram for Camera\+Observer\+:\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[height=2.000000cm]{class_camera_observer}
+\end{center}
+\end{figure}
+\doxysubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{class_camera_observer_a037e5a76d0acc2caf659a1de5e91a46f}{Camera\+Observer}} (\mbox{\hyperlink{class_client}{Client}} $\ast$client)
+\begin{DoxyCompactList}\small\item\em Constructs a new \mbox{\hyperlink{class_camera_observer}{Camera\+Observer}} object. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_camera_observer_a37bb569edd619e01ea3bcf341b4e76de}{update}} (\mbox{\hyperlink{class_subject}{Subject}} $\ast$subject) override
+\begin{DoxyCompactList}\small\item\em Updates the observer with information from the subject. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Additional Inherited Members}
+
+
+\doxysubsection{Detailed Description}
+Class representing an observer for the \mbox{\hyperlink{class_camera}{Camera}} class. 
+
+This class implements the \mbox{\hyperlink{class_observer}{Observer}} interface and acts as an observer for changes in the \mbox{\hyperlink{class_camera}{Camera}} class. It is responsible for updating the associated client with information obtained from the camera. 
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\mbox{\Hypertarget{class_camera_observer_a037e5a76d0acc2caf659a1de5e91a46f}\label{class_camera_observer_a037e5a76d0acc2caf659a1de5e91a46f}} 
+\index{CameraObserver@{CameraObserver}!CameraObserver@{CameraObserver}}
+\index{CameraObserver@{CameraObserver}!CameraObserver@{CameraObserver}}
+\doxysubsubsection{\texorpdfstring{CameraObserver()}{CameraObserver()}}
+{\footnotesize\ttfamily Camera\+Observer\+::\+Camera\+Observer (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{class_client}{Client}} $\ast$}]{client }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [explicit]}}
+
+
+
+Constructs a new \mbox{\hyperlink{class_camera_observer}{Camera\+Observer}} object. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em client} & Pointer to the associated client. \\
+\hline
+\end{DoxyParams}
+
+
+\doxysubsection{Member Function Documentation}
+\mbox{\Hypertarget{class_camera_observer_a37bb569edd619e01ea3bcf341b4e76de}\label{class_camera_observer_a37bb569edd619e01ea3bcf341b4e76de}} 
+\index{CameraObserver@{CameraObserver}!update@{update}}
+\index{update@{update}!CameraObserver@{CameraObserver}}
+\doxysubsubsection{\texorpdfstring{update()}{update()}}
+{\footnotesize\ttfamily void Camera\+Observer\+::update (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{class_subject}{Subject}} $\ast$}]{subject }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Updates the observer with information from the subject. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em subject} & Pointer to the subject being observed. \\
+\hline
+\end{DoxyParams}
+
+
+Implements \mbox{\hyperlink{class_observer_ae57eaed66de8024b3fe57df52755b11e}{Observer}}.
+
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+Camera\+Observer.\+h\item 
+Camera\+Observer.\+cpp\end{DoxyCompactItemize}

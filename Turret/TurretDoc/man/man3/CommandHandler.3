@@ -1,0 +1,77 @@
+.TH "CommandHandler" 3 "Sun Apr 28 2024" "Turret" \" -*- nroff -*-
+.ad l
+.nh
+.SH NAME
+CommandHandler \- Class responsible for handling commands and managing motors\&.  
+
+.SH SYNOPSIS
+.br
+.PP
+.PP
+\fC#include <CommandHandler\&.h>\fP
+.PP
+Inherits \fBSubject\fP\&.
+.SS "Public Member Functions"
+
+.in +1c
+.ti -1c
+.RI "\fBCommandHandler\fP ()=default"
+.br
+.RI "Constructs a new \fBCommandHandler\fP object\&. "
+.ti -1c
+.RI "void \fBhandle\fP (std::string cmd)"
+.br
+.RI "Handles a command\&. "
+.ti -1c
+.RI "void \fBsetTrigger\fP (\fBTrigger\fP *trigger)"
+.br
+.RI "Sets the trigger for the \fBCommandHandler\fP\&. "
+.ti -1c
+.RI "void \fBaddMotor\fP (\fBMotor\fP *m)"
+.br
+.RI "Adds a motor to the \fBCommandHandler\fP\&. "
+.in -1c
+.SH "Detailed Description"
+.PP 
+Class responsible for handling commands and managing motors\&. 
+
+This class inherits from \fBSubject\fP and provides functionality to handle commands and manage motors such as \fBServo\fP and \fBStepper\fP motors\&. 
+.SH "Member Function Documentation"
+.PP 
+.SS "void CommandHandler::addMotor (\fBMotor\fP * m)"
+
+.PP
+Adds a motor to the \fBCommandHandler\fP\&. 
+.PP
+\fBParameters\fP
+.RS 4
+\fIm\fP Pointer to the \fBMotor\fP object to be added\&. 
+.RE
+.PP
+
+.SS "void CommandHandler::handle (std::string cmd)"
+
+.PP
+Handles a command\&. 
+.PP
+\fBParameters\fP
+.RS 4
+\fIcmd\fP The command to be handled\&. 
+.RE
+.PP
+
+.SS "void CommandHandler::setTrigger (\fBTrigger\fP * trigger)\fC [inline]\fP"
+
+.PP
+Sets the trigger for the \fBCommandHandler\fP\&. 
+.PP
+\fBParameters\fP
+.RS 4
+\fItrigger\fP Pointer to the \fBTrigger\fP object\&. 
+.RE
+.PP
+
+
+.SH "Author"
+.PP 
+Generated automatically by Doxygen for Turret from the source code\&.

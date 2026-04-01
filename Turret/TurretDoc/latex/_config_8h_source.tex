@@ -1,0 +1,90 @@
+\hypertarget{_config_8h_source}{}\doxysection{Config.\+h}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{1 \textcolor{preprocessor}{\#ifndef CONFIG\_H}}
+\DoxyCodeLine{2 \textcolor{preprocessor}{\#define CONFIG\_H}}
+\DoxyCodeLine{3 }
+\DoxyCodeLine{4 \textcolor{comment}{//-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/ CAMERA -\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/}}
+\DoxyCodeLine{5 }
+\DoxyCodeLine{6 \textcolor{preprocessor}{\#define CAM\_WIDTH 640}}
+\DoxyCodeLine{7 \textcolor{preprocessor}{\#define CAM\_HEIGHT 480}}
+\DoxyCodeLine{8 }
+\DoxyCodeLine{9 \textcolor{comment}{//-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/}}
+\DoxyCodeLine{10 }
+\DoxyCodeLine{11 \textcolor{comment}{//-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/ TRIGGER -\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/}}
+\DoxyCodeLine{12 }
+\DoxyCodeLine{13 \textcolor{preprocessor}{\#define TRIGGER\_PIN 21}}
+\DoxyCodeLine{14 \textcolor{preprocessor}{\#define SEMI\_AUTO\_DELAY 45000 }\textcolor{comment}{//μs}}
+\DoxyCodeLine{15 \textcolor{preprocessor}{\#define FULL\_AUTO\_DELAY 1000000 }\textcolor{comment}{//μs}}
+\DoxyCodeLine{16 \textcolor{preprocessor}{\#define RPB 3}}
+\DoxyCodeLine{17 }
+\DoxyCodeLine{18 \textcolor{comment}{//-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/}}
+\DoxyCodeLine{19 }
+\DoxyCodeLine{20 \textcolor{comment}{//-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/ MOTOR -\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/}}
+\DoxyCodeLine{21 }
+\DoxyCodeLine{22 \textcolor{keyword}{enum} MotorSensitivity \{}
+\DoxyCodeLine{23     M\_LOW = 10,}
+\DoxyCodeLine{24     M\_MEDIUM = 50,}
+\DoxyCodeLine{25     M\_HIGH = 100,}
+\DoxyCodeLine{26 \};}
+\DoxyCodeLine{27 }
+\DoxyCodeLine{28 \textcolor{comment}{//-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/}}
+\DoxyCodeLine{29 }
+\DoxyCodeLine{30 \textcolor{comment}{//-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/ SERVO -\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/}}
+\DoxyCodeLine{31 }
+\DoxyCodeLine{32 \textcolor{preprocessor}{\#define SERVO\_PIN 18                        }\textcolor{comment}{//pmw pin}}
+\DoxyCodeLine{33 }
+\DoxyCodeLine{34 \textcolor{preprocessor}{\#define SERVO\_RANGE\_MIN 1400}}
+\DoxyCodeLine{35 \textcolor{preprocessor}{\#define SERVO\_CENTER 1600              }\textcolor{comment}{//home position           }}
+\DoxyCodeLine{36 \textcolor{preprocessor}{\#define SERVO\_RANGE\_MAX 2500}}
+\DoxyCodeLine{37 }
+\DoxyCodeLine{38 \textcolor{comment}{//-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/}}
+\DoxyCodeLine{39 }
+\DoxyCodeLine{40 \textcolor{comment}{//-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/ STEPPER -\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/}}
+\DoxyCodeLine{41 }
+\DoxyCodeLine{42 \textcolor{preprocessor}{\#define L298N\_PIN\_1 4}}
+\DoxyCodeLine{43 \textcolor{preprocessor}{\#define L298N\_PIN\_2 17}}
+\DoxyCodeLine{44 \textcolor{preprocessor}{\#define L298N\_PIN\_3 27}}
+\DoxyCodeLine{45 \textcolor{preprocessor}{\#define L298N\_PIN\_4 22}}
+\DoxyCodeLine{46 }
+\DoxyCodeLine{47 \textcolor{preprocessor}{\#define CW\_SEQUENCE \{\{1 , 0 , 0 , 0\}, \(\backslash\)}}
+\DoxyCodeLine{48 \textcolor{preprocessor}{                     \{0 , 0 , 1 , 0\}, \(\backslash\)}}
+\DoxyCodeLine{49 \textcolor{preprocessor}{                     \{0 , 1 , 0 , 0\}, \(\backslash\)}}
+\DoxyCodeLine{50 \textcolor{preprocessor}{                     \{0 , 0 , 0 , 1\}\} \(\backslash\)}}
+\DoxyCodeLine{51 \textcolor{preprocessor}{}}
+\DoxyCodeLine{52 \textcolor{preprocessor}{\#define CCW\_SEQUENCE \{\{0 , 0 , 0 , 1\}, \(\backslash\)}}
+\DoxyCodeLine{53 \textcolor{preprocessor}{                      \{0 , 1 , 0 , 0\}, \(\backslash\)}}
+\DoxyCodeLine{54 \textcolor{preprocessor}{                      \{0 , 0 , 1 , 0\}, \(\backslash\)}}
+\DoxyCodeLine{55 \textcolor{preprocessor}{                      \{1 , 0 , 0 , 0\}\} \(\backslash\)}}
+\DoxyCodeLine{56 \textcolor{preprocessor}{}}
+\DoxyCodeLine{57 \textcolor{preprocessor}{\#define STOP\_SEQUENCE \{\{1 , 1 , 1 , 1\}, \(\backslash\)}}
+\DoxyCodeLine{58 \textcolor{preprocessor}{                       \{1 , 1 , 1 , 1\}, \(\backslash\)}}
+\DoxyCodeLine{59 \textcolor{preprocessor}{                       \{1 , 1 , 1 , 1\}, \(\backslash\)}}
+\DoxyCodeLine{60 \textcolor{preprocessor}{                       \{1 , 1 , 1 , 1\}\} \(\backslash\)}}
+\DoxyCodeLine{61 \textcolor{preprocessor}{}}
+\DoxyCodeLine{62 \textcolor{keyword}{enum} StepperDelay \{}
+\DoxyCodeLine{63     ST\_D\_SHORT = 500,}
+\DoxyCodeLine{64     ST\_D\_MEDIUM = 1000,}
+\DoxyCodeLine{65     ST\_D\_LONG = 2000,}
+\DoxyCodeLine{66 \};}
+\DoxyCodeLine{67 }
+\DoxyCodeLine{68 \textcolor{comment}{//-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/}}
+\DoxyCodeLine{69 }
+\DoxyCodeLine{70 \textcolor{comment}{//-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/ CLIENT -\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/}}
+\DoxyCodeLine{71 }
+\DoxyCodeLine{72 \textcolor{preprocessor}{\#define MY\_IP "{}192.168.2.2"{}} \textcolor{comment}{//"{}10.42.0.175"{}}}
+\DoxyCodeLine{73 \textcolor{preprocessor}{\#define SERVER\_IP "{}192.168.2.3"{}}}
+\DoxyCodeLine{74 }
+\DoxyCodeLine{75 \textcolor{preprocessor}{\#define CAM\_PORT 1025}}
+\DoxyCodeLine{76 \textcolor{preprocessor}{\#define COM\_PORT 1026}}
+\DoxyCodeLine{77 \textcolor{preprocessor}{\#define SET\_PORT 1027}}
+\DoxyCodeLine{78 }
+\DoxyCodeLine{79 \textcolor{preprocessor}{\#define MAX\_BUFFER\_SIZE 65000}}
+\DoxyCodeLine{80 }
+\DoxyCodeLine{81 \textcolor{comment}{//-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/}}
+\DoxyCodeLine{82 }
+\DoxyCodeLine{83 }
+\DoxyCodeLine{84 }
+\DoxyCodeLine{85 \textcolor{preprocessor}{\#endif }\textcolor{comment}{//CONFIG\_H}}
+
+\end{DoxyCode}

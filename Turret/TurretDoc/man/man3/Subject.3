@@ -1,0 +1,51 @@
+.TH "Subject" 3 "Sun Apr 28 2024" "Turret" \" -*- nroff -*-
+.ad l
+.nh
+.SH NAME
+Subject \- Abstract class representing a subject observed by observers\&.  
+
+.SH SYNOPSIS
+.br
+.PP
+.PP
+\fC#include <Subject\&.h>\fP
+.PP
+Inherited by \fBCamera\fP, \fBClient\fP, and \fBCommandHandler\fP\&.
+.SS "Public Member Functions"
+
+.in +1c
+.ti -1c
+.RI "virtual void \fBattach\fP (std::shared_ptr< \fBObserver\fP > o)"
+.br
+.RI "Attaches an observer to the subject\&. "
+.ti -1c
+.RI "virtual void \fBnotify\fP ()"
+.br
+.RI "Notifies all attached observers of changes in the subject\&. "
+.ti -1c
+.RI "virtual void \fBnotify\fP (int observerId)"
+.br
+.RI "Notifies specified attached observer of changes in the subject\&. "
+.in -1c
+.SH "Detailed Description"
+.PP 
+Abstract class representing a subject observed by observers\&. 
+
+This class defines methods for attaching observers and notifying them of changes\&. 
+.SH "Member Function Documentation"
+.PP 
+.SS "void Subject::attach (std::shared_ptr< \fBObserver\fP > o)\fC [virtual]\fP"
+
+.PP
+Attaches an observer to the subject\&. 
+.PP
+\fBParameters\fP
+.RS 4
+\fIo\fP Pointer to the observer to be attached\&. 
+.RE
+.PP
+
+
+.SH "Author"
+.PP 
+Generated automatically by Doxygen for Turret from the source code\&.

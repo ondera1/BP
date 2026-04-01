@@ -1,0 +1,29 @@
+\hypertarget{_motor_8h_source}{}\doxysection{Motor.\+h}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{1 \textcolor{preprocessor}{\#ifndef MOTOR\_H}}
+\DoxyCodeLine{2 \textcolor{preprocessor}{\#define MOTOR\_H}}
+\DoxyCodeLine{3 }
+\DoxyCodeLine{4 \textcolor{preprocessor}{\#include "{}Dismissable.h"{}}}
+\DoxyCodeLine{5 }
+\DoxyCodeLine{6 \textcolor{keyword}{enum} MotorType \{}
+\DoxyCodeLine{7     SERVO,}
+\DoxyCodeLine{8     STEPPER}
+\DoxyCodeLine{9 \};}
+\DoxyCodeLine{10 }
+\DoxyCodeLine{17 \textcolor{keyword}{class }\mbox{\hyperlink{class_motor}{Motor}} : \textcolor{keyword}{public} \mbox{\hyperlink{class_dismissable}{Dismissable}} \{}
+\DoxyCodeLine{18 \textcolor{keyword}{public}:}
+\DoxyCodeLine{22     \textcolor{keyword}{virtual} \textcolor{keywordtype}{void} \mbox{\hyperlink{class_motor_a86395caddf79893ca3597f1ba8fb7f2e}{move\_cw}}() = 0;}
+\DoxyCodeLine{23 }
+\DoxyCodeLine{27     \textcolor{keyword}{virtual} \textcolor{keywordtype}{void} \mbox{\hyperlink{class_motor_a4c45dc991b1799a90a7b7ce2de9629d7}{move\_ccw}}() = 0;}
+\DoxyCodeLine{28 }
+\DoxyCodeLine{34     \textcolor{keyword}{virtual} \textcolor{keywordtype}{void} \mbox{\hyperlink{class_motor_ae25cd74ba4ecc325bcd39b6a3e3e709f}{set\_sensitivity}}(\textcolor{keywordtype}{int} sensitivity) = 0;}
+\DoxyCodeLine{35 }
+\DoxyCodeLine{39     \textcolor{keyword}{virtual} \mbox{\hyperlink{class_motor_a3135cf1bc9a3c68e1db0214c00a2b50f}{\string~Motor}}() \{\}}
+\DoxyCodeLine{40 }
+\DoxyCodeLine{41     \textcolor{keywordtype}{int} \mbox{\hyperlink{class_motor_a023a4bd534083f87becaef565b8415c7}{motorType}}; }
+\DoxyCodeLine{42 \};}
+\DoxyCodeLine{43 }
+\DoxyCodeLine{44 \textcolor{preprocessor}{\#endif }\textcolor{comment}{// MOTOR\_H}}
+
+\end{DoxyCode}

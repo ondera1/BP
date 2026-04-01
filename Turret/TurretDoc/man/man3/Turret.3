@@ -1,0 +1,207 @@
+.TH "Turret" 3 "Sun Apr 28 2024" "Turret" \" -*- nroff -*-
+.ad l
+.nh
+.SH NAME
+Turret \- Class representing a turret system\&.  
+
+.SH SYNOPSIS
+.br
+.PP
+.PP
+\fC#include <Turret\&.h>\fP
+.SS "Public Member Functions"
+
+.in +1c
+.ti -1c
+.RI "\fBTurret\fP ()=default"
+.br
+.RI "Constructs a new \fBTurret\fP object\&. "
+.ti -1c
+.RI "void \fBrun\fP ()"
+.br
+.RI "Runs the turret system\&. "
+.ti -1c
+.RI "void \fBgoIdle\fP ()"
+.br
+.RI "Puts the turret system into idle state\&. "
+.ti -1c
+.RI "void \fBsetClient\fP (std::unique_ptr< \fBClient\fP > client)"
+.br
+.RI "Sets the client of the turret system\&. "
+.ti -1c
+.RI "void \fBsetCamera\fP (std::unique_ptr< \fBCamera\fP > camera)"
+.br
+.RI "Sets the camera of the turret system\&. "
+.ti -1c
+.RI "void \fBaddMotor\fP (std::unique_ptr< \fBMotor\fP > motor)"
+.br
+.RI "Adds a motor to the turret system\&. "
+.ti -1c
+.RI "void \fBsetTrigger\fP (std::unique_ptr< \fBTrigger\fP > trigger)"
+.br
+.RI "Sets the trigger of the turret system\&. "
+.ti -1c
+.RI "void \fBsetCommandHandler\fP (std::unique_ptr< \fBCommandHandler\fP > cmdHandler)"
+.br
+.RI "Sets the command handler of the turret system\&. "
+.ti -1c
+.RI "void \fBsetSettingHandler\fP (std::unique_ptr< \fBSettingHandler\fP > setHandler)"
+.br
+.RI "Sets the settings handler of the turret system\&. "
+.ti -1c
+.RI "void \fBsetThreadsManager\fP (std::unique_ptr< \fBThreadsManager\fP > tManager)"
+.br
+.RI "Sets the threads manager of the turret system\&. "
+.ti -1c
+.RI "\fBClient\fP * \fBgetClient\fP ()"
+.br
+.RI "Gets the client of the turret system\&. "
+.ti -1c
+.RI "\fBCamera\fP * \fBgetCamera\fP ()"
+.br
+.RI "Gets the camera of the turret system\&. "
+.ti -1c
+.RI "\fBCommandHandler\fP * \fBgetCmdHandler\fP ()"
+.br
+.RI "Gets the command handler of the turret system\&. "
+.ti -1c
+.RI "\fBSettingHandler\fP * \fBgetSetHandler\fP ()"
+.br
+.RI "Gets the command handler of the turret system\&. "
+.ti -1c
+.RI "\fB~Turret\fP ()"
+.br
+.RI "Destroys the \fBTurret\fP object\&. "
+.in -1c
+.SH "Detailed Description"
+.PP 
+Class representing a turret system\&. 
+
+This class orchestrates the operation of a turret system, including controlling the client, camera, motors, trigger, command handler, and threads manager\&. 
+.SH "Member Function Documentation"
+.PP 
+.SS "void Turret::addMotor (std::unique_ptr< \fBMotor\fP > motor)\fC [inline]\fP"
+
+.PP
+Adds a motor to the turret system\&. 
+.PP
+\fBParameters\fP
+.RS 4
+\fImotor\fP Pointer to the motor object to be added\&. 
+.RE
+.PP
+
+.SS "\fBCamera\fP * Turret::getCamera ()\fC [inline]\fP"
+
+.PP
+Gets the camera of the turret system\&. 
+.PP
+\fBReturns\fP
+.RS 4
+Pointer to the camera object\&. 
+.RE
+.PP
+
+.SS "\fBClient\fP * Turret::getClient ()\fC [inline]\fP"
+
+.PP
+Gets the client of the turret system\&. 
+.PP
+\fBReturns\fP
+.RS 4
+Pointer to the client object\&. 
+.RE
+.PP
+
+.SS "\fBCommandHandler\fP * Turret::getCmdHandler ()\fC [inline]\fP"
+
+.PP
+Gets the command handler of the turret system\&. 
+.PP
+\fBReturns\fP
+.RS 4
+Pointer to the command handler object\&. 
+.RE
+.PP
+
+.SS "\fBSettingHandler\fP * Turret::getSetHandler ()\fC [inline]\fP"
+
+.PP
+Gets the command handler of the turret system\&. 
+.PP
+\fBReturns\fP
+.RS 4
+Pointer to the command handler object\&. 
+.RE
+.PP
+
+.SS "void Turret::setCamera (std::unique_ptr< \fBCamera\fP > camera)\fC [inline]\fP"
+
+.PP
+Sets the camera of the turret system\&. 
+.PP
+\fBParameters\fP
+.RS 4
+\fIcamera\fP Pointer to the camera object\&. 
+.RE
+.PP
+
+.SS "void Turret::setClient (std::unique_ptr< \fBClient\fP > client)\fC [inline]\fP"
+
+.PP
+Sets the client of the turret system\&. 
+.PP
+\fBParameters\fP
+.RS 4
+\fIclient\fP Pointer to the client object\&. 
+.RE
+.PP
+
+.SS "void Turret::setCommandHandler (std::unique_ptr< \fBCommandHandler\fP > cmdHandler)\fC [inline]\fP"
+
+.PP
+Sets the command handler of the turret system\&. 
+.PP
+\fBParameters\fP
+.RS 4
+\fIcmdHandler\fP Pointer to the command handler object\&. 
+.RE
+.PP
+
+.SS "void Turret::setSettingHandler (std::unique_ptr< \fBSettingHandler\fP > setHandler)\fC [inline]\fP"
+
+.PP
+Sets the settings handler of the turret system\&. 
+.PP
+\fBParameters\fP
+.RS 4
+\fIcmdHandler\fP Pointer to the command handler object\&. 
+.RE
+.PP
+
+.SS "void Turret::setThreadsManager (std::unique_ptr< \fBThreadsManager\fP > tManager)\fC [inline]\fP"
+
+.PP
+Sets the threads manager of the turret system\&. 
+.PP
+\fBParameters\fP
+.RS 4
+\fItManager\fP Pointer to the threads manager object\&. 
+.RE
+.PP
+
+.SS "void Turret::setTrigger (std::unique_ptr< \fBTrigger\fP > trigger)\fC [inline]\fP"
+
+.PP
+Sets the trigger of the turret system\&. 
+.PP
+\fBParameters\fP
+.RS 4
+\fItrigger\fP Pointer to the trigger object\&. 
+.RE
+.PP
+
+
+.SH "Author"
+.PP 
+Generated automatically by Doxygen for Turret from the source code\&.

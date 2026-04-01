@@ -1,0 +1,51 @@
+.TH "ThreadsManager" 3 "Sun Apr 28 2024" "Turret" \" -*- nroff -*-
+.ad l
+.nh
+.SH NAME
+ThreadsManager \- Class responsible for managing threads\&.  
+
+.SH SYNOPSIS
+.br
+.PP
+.PP
+\fC#include <ThreadsManager\&.h>\fP
+.SS "Public Member Functions"
+
+.in +1c
+.ti -1c
+.RI "\fBThreadsManager\fP ()=default"
+.br
+.RI "Constructs a new \fBThreadsManager\fP object\&. "
+.ti -1c
+.RI "void \fBcreateThread\fP (void *(*threadFunction)(void *), void *arg)"
+.br
+.RI "Creates a new thread with the specified thread function and argument\&. "
+.ti -1c
+.RI "void \fBjoinAllThreads\fP ()"
+.br
+.RI "Joins all created threads\&. "
+.in -1c
+.SH "Detailed Description"
+.PP 
+Class responsible for managing threads\&. 
+
+This class provides functionality to create and join threads\&. 
+.SH "Member Function Documentation"
+.PP 
+.SS "void ThreadsManager::createThread (void *(*)(void *) threadFunction, void * arg)"
+
+.PP
+Creates a new thread with the specified thread function and argument\&. 
+.PP
+\fBParameters\fP
+.RS 4
+\fIthreadFunction\fP Pointer to the function to be executed by the thread\&. 
+.br
+\fIarg\fP Pointer to the argument to be passed to the thread function\&. 
+.RE
+.PP
+
+
+.SH "Author"
+.PP 
+Generated automatically by Doxygen for Turret from the source code\&.

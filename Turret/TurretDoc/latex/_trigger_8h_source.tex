@@ -1,0 +1,43 @@
+\hypertarget{_trigger_8h_source}{}\doxysection{Trigger.\+h}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{1 \textcolor{preprocessor}{\#ifndef TRIGGER\_H}}
+\DoxyCodeLine{2 \textcolor{preprocessor}{\#define TRIGGER\_H}}
+\DoxyCodeLine{3 }
+\DoxyCodeLine{4 \textcolor{preprocessor}{\#include <iostream>}}
+\DoxyCodeLine{5 \textcolor{preprocessor}{\#include <pigpio.h>}}
+\DoxyCodeLine{6 \textcolor{preprocessor}{\#include <unistd.h>}}
+\DoxyCodeLine{7 }
+\DoxyCodeLine{8 \textcolor{preprocessor}{\#include "{}Dismissable.h"{}}}
+\DoxyCodeLine{9 \textcolor{preprocessor}{\#include "{}Config.h"{}}}
+\DoxyCodeLine{10 }
+\DoxyCodeLine{17 \textcolor{keyword}{class }\mbox{\hyperlink{class_trigger}{Trigger}} : \textcolor{keyword}{public} \mbox{\hyperlink{class_dismissable}{Dismissable}} \{}
+\DoxyCodeLine{18 \textcolor{keyword}{public}:}
+\DoxyCodeLine{19     \textcolor{comment}{// CONSTRUCTOR}}
+\DoxyCodeLine{23 \textcolor{comment}{}    \mbox{\hyperlink{class_trigger_afcf974790b6e846cd89eba5a802e7fa5}{Trigger}}();}
+\DoxyCodeLine{24 }
+\DoxyCodeLine{25     \textcolor{comment}{// METHODS}}
+\DoxyCodeLine{33 \textcolor{comment}{}    \textcolor{keywordtype}{void}* \mbox{\hyperlink{class_trigger_a5e6539f29d6b6e3d20f72d634d5b472c}{handleTrigger}}();}
+\DoxyCodeLine{34 }
+\DoxyCodeLine{41     \textcolor{keyword}{static} \textcolor{keywordtype}{void}* \mbox{\hyperlink{class_trigger_a77c786bdde0670b3800d20554a07d53f}{handleTriggerStatic}}(\textcolor{keywordtype}{void}* context);}
+\DoxyCodeLine{42 }
+\DoxyCodeLine{48     \textcolor{keywordtype}{void} \mbox{\hyperlink{class_trigger_aa291e48e2b59b0eb97094b59cf59908f}{fire}}();}
+\DoxyCodeLine{49 }
+\DoxyCodeLine{50     \textcolor{comment}{// SETTERS}}
+\DoxyCodeLine{54 \textcolor{comment}{}    \textcolor{keywordtype}{void} \mbox{\hyperlink{class_trigger_abb43ffc18a545766de230f9d8ac6591a}{setSemiAuto}}() \{ this-\/>delay = SEMI\_AUTO\_DELAY; \}}
+\DoxyCodeLine{55 }
+\DoxyCodeLine{59     \textcolor{keywordtype}{void} \mbox{\hyperlink{class_trigger_a0b1849e171bdd0e450ae3a92dc04de1c}{setFullAuto}}() \{ this-\/>delay = FULL\_AUTO\_DELAY; \}}
+\DoxyCodeLine{60 }
+\DoxyCodeLine{66     \textcolor{keywordtype}{void} \mbox{\hyperlink{class_trigger_abb22335b3e59daa9980b0db558f0b769}{setBurst}}() \{ this-\/>delay = SEMI\_AUTO\_DELAY * RPB; \}; \textcolor{comment}{// rpb = rounds per burst}}
+\DoxyCodeLine{67 }
+\DoxyCodeLine{68     \textcolor{comment}{// GETTERS}}
+\DoxyCodeLine{74 \textcolor{comment}{}    \textcolor{keywordtype}{int} \mbox{\hyperlink{class_trigger_abd846c049fb32a14005d97acfc6cfecc}{getDelay}}() \{ \textcolor{keywordflow}{return} this-\/>delay; \}}
+\DoxyCodeLine{75 }
+\DoxyCodeLine{76 \textcolor{keyword}{private}:}
+\DoxyCodeLine{77     \textcolor{keywordtype}{bool} shouldFire; }
+\DoxyCodeLine{78     \textcolor{keywordtype}{int} delay; }
+\DoxyCodeLine{79 \};}
+\DoxyCodeLine{80 }
+\DoxyCodeLine{81 \textcolor{preprocessor}{\#endif }\textcolor{comment}{// TRIGGER\_H}}
+
+\end{DoxyCode}

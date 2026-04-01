@@ -1,0 +1,25 @@
+\hypertarget{_client_observer_s_h_8h_source}{}\doxysection{Client\+Observer\+SH.\+h}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{1 \textcolor{preprocessor}{\#ifndef CLIENT\_OBSERVER\_SH\_H}}
+\DoxyCodeLine{2 \textcolor{preprocessor}{\#define CLIENT\_OBSERVER\_SH\_H}}
+\DoxyCodeLine{3 }
+\DoxyCodeLine{4 \textcolor{preprocessor}{\#include "{}Observer.h"{}}}
+\DoxyCodeLine{5 \textcolor{preprocessor}{\#include "{}SettingHandler.h"{}}}
+\DoxyCodeLine{6 \textcolor{preprocessor}{\#include "{}Client.h"{}}}
+\DoxyCodeLine{7 }
+\DoxyCodeLine{13 \textcolor{keyword}{class }\mbox{\hyperlink{class_client_observer_s_h}{ClientObserverSH}} : \textcolor{keyword}{public} \mbox{\hyperlink{class_observer}{Observer}} \{}
+\DoxyCodeLine{14 \textcolor{keyword}{public}:}
+\DoxyCodeLine{15     \textcolor{comment}{// CONSTRUCTOR}}
+\DoxyCodeLine{21 \textcolor{comment}{}    \mbox{\hyperlink{class_client_observer_s_h_a92ed238e2d4234cf008e234f528b039c}{ClientObserverSH}}(\mbox{\hyperlink{class_setting_handler}{SettingHandler}}* sh) : sh(sh) \{\};}
+\DoxyCodeLine{22 }
+\DoxyCodeLine{23     \textcolor{comment}{//  METHODS}}
+\DoxyCodeLine{32 \textcolor{comment}{}    \textcolor{keywordtype}{void} \mbox{\hyperlink{class_client_observer_s_h_a115d3322021c46fbe735b8dd96272927}{update}}(\mbox{\hyperlink{class_subject}{Subject}}* subject) \textcolor{keyword}{override};}
+\DoxyCodeLine{33 }
+\DoxyCodeLine{34 \textcolor{keyword}{private}:}
+\DoxyCodeLine{35     \mbox{\hyperlink{class_setting_handler}{SettingHandler}}* sh; }
+\DoxyCodeLine{36 \};}
+\DoxyCodeLine{37 }
+\DoxyCodeLine{38 \textcolor{preprocessor}{\#endif }\textcolor{comment}{//CLIENT\_OBSERVER\_SH\_H}}
+
+\end{DoxyCode}

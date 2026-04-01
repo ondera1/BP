@@ -1,0 +1,57 @@
+\hypertarget{class_subject}{}\doxysection{Subject Class Reference}
+\label{class_subject}\index{Subject@{Subject}}
+
+
+Abstract class representing a subject observed by observers.  
+
+
+
+
+{\ttfamily \#include $<$Subject.\+h$>$}
+
+Inheritance diagram for Subject\+:\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[height=2.000000cm]{class_subject}
+\end{center}
+\end{figure}
+\doxysubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+virtual void \mbox{\hyperlink{class_subject_a41b482937cdc4c9e4dc5039623d85917}{attach}} (std\+::shared\+\_\+ptr$<$ \mbox{\hyperlink{class_observer}{Observer}} $>$ o)
+\begin{DoxyCompactList}\small\item\em Attaches an observer to the subject. \end{DoxyCompactList}\item 
+\mbox{\Hypertarget{class_subject_af104c2baf37c7aa63b2ef6d32c2b3a9c}\label{class_subject_af104c2baf37c7aa63b2ef6d32c2b3a9c}} 
+virtual void {\bfseries notify} ()
+\begin{DoxyCompactList}\small\item\em Notifies all attached observers of changes in the subject. \end{DoxyCompactList}\item 
+\mbox{\Hypertarget{class_subject_a1ff3c9904e5eb863656b14a12487dfb5}\label{class_subject_a1ff3c9904e5eb863656b14a12487dfb5}} 
+virtual void {\bfseries notify} (int observer\+Id)
+\begin{DoxyCompactList}\small\item\em Notifies specified attached observer of changes in the subject. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Abstract class representing a subject observed by observers. 
+
+This class defines methods for attaching observers and notifying them of changes. 
+
+\doxysubsection{Member Function Documentation}
+\mbox{\Hypertarget{class_subject_a41b482937cdc4c9e4dc5039623d85917}\label{class_subject_a41b482937cdc4c9e4dc5039623d85917}} 
+\index{Subject@{Subject}!attach@{attach}}
+\index{attach@{attach}!Subject@{Subject}}
+\doxysubsubsection{\texorpdfstring{attach()}{attach()}}
+{\footnotesize\ttfamily void Subject\+::attach (\begin{DoxyParamCaption}\item[{std\+::shared\+\_\+ptr$<$ \mbox{\hyperlink{class_observer}{Observer}} $>$}]{o }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [virtual]}}
+
+
+
+Attaches an observer to the subject. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em o} & Pointer to the observer to be attached. \\
+\hline
+\end{DoxyParams}
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+Subject.\+h\item 
+Subject.\+cpp\end{DoxyCompactItemize}

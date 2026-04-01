@@ -1,0 +1,118 @@
+.TH "Builder" 3 "Sun Apr 28 2024" "Turret" \" -*- nroff -*-
+.ad l
+.nh
+.SH NAME
+Builder \- Abstract class for building components of a \fBTurret\fP using the \fBBuilder\fP pattern\&.  
+
+.SH SYNOPSIS
+.br
+.PP
+.PP
+\fC#include <Builder\&.h>\fP
+.PP
+Inherited by \fBTurretBuilder\fP\&.
+.SS "Public Member Functions"
+
+.in +1c
+.ti -1c
+.RI "virtual void \fBproduceClient\fP ()=0"
+.br
+.RI "Produces a client component\&. "
+.ti -1c
+.RI "virtual void \fBproduceCamera\fP ()=0"
+.br
+.RI "Produces a camera component\&. "
+.ti -1c
+.RI "virtual void \fBproduceServoMotor\fP ()=0"
+.br
+.RI "Produces a servo motor component\&. "
+.ti -1c
+.RI "virtual void \fBproduceStepperMotor\fP ()=0"
+.br
+.RI "Produces a stepper motor component\&. "
+.ti -1c
+.RI "virtual void \fBproduceTrigger\fP ()=0"
+.br
+.RI "Produces a trigger component\&. "
+.ti -1c
+.RI "virtual void \fBproduceCommandHandler\fP ()=0"
+.br
+.RI "Produces a command handler component\&. "
+.ti -1c
+.RI "virtual void \fBproduceSettingHandler\fP ()=0"
+.br
+.RI "Produces a settings handler component\&. "
+.ti -1c
+.RI "virtual void \fBproduceThreadsManager\fP ()=0"
+.br
+.RI "Produces a threads manager component\&. "
+.ti -1c
+.RI "virtual void \fBattachObservers\fP ()=0"
+.br
+.RI "Attaches observers to components\&. "
+.in -1c
+.SH "Detailed Description"
+.PP 
+Abstract class for building components of a \fBTurret\fP using the \fBBuilder\fP pattern\&. 
+
+This class defines a set of pure virtual functions for producing different components of a system\&. Concrete implementations of this class should provide implementations for these functions according to the specific requirements of the system being built\&. 
+.SH "Member Function Documentation"
+.PP 
+.SS "virtual void Builder::attachObservers ()\fC [pure virtual]\fP"
+
+.PP
+Attaches observers to components\&. 
+.PP
+Implemented in \fBTurretBuilder\fP\&.
+.SS "virtual void Builder::produceCamera ()\fC [pure virtual]\fP"
+
+.PP
+Produces a camera component\&. 
+.PP
+Implemented in \fBTurretBuilder\fP\&.
+.SS "virtual void Builder::produceClient ()\fC [pure virtual]\fP"
+
+.PP
+Produces a client component\&. 
+.PP
+Implemented in \fBTurretBuilder\fP\&.
+.SS "virtual void Builder::produceCommandHandler ()\fC [pure virtual]\fP"
+
+.PP
+Produces a command handler component\&. 
+.PP
+Implemented in \fBTurretBuilder\fP\&.
+.SS "virtual void Builder::produceServoMotor ()\fC [pure virtual]\fP"
+
+.PP
+Produces a servo motor component\&. 
+.PP
+Implemented in \fBTurretBuilder\fP\&.
+.SS "virtual void Builder::produceSettingHandler ()\fC [pure virtual]\fP"
+
+.PP
+Produces a settings handler component\&. 
+.PP
+Implemented in \fBTurretBuilder\fP\&.
+.SS "virtual void Builder::produceStepperMotor ()\fC [pure virtual]\fP"
+
+.PP
+Produces a stepper motor component\&. 
+.PP
+Implemented in \fBTurretBuilder\fP\&.
+.SS "virtual void Builder::produceThreadsManager ()\fC [pure virtual]\fP"
+
+.PP
+Produces a threads manager component\&. 
+.PP
+Implemented in \fBTurretBuilder\fP\&.
+.SS "virtual void Builder::produceTrigger ()\fC [pure virtual]\fP"
+
+.PP
+Produces a trigger component\&. 
+.PP
+Implemented in \fBTurretBuilder\fP\&.
+
+.SH "Author"
+.PP 
+Generated automatically by Doxygen for Turret from the source code\&.

@@ -1,0 +1,46 @@
+\hypertarget{_stepper_8h_source}{}\doxysection{Stepper.\+h}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{1 \textcolor{preprocessor}{\#ifndef STEPPER\_H}}
+\DoxyCodeLine{2 \textcolor{preprocessor}{\#define STEPPER\_H}}
+\DoxyCodeLine{3 }
+\DoxyCodeLine{4 \textcolor{preprocessor}{\#include <pigpio.h>}}
+\DoxyCodeLine{5 \textcolor{preprocessor}{\#include <string>}}
+\DoxyCodeLine{6 \textcolor{preprocessor}{\#include <vector>}}
+\DoxyCodeLine{7 \textcolor{preprocessor}{\#include <unistd.h>}}
+\DoxyCodeLine{8 \textcolor{preprocessor}{\#include <iostream>}}
+\DoxyCodeLine{9 }
+\DoxyCodeLine{10 \textcolor{preprocessor}{\#include "{}Motor.h"{}}}
+\DoxyCodeLine{11 \textcolor{preprocessor}{\#include "{}Config.h"{}}}
+\DoxyCodeLine{12 }
+\DoxyCodeLine{19 \textcolor{keyword}{class }\mbox{\hyperlink{class_stepper}{Stepper}} : \textcolor{keyword}{public} \mbox{\hyperlink{class_motor}{Motor}} \{}
+\DoxyCodeLine{20 \textcolor{keyword}{public}:}
+\DoxyCodeLine{21     \textcolor{comment}{// CONSTRUCTOR}}
+\DoxyCodeLine{25 \textcolor{comment}{}    \mbox{\hyperlink{class_stepper_af3be15bfd38efba27858cc5ec00d84b9}{Stepper}}();}
+\DoxyCodeLine{26 }
+\DoxyCodeLine{27     \textcolor{comment}{// MOVEMENT}}
+\DoxyCodeLine{34 \textcolor{comment}{}    \textcolor{keyword}{static} \textcolor{keywordtype}{void}* \mbox{\hyperlink{class_stepper_ab582b72350c70f2417d7ed608f10092f}{move\_handlerStatic}}(\textcolor{keywordtype}{void}* context);}
+\DoxyCodeLine{35     \textcolor{keywordtype}{void}* move\_handler();}
+\DoxyCodeLine{36 }
+\DoxyCodeLine{40     \textcolor{keywordtype}{void} \mbox{\hyperlink{class_stepper_a7d048db78e20e9892c804658f6c46309}{move\_cw}}() \textcolor{keyword}{override};}
+\DoxyCodeLine{41 }
+\DoxyCodeLine{45     \textcolor{keywordtype}{void} \mbox{\hyperlink{class_stepper_a64887bf33b0724cd841a9d969098f432}{move\_ccw}}() \textcolor{keyword}{override};}
+\DoxyCodeLine{46 }
+\DoxyCodeLine{50     \textcolor{keywordtype}{void} \mbox{\hyperlink{class_stepper_a7fb40f039654243d125d8295f8ed9bb1}{stop}}();}
+\DoxyCodeLine{51 }
+\DoxyCodeLine{52     \textcolor{comment}{// SETTERS}}
+\DoxyCodeLine{58 \textcolor{comment}{}    \textcolor{keywordtype}{void} \mbox{\hyperlink{class_stepper_ae222bb9ec7f6fe59fa9f230208d67f58}{set\_sensitivity}}(\textcolor{keywordtype}{int} sensitivity)\textcolor{keyword}{ override }\{ this-\/>sensitivity = sensitivity; \}}
+\DoxyCodeLine{59 }
+\DoxyCodeLine{60     \textcolor{comment}{// DESTRUCTOR}}
+\DoxyCodeLine{64 \textcolor{comment}{}    \mbox{\hyperlink{class_stepper_a74bb9b77d7bfe3416c852666a85d92f9}{\string~Stepper}}() \textcolor{keyword}{override};}
+\DoxyCodeLine{65 }
+\DoxyCodeLine{66 \textcolor{keyword}{private}:}
+\DoxyCodeLine{67     std::vector<std::vector<int>> sequence; }
+\DoxyCodeLine{68     \textcolor{keywordtype}{bool} defaultSequence; }
+\DoxyCodeLine{69     \textcolor{keywordtype}{int} sensitivity; }
+\DoxyCodeLine{70     \textcolor{keywordtype}{int} stepperDelay; }
+\DoxyCodeLine{71 \};}
+\DoxyCodeLine{72 }
+\DoxyCodeLine{73 \textcolor{preprocessor}{\#endif }\textcolor{comment}{// STEPPER\_H}}
+
+\end{DoxyCode}

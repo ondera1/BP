@@ -1,0 +1,51 @@
+\hypertarget{class_director}{}\doxysection{Director Class Reference}
+\label{class_director}\index{Director@{Director}}
+
+
+Class responsible for directing the construction process using a \mbox{\hyperlink{class_builder}{Builder}}.  
+
+
+
+
+{\ttfamily \#include $<$Director.\+h$>$}
+
+\doxysubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{class_director_a607a41fe5c42dd9ca7e256a11942a6d7}\label{class_director_a607a41fe5c42dd9ca7e256a11942a6d7}} 
+{\bfseries Director} ()
+\begin{DoxyCompactList}\small\item\em Constructs a new \mbox{\hyperlink{class_director}{Director}} object. \end{DoxyCompactList}\item 
+\mbox{\Hypertarget{class_director_a2bf2f7b7d86feba0e4f270bd053c0461}\label{class_director_a2bf2f7b7d86feba0e4f270bd053c0461}} 
+void {\bfseries build\+Minimal\+Turret} ()
+\begin{DoxyCompactList}\small\item\em Builds a minimal turret using the assigned \mbox{\hyperlink{class_builder}{Builder}}. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_director_a9bc4345917db8579eceb878d19519e30}{set\+Builder}} (\mbox{\hyperlink{class_builder}{Builder}} $\ast$builder)
+\begin{DoxyCompactList}\small\item\em Sets the \mbox{\hyperlink{class_builder}{Builder}} to be used by the \mbox{\hyperlink{class_director}{Director}}. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Class responsible for directing the construction process using a \mbox{\hyperlink{class_builder}{Builder}}. 
+
+This class coordinates the building process by invoking methods of a \mbox{\hyperlink{class_builder}{Builder}} object to construct a complex object step by step. 
+
+\doxysubsection{Member Function Documentation}
+\mbox{\Hypertarget{class_director_a9bc4345917db8579eceb878d19519e30}\label{class_director_a9bc4345917db8579eceb878d19519e30}} 
+\index{Director@{Director}!setBuilder@{setBuilder}}
+\index{setBuilder@{setBuilder}!Director@{Director}}
+\doxysubsubsection{\texorpdfstring{setBuilder()}{setBuilder()}}
+{\footnotesize\ttfamily void Director\+::set\+Builder (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{class_builder}{Builder}} $\ast$}]{builder }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Sets the \mbox{\hyperlink{class_builder}{Builder}} to be used by the \mbox{\hyperlink{class_director}{Director}}. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em builder} & Pointer to the \mbox{\hyperlink{class_builder}{Builder}} object. \\
+\hline
+\end{DoxyParams}
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+Director.\+h\item 
+Director.\+cpp\end{DoxyCompactItemize}

@@ -1,0 +1,128 @@
+\hypertarget{class_trigger}{}\doxysection{Trigger Class Reference}
+\label{class_trigger}\index{Trigger@{Trigger}}
+
+
+Class for handling trigger operations.  
+
+
+
+
+{\ttfamily \#include $<$Trigger.\+h$>$}
+
+Inheritance diagram for Trigger\+:\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[height=2.000000cm]{class_trigger}
+\end{center}
+\end{figure}
+\doxysubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{class_trigger_afcf974790b6e846cd89eba5a802e7fa5}\label{class_trigger_afcf974790b6e846cd89eba5a802e7fa5}} 
+{\bfseries Trigger} ()
+\begin{DoxyCompactList}\small\item\em Constructs a new \mbox{\hyperlink{class_trigger}{Trigger}} object. \end{DoxyCompactList}\item 
+void $\ast$ \mbox{\hyperlink{class_trigger_a5e6539f29d6b6e3d20f72d634d5b472c}{handle\+Trigger}} ()
+\begin{DoxyCompactList}\small\item\em Handles trigger operations. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_trigger_aa291e48e2b59b0eb97094b59cf59908f}{fire}} ()
+\begin{DoxyCompactList}\small\item\em Fires the trigger. \end{DoxyCompactList}\item 
+\mbox{\Hypertarget{class_trigger_abb43ffc18a545766de230f9d8ac6591a}\label{class_trigger_abb43ffc18a545766de230f9d8ac6591a}} 
+void {\bfseries set\+Semi\+Auto} ()
+\begin{DoxyCompactList}\small\item\em Sets the delay for semi-\/automatic firing mode. \end{DoxyCompactList}\item 
+\mbox{\Hypertarget{class_trigger_a0b1849e171bdd0e450ae3a92dc04de1c}\label{class_trigger_a0b1849e171bdd0e450ae3a92dc04de1c}} 
+void {\bfseries set\+Full\+Auto} ()
+\begin{DoxyCompactList}\small\item\em Sets the delay for fully automatic firing mode. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_trigger_abb22335b3e59daa9980b0db558f0b769}{set\+Burst}} ()
+\begin{DoxyCompactList}\small\item\em Sets the delay for burst firing mode. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{class_trigger_abd846c049fb32a14005d97acfc6cfecc}{get\+Delay}} ()
+\begin{DoxyCompactList}\small\item\em Gets the delay between shots. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Static Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+static void $\ast$ \mbox{\hyperlink{class_trigger_a77c786bdde0670b3800d20554a07d53f}{handle\+Trigger\+Static}} (void $\ast$context)
+\begin{DoxyCompactList}\small\item\em Static method for handling trigger operations (to be used with threads). \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Additional Inherited Members}
+
+
+\doxysubsection{Detailed Description}
+Class for handling trigger operations. 
+
+This class provides functionality for handling trigger operations such as firing shots. It inherits from \mbox{\hyperlink{class_dismissable}{Dismissable}} class. 
+
+\doxysubsection{Member Function Documentation}
+\mbox{\Hypertarget{class_trigger_aa291e48e2b59b0eb97094b59cf59908f}\label{class_trigger_aa291e48e2b59b0eb97094b59cf59908f}} 
+\index{Trigger@{Trigger}!fire@{fire}}
+\index{fire@{fire}!Trigger@{Trigger}}
+\doxysubsubsection{\texorpdfstring{fire()}{fire()}}
+{\footnotesize\ttfamily void Trigger\+::fire (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Fires the trigger. 
+
+This method triggers the firing action. \mbox{\Hypertarget{class_trigger_abd846c049fb32a14005d97acfc6cfecc}\label{class_trigger_abd846c049fb32a14005d97acfc6cfecc}} 
+\index{Trigger@{Trigger}!getDelay@{getDelay}}
+\index{getDelay@{getDelay}!Trigger@{Trigger}}
+\doxysubsubsection{\texorpdfstring{getDelay()}{getDelay()}}
+{\footnotesize\ttfamily int Trigger\+::get\+Delay (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Gets the delay between shots. 
+
+\begin{DoxyReturn}{Returns}
+Integer value representing the delay in microseconds. 
+\end{DoxyReturn}
+\mbox{\Hypertarget{class_trigger_a5e6539f29d6b6e3d20f72d634d5b472c}\label{class_trigger_a5e6539f29d6b6e3d20f72d634d5b472c}} 
+\index{Trigger@{Trigger}!handleTrigger@{handleTrigger}}
+\index{handleTrigger@{handleTrigger}!Trigger@{Trigger}}
+\doxysubsubsection{\texorpdfstring{handleTrigger()}{handleTrigger()}}
+{\footnotesize\ttfamily void $\ast$ Trigger\+::handle\+Trigger (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Handles trigger operations. 
+
+This method is the entry point for trigger handling functionality.
+
+\begin{DoxyReturn}{Returns}
+A pointer to void. 
+\end{DoxyReturn}
+\mbox{\Hypertarget{class_trigger_a77c786bdde0670b3800d20554a07d53f}\label{class_trigger_a77c786bdde0670b3800d20554a07d53f}} 
+\index{Trigger@{Trigger}!handleTriggerStatic@{handleTriggerStatic}}
+\index{handleTriggerStatic@{handleTriggerStatic}!Trigger@{Trigger}}
+\doxysubsubsection{\texorpdfstring{handleTriggerStatic()}{handleTriggerStatic()}}
+{\footnotesize\ttfamily void $\ast$ Trigger\+::handle\+Trigger\+Static (\begin{DoxyParamCaption}\item[{void $\ast$}]{context }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+
+
+Static method for handling trigger operations (to be used with threads). 
+
+
+\begin{DoxyParams}{Parameters}
+{\em context} & A pointer to the \mbox{\hyperlink{class_trigger}{Trigger}} object. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+A pointer to void. 
+\end{DoxyReturn}
+\mbox{\Hypertarget{class_trigger_abb22335b3e59daa9980b0db558f0b769}\label{class_trigger_abb22335b3e59daa9980b0db558f0b769}} 
+\index{Trigger@{Trigger}!setBurst@{setBurst}}
+\index{setBurst@{setBurst}!Trigger@{Trigger}}
+\doxysubsubsection{\texorpdfstring{setBurst()}{setBurst()}}
+{\footnotesize\ttfamily void Trigger\+::set\+Burst (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Sets the delay for burst firing mode. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em rounds} & Number of rounds per burst. \\
+\hline
+\end{DoxyParams}
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+Trigger.\+h\item 
+Trigger.\+cpp\end{DoxyCompactItemize}

@@ -1,0 +1,70 @@
+\hypertarget{_turret_8h_source}{}\doxysection{Turret.\+h}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{1 \textcolor{preprocessor}{\#ifndef TURRET\_H}}
+\DoxyCodeLine{2 \textcolor{preprocessor}{\#define TURRET\_H}}
+\DoxyCodeLine{3 }
+\DoxyCodeLine{4 \textcolor{preprocessor}{\#include <vector>}}
+\DoxyCodeLine{5 \textcolor{preprocessor}{\#include <memory>}}
+\DoxyCodeLine{6 }
+\DoxyCodeLine{7 \textcolor{preprocessor}{\#include "{}Client.h"{}}}
+\DoxyCodeLine{8 \textcolor{preprocessor}{\#include "{}Camera.h"{}}}
+\DoxyCodeLine{9 \textcolor{preprocessor}{\#include "{}Motor.h"{}}}
+\DoxyCodeLine{10 \textcolor{preprocessor}{\#include "{}Trigger.h"{}}}
+\DoxyCodeLine{11 \textcolor{preprocessor}{\#include "{}CommandHandler.h"{}}}
+\DoxyCodeLine{12 \textcolor{preprocessor}{\#include "{}SettingHandler.h"{}}}
+\DoxyCodeLine{13 \textcolor{preprocessor}{\#include "{}ThreadsManager.h"{}}}
+\DoxyCodeLine{14 }
+\DoxyCodeLine{15 \textcolor{preprocessor}{\#include <sys/time.h>}}
+\DoxyCodeLine{16 \textcolor{preprocessor}{\#include <ctime>}}
+\DoxyCodeLine{17 }
+\DoxyCodeLine{24 \textcolor{keyword}{class }\mbox{\hyperlink{class_turret}{Turret}} \{}
+\DoxyCodeLine{25 \textcolor{keyword}{public}:}
+\DoxyCodeLine{26     \textcolor{comment}{// CONSTRUCTOR}}
+\DoxyCodeLine{30 \textcolor{comment}{}    \mbox{\hyperlink{class_turret_a41d120e3f40430e64bd05c3d73c99e8c}{Turret}}() = \textcolor{keywordflow}{default};}
+\DoxyCodeLine{31 }
+\DoxyCodeLine{32     \textcolor{comment}{// METHODS}}
+\DoxyCodeLine{36 \textcolor{comment}{}    \textcolor{keywordtype}{void} \mbox{\hyperlink{class_turret_af883eba712d8aa065d3095b3bc7a7572}{run}}();}
+\DoxyCodeLine{37 }
+\DoxyCodeLine{41     \textcolor{keywordtype}{void} \mbox{\hyperlink{class_turret_af16f7b89b3fcda8575f0e02407b3a932}{goIdle}}();}
+\DoxyCodeLine{42     }
+\DoxyCodeLine{43     \textcolor{comment}{// SETTERS}}
+\DoxyCodeLine{49 \textcolor{comment}{}    \textcolor{keywordtype}{void} \mbox{\hyperlink{class_turret_ad589d1742a0a260ae17f7fa28c3acce1}{setClient}}(std::unique\_ptr<Client> client) \{ this-\/>client = std::move(client); \}}
+\DoxyCodeLine{50 }
+\DoxyCodeLine{56     \textcolor{keywordtype}{void} \mbox{\hyperlink{class_turret_a699ece6a3b9a13f54e051b43284982ca}{setCamera}}(std::unique\_ptr<Camera> camera) \{ this-\/>camera = std::move(camera); \}}
+\DoxyCodeLine{57 }
+\DoxyCodeLine{63     \textcolor{keywordtype}{void} \mbox{\hyperlink{class_turret_a95978770baccdba86cac4cf67d22d547}{addMotor}}(std::unique\_ptr<Motor> motor) \{ this-\/>motors.push\_back(std::move(motor)); \}}
+\DoxyCodeLine{64 }
+\DoxyCodeLine{70     \textcolor{keywordtype}{void} \mbox{\hyperlink{class_turret_a5acb611da0e71c4d8f6dfa67d9a42849}{setTrigger}}(std::unique\_ptr<Trigger> trigger) \{ this-\/>trigger = std::move(trigger); \}}
+\DoxyCodeLine{71 }
+\DoxyCodeLine{77     \textcolor{keywordtype}{void} \mbox{\hyperlink{class_turret_ada8f743de214bdc3e9ff84b7007d74a4}{setCommandHandler}}(std::unique\_ptr<CommandHandler> cmdHandler) \{ this-\/>cmdHandler = std::move(cmdHandler); \}}
+\DoxyCodeLine{78 }
+\DoxyCodeLine{84     \textcolor{keywordtype}{void} \mbox{\hyperlink{class_turret_ac86fc29c6e2152a6e8d53ba30b67dc84}{setSettingHandler}}(std::unique\_ptr<SettingHandler> setHandler) \{ this-\/>setHandler = std::move(setHandler); \}}
+\DoxyCodeLine{85 }
+\DoxyCodeLine{91     \textcolor{keywordtype}{void} \mbox{\hyperlink{class_turret_a14ae67dea98975664712c98ae4f13f5b}{setThreadsManager}}(std::unique\_ptr<ThreadsManager> tManager) \{ this-\/>tManager = std::move(tManager); \}}
+\DoxyCodeLine{92 }
+\DoxyCodeLine{93     \textcolor{comment}{// GETTERS}}
+\DoxyCodeLine{99 \textcolor{comment}{}    \mbox{\hyperlink{class_client}{Client}}* \mbox{\hyperlink{class_turret_a1ef991dc61c87bb1fecc3ce6c2b7d0c9}{getClient}}() \{ \textcolor{keywordflow}{return} this-\/>client.get(); \}}
+\DoxyCodeLine{100 }
+\DoxyCodeLine{106     \mbox{\hyperlink{class_camera}{Camera}}* \mbox{\hyperlink{class_turret_af708f2e32973976613c637f8710bc999}{getCamera}}() \{ \textcolor{keywordflow}{return} this-\/>camera.get(); \}}
+\DoxyCodeLine{107 }
+\DoxyCodeLine{113     \mbox{\hyperlink{class_command_handler}{CommandHandler}}* \mbox{\hyperlink{class_turret_a560779c884b627e9f3f5e44b5e17ce7f}{getCmdHandler}}() \{ \textcolor{keywordflow}{return} this-\/>cmdHandler.get(); \}}
+\DoxyCodeLine{114 }
+\DoxyCodeLine{120     \mbox{\hyperlink{class_setting_handler}{SettingHandler}}* \mbox{\hyperlink{class_turret_a21bf7b3620bbb9423e966a4044f9b899}{getSetHandler}}() \{ \textcolor{keywordflow}{return} this-\/>setHandler.get(); \}}
+\DoxyCodeLine{121 }
+\DoxyCodeLine{122     \textcolor{comment}{// DESTRUCTOR}}
+\DoxyCodeLine{126 \textcolor{comment}{}    \mbox{\hyperlink{class_turret_add5c91873b2baa27a3aa7a2a4c55e58c}{\string~Turret}}();}
+\DoxyCodeLine{127 }
+\DoxyCodeLine{128 \textcolor{keyword}{private}:}
+\DoxyCodeLine{129     std::unique\_ptr<Client> client; }
+\DoxyCodeLine{130     std::unique\_ptr<Camera> camera; }
+\DoxyCodeLine{131     std::vector<std::unique\_ptr<Motor>> motors; }
+\DoxyCodeLine{132     std::unique\_ptr<Trigger> trigger; }
+\DoxyCodeLine{133     std::unique\_ptr<CommandHandler> cmdHandler; }
+\DoxyCodeLine{134     std::unique\_ptr<SettingHandler> setHandler; }
+\DoxyCodeLine{135     std::unique\_ptr<ThreadsManager> tManager; }
+\DoxyCodeLine{136 \};}
+\DoxyCodeLine{137 }
+\DoxyCodeLine{138 \textcolor{preprocessor}{\#endif }\textcolor{comment}{// TURRET\_H}}
+
+\end{DoxyCode}

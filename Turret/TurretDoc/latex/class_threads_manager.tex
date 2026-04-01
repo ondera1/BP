@@ -1,0 +1,53 @@
+\hypertarget{class_threads_manager}{}\doxysection{Threads\+Manager Class Reference}
+\label{class_threads_manager}\index{ThreadsManager@{ThreadsManager}}
+
+
+Class responsible for managing threads.  
+
+
+
+
+{\ttfamily \#include $<$Threads\+Manager.\+h$>$}
+
+\doxysubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{class_threads_manager_a68258128f49f6e66c48f443cf61c2d86}\label{class_threads_manager_a68258128f49f6e66c48f443cf61c2d86}} 
+{\bfseries Threads\+Manager} ()=default
+\begin{DoxyCompactList}\small\item\em Constructs a new \mbox{\hyperlink{class_threads_manager}{Threads\+Manager}} object. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_threads_manager_a291c755de632d966f28c610892fd3d7b}{create\+Thread}} (void $\ast$($\ast$thread\+Function)(void $\ast$), void $\ast$arg)
+\begin{DoxyCompactList}\small\item\em Creates a new thread with the specified thread function and argument. \end{DoxyCompactList}\item 
+\mbox{\Hypertarget{class_threads_manager_a01d04a44f77eba9799e859a3a06e2cd2}\label{class_threads_manager_a01d04a44f77eba9799e859a3a06e2cd2}} 
+void {\bfseries join\+All\+Threads} ()
+\begin{DoxyCompactList}\small\item\em Joins all created threads. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Class responsible for managing threads. 
+
+This class provides functionality to create and join threads. 
+
+\doxysubsection{Member Function Documentation}
+\mbox{\Hypertarget{class_threads_manager_a291c755de632d966f28c610892fd3d7b}\label{class_threads_manager_a291c755de632d966f28c610892fd3d7b}} 
+\index{ThreadsManager@{ThreadsManager}!createThread@{createThread}}
+\index{createThread@{createThread}!ThreadsManager@{ThreadsManager}}
+\doxysubsubsection{\texorpdfstring{createThread()}{createThread()}}
+{\footnotesize\ttfamily void Threads\+Manager\+::create\+Thread (\begin{DoxyParamCaption}\item[{void $\ast$($\ast$)(void $\ast$)}]{thread\+Function,  }\item[{void $\ast$}]{arg }\end{DoxyParamCaption})}
+
+
+
+Creates a new thread with the specified thread function and argument. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em thread\+Function} & Pointer to the function to be executed by the thread. \\
+\hline
+{\em arg} & Pointer to the argument to be passed to the thread function. \\
+\hline
+\end{DoxyParams}
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+Threads\+Manager.\+h\item 
+Threads\+Manager.\+cpp\end{DoxyCompactItemize}

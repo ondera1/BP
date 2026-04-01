@@ -1,0 +1,63 @@
+\hypertarget{class_dismissable}{}\doxysection{Dismissable Class Reference}
+\label{class_dismissable}\index{Dismissable@{Dismissable}}
+
+
+Interface representing an object that can be dismissed.  
+
+
+
+
+{\ttfamily \#include $<$Dismissable.\+h$>$}
+
+Inheritance diagram for Dismissable\+:\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[height=3.000000cm]{class_dismissable}
+\end{center}
+\end{figure}
+\doxysubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{class_dismissable_a8a76f68b5d5a3197a2c470d0e3422763}\label{class_dismissable_a8a76f68b5d5a3197a2c470d0e3422763}} 
+{\bfseries Dismissable} ()
+\begin{DoxyCompactList}\small\item\em Constructs a new \mbox{\hyperlink{class_dismissable}{Dismissable}} object with the loop flag set to true. \end{DoxyCompactList}\item 
+\mbox{\Hypertarget{class_dismissable_af0c07d9a4742232aa78d6af9ec8a292a}\label{class_dismissable_af0c07d9a4742232aa78d6af9ec8a292a}} 
+virtual void {\bfseries dismiss} ()
+\begin{DoxyCompactList}\small\item\em Dismisses the object by setting the loop flag to false. \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{class_dismissable_a778566bbdc8883e7df262d4bb45d0750}{should\+Continue}} () const
+\begin{DoxyCompactList}\small\item\em Checks if the object should continue its operation. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Public Attributes}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{class_dismissable_a3e5a3c849bf93d6db0bde3bc1aefbbd9}\label{class_dismissable_a3e5a3c849bf93d6db0bde3bc1aefbbd9}} 
+bool {\bfseries loop}
+\begin{DoxyCompactList}\small\item\em Flag indicating whether the object should continue. \end{DoxyCompactList}\item 
+\mbox{\Hypertarget{class_dismissable_ad0df5de7fcf3a99fe13ba8c4c52fe1db}\label{class_dismissable_ad0df5de7fcf3a99fe13ba8c4c52fe1db}} 
+std\+::mutex {\bfseries mutex}
+\begin{DoxyCompactList}\small\item\em Mutex to ensure thread safety. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Interface representing an object that can be dismissed. 
+
+This interface provides functionality to control the dismissal state of an object. It includes methods for dismissing the object and checking whether it should continue. 
+
+\doxysubsection{Member Function Documentation}
+\mbox{\Hypertarget{class_dismissable_a778566bbdc8883e7df262d4bb45d0750}\label{class_dismissable_a778566bbdc8883e7df262d4bb45d0750}} 
+\index{Dismissable@{Dismissable}!shouldContinue@{shouldContinue}}
+\index{shouldContinue@{shouldContinue}!Dismissable@{Dismissable}}
+\doxysubsubsection{\texorpdfstring{shouldContinue()}{shouldContinue()}}
+{\footnotesize\ttfamily bool Dismissable\+::should\+Continue (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Checks if the object should continue its operation. 
+
+\begin{DoxyReturn}{Returns}
+True if the object should continue, false otherwise. 
+\end{DoxyReturn}
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+Dismissable.\+h\end{DoxyCompactItemize}

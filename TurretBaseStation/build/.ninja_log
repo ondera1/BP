@@ -1,0 +1,20 @@
+# ninja log v5
+2	2067	1775054022934047084	CMakeFiles/baseStation.dir/BaseStation.cpp.o	369b4c28db542d1d
+3	2038	1775054022906047084	CMakeFiles/baseStation.dir/ServerObserver.cpp.o	985307cf98710dbb
+3	2071	1775054022938047084	CMakeFiles/baseStation.dir/main.cpp.o	ce3074d712eec1f8
+2	772	1775054021642047088	CMakeFiles/baseStation.dir/JoystickObserver.cpp.o	162cb360f90b8b9a
+2	2197	1775054023062047083	CMakeFiles/baseStation.dir/BaseStationBuilder.cpp.o	9a5cdaebbfe9a59d
+3	579	1775053948402047742	CMakeFiles/baseStation.dir/Joystick.cpp.o	c5eb9de41f604594
+2	1993	1775053949814047746	CMakeFiles/baseStation.dir/Display.cpp.o	217c91e4d426993b
+3	486	1775053948310047742	CMakeFiles/baseStation.dir/Subject.cpp.o	d45868457b160fae
+2	367	1775053948190047742	CMakeFiles/baseStation.dir/Include/ABE_ADCPi.cpp.o	1ff0fc68a3319d0e
+4	381	1775053948202047742	CMakeFiles/baseStation.dir/Utilities.cpp.o	79a282a09b9ef665
+4	208	1775053948030047741	CMakeFiles/baseStation.dir/ThreadsManager.cpp.o	83c5b0760315e8e8
+2	21	1775053947846047741	CMakeFiles/baseStation.dir/Director.cpp.o	b36a8db330b18438
+2	19	1775054385190046568	CMakeFiles/baseStation.dir/Director.cpp.o	227089ceb98f31a4
+4	171	1775054385346046567	CMakeFiles/baseStation.dir/ThreadsManager.cpp.o	141f60f560ff71f
+3	334	1775054385506046567	CMakeFiles/baseStation.dir/Include/ABE_ADCPi.cpp.o	71fa18539f310bd
+4	435	1775054385606046567	CMakeFiles/baseStation.dir/Utilities.cpp.o	bd877f9f42e8d5ec
+4	517	1775054385690046567	CMakeFiles/baseStation.dir/Subject.cpp.o	b2923a9b2eddcf0b
+3	600	1775054385774046567	CMakeFiles/baseStation.dir/Joystick.cpp.o	d9d75861f87ac6a3
+2	1975	1775054387146046564	CMakeFiles/baseStation.dir/Display.cpp.o	1f569d133142c76d

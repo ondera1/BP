@@ -1,0 +1,117 @@
+.TH "Camera" 3 "Sun Apr 28 2024" "Turret" \" -*- nroff -*-
+.ad l
+.nh
+.SH NAME
+Camera \- Class for controlling the Raspberry Pi camera module\&.  
+
+.SH SYNOPSIS
+.br
+.PP
+.PP
+\fC#include <Camera\&.h>\fP
+.PP
+Inherits \fBSubject\fP, and \fBDismissable\fP\&.
+.SS "Public Member Functions"
+
+.in +1c
+.ti -1c
+.RI "\fBCamera\fP ()"
+.br
+.RI "Constructs a new \fBCamera\fP object\&. "
+.ti -1c
+.RI "void * \fBcap_video\fP ()"
+.br
+.RI "Captures video using the camera\&. "
+.ti -1c
+.RI "std::vector< unsigned char > \fBget_img_buffer\fP ()"
+.br
+.RI "Gets the image buffer captured by the camera\&. "
+.ti -1c
+.RI "uint16_t \fBgetWidth\fP ()"
+.br
+.RI "Gets the width of image captured by the camera\&. "
+.ti -1c
+.RI "uint16_t \fBgetHeight\fP ()"
+.br
+.RI "Gets the height of image captured by the camera\&. "
+.in -1c
+.SS "Static Public Member Functions"
+
+.in +1c
+.ti -1c
+.RI "static void * \fBcap_videoStatic\fP (void *context)"
+.br
+.RI "Static method for capturing video (to be used with threads)\&. "
+.in -1c
+.SS "Additional Inherited Members"
+.SH "Detailed Description"
+.PP 
+Class for controlling the Raspberry Pi camera module\&. 
+
+This class provides functionality to capture video using the Raspberry Pi camera module\&. It inherits from \fBSubject\fP and \fBDismissable\fP classes\&. 
+.SH "Member Function Documentation"
+.PP 
+.SS "void * Camera::cap_video ()"
+
+.PP
+Captures video using the camera\&. 
+.PP
+\fBReturns\fP
+.RS 4
+A pointer to void\&. 
+.RE
+.PP
+
+.SS "void * Camera::cap_videoStatic (void * context)\fC [static]\fP"
+
+.PP
+Static method for capturing video (to be used with threads)\&. 
+.PP
+\fBParameters\fP
+.RS 4
+\fIcontext\fP A pointer to the \fBCamera\fP object\&. 
+.RE
+.PP
+\fBReturns\fP
+.RS 4
+A pointer to void\&. 
+.RE
+.PP
+
+.SS "std::vector< unsigned char > Camera::get_img_buffer ()\fC [inline]\fP"
+
+.PP
+Gets the image buffer captured by the camera\&. 
+.PP
+\fBReturns\fP
+.RS 4
+A vector containing the image buffer\&. 
+.RE
+.PP
+
+.SS "uint16_t Camera::getHeight ()\fC [inline]\fP"
+
+.PP
+Gets the height of image captured by the camera\&. 
+.PP
+\fBReturns\fP
+.RS 4
+uint16_t value of image height\&. 
+.RE
+.PP
+
+.SS "uint16_t Camera::getWidth ()\fC [inline]\fP"
+
+.PP
+Gets the width of image captured by the camera\&. 
+.PP
+\fBReturns\fP
+.RS 4
+uint16_t value of image width\&. 
+.RE
+.PP
+
+
+.SH "Author"
+.PP 
+Generated automatically by Doxygen for Turret from the source code\&.

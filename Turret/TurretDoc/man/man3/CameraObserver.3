@@ -1,0 +1,63 @@
+.TH "CameraObserver" 3 "Sun Apr 28 2024" "Turret" \" -*- nroff -*-
+.ad l
+.nh
+.SH NAME
+CameraObserver \- Class representing an observer for the \fBCamera\fP class\&.  
+
+.SH SYNOPSIS
+.br
+.PP
+.PP
+\fC#include <CameraObserver\&.h>\fP
+.PP
+Inherits \fBObserver\fP\&.
+.SS "Public Member Functions"
+
+.in +1c
+.ti -1c
+.RI "\fBCameraObserver\fP (\fBClient\fP *client)"
+.br
+.RI "Constructs a new \fBCameraObserver\fP object\&. "
+.ti -1c
+.RI "void \fBupdate\fP (\fBSubject\fP *subject) override"
+.br
+.RI "Updates the observer with information from the subject\&. "
+.in -1c
+.SS "Additional Inherited Members"
+.SH "Detailed Description"
+.PP 
+Class representing an observer for the \fBCamera\fP class\&. 
+
+This class implements the \fBObserver\fP interface and acts as an observer for changes in the \fBCamera\fP class\&. It is responsible for updating the associated client with information obtained from the camera\&. 
+.SH "Constructor & Destructor Documentation"
+.PP 
+.SS "CameraObserver::CameraObserver (\fBClient\fP * client)\fC [inline]\fP, \fC [explicit]\fP"
+
+.PP
+Constructs a new \fBCameraObserver\fP object\&. 
+.PP
+\fBParameters\fP
+.RS 4
+\fIclient\fP Pointer to the associated client\&. 
+.RE
+.PP
+
+.SH "Member Function Documentation"
+.PP 
+.SS "void CameraObserver::update (\fBSubject\fP * subject)\fC [override]\fP, \fC [virtual]\fP"
+
+.PP
+Updates the observer with information from the subject\&. 
+.PP
+\fBParameters\fP
+.RS 4
+\fIsubject\fP Pointer to the subject being observed\&. 
+.RE
+.PP
+
+.PP
+Implements \fBObserver\fP\&.
+
+.SH "Author"
+.PP 
+Generated automatically by Doxygen for Turret from the source code\&.
