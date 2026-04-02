@@ -1,0 +1,20 @@
+# build artefakty (CMake)
+build/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# IDE
+.vscode/
+.idea/
+
+# dočasné soubory
+*.o
+*.obj
+*.log
+*.tmp
+
+# OS
+.DS_Store
+Thumbs.db
