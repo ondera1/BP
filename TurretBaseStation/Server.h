@@ -19,6 +19,7 @@
 
 #include <sys/time.h>
 #include <ctime>
+#include "Client.h"
 
 
 /**
@@ -101,7 +102,7 @@ private:
     std::vector<char> cam_buffer; ///< Camera buffer for storing received data.
     std::vector<char> com_buffer; ///< Communication buffer for sending data.
     std::vector<char> set_buffer; ///< Set buffer for receiving settings data.
-    std::vector<Client> clients; ///< Vector of client structures.
+    std::vector<std::unique_ptr<Client>> clients; ///< Vector of client structures.
 };
 
 #endif //SERVER_H

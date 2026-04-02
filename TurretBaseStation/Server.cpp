@@ -48,7 +48,8 @@ void Server::createSocket(int port)
 
 void Server::createClient(std::string clientIP)
 {
-    Client c;
+    //Client c;
+    auto c = std::make_unique<Client>();
     struct sockaddr_in client_address;
 
     memset(&client_address, 0, sizeof(client_address));
@@ -56,23 +57,24 @@ void Server::createClient(std::string clientIP)
     client_address.sin_addr.s_addr = inet_addr(clientIP.c_str());
     client_address.sin_port = htons(CLIENT_CAM_PORT);
 
-    c.addresses.push_back(client_address);
+    c->addresses.push_back(client_address);
+
 
     memset(&client_address, 0, sizeof(client_address));
     client_address.sin_family = AF_INET;
     client_address.sin_addr.s_addr = inet_addr(clientIP.c_str());
     client_address.sin_port = htons(CLIENT_COM_PORT);
 
-    c.addresses.push_back(client_address);
+    c->addresses.push_back(client_address);
 
     memset(&client_address, 0, sizeof(client_address));
     client_address.sin_family = AF_INET;
     client_address.sin_addr.s_addr = inet_addr(clientIP.c_str());
     client_address.sin_port = htons(CLIENT_SET_PORT);
 
-    c.addresses.push_back(client_address);
+    c->addresses.push_back(client_address);
 
-    this->clients.push_back(c);
+    this->clients.push_back(std::move(c));
 }
 
 void* Server::receiveDataStatic(void* context)
@@ -135,7 +137,7 @@ void* Server::receiveData(int socketIndex)
 size_t Server::sendData(const char* data , int clientIndex , int socketIndex) 
 {
     size_t bytesSent{0};
-    if ((bytesSent = sendto(this->sockets[socketIndex], data, strlen(data), 0, (struct sockaddr*)&(this->clients[clientIndex].addresses[socketIndex]), sizeof(this->clients[clientIndex].addresses[socketIndex]))) < 0) 
+    if ((bytesSent = sendto(this->sockets[socketIndex], data, strlen(data), 0, (struct sockaddr*)&(this->clients[clientIndex]->addresses[socketIndex]), sizeof(this->clients[clientIndex]->addresses[socketIndex]))) < 0) 
     {
         perror("sendto");
         exit(EXIT_FAILURE);
@@ -146,7 +148,7 @@ size_t Server::sendData(const char* data , int clientIndex , int socketIndex)
 size_t Server::sendData(std::vector<char> data , int clientIndex , int socketIndex) 
 {
     size_t bytesSent{0};
-    if ((bytesSent = sendto(this->sockets[socketIndex], data.data(), data.size(), 0, (struct sockaddr*)&(this->clients[clientIndex].addresses[socketIndex]), sizeof(this->clients[clientIndex].addresses[socketIndex]))) < 0) 
+    if ((bytesSent = sendto(this->sockets[socketIndex], data.data(), data.size(), 0, (struct sockaddr*)&(this->clients[clientIndex]->addresses[socketIndex]), sizeof(this->clients[clientIndex]->addresses[socketIndex]))) < 0) 
     {
         perror("sendto");
         exit(EXIT_FAILURE);

@@ -40,7 +40,7 @@
 				{
 					"directoryIndex" : 0,
 					"id" : "baseStation::@6890427a1f51a3e7e1df",
-					"jsonFile" : "target-baseStation-Debug-8cb3191013cd4cee8077.json",
+					"jsonFile" : "target-baseStation-Debug-babd335cd327d45d3e2c.json",
 					"name" : "baseStation",
 					"projectIndex" : 0
 				}
@@ -50,7 +50,7 @@
 	"kind" : "codemodel",
 	"paths" : 
 	{
-		"build" : "/home/ondera1/BP/build",
+		"build" : "/home/ondera1/BP/TurretBaseStation/build",
 		"source" : "/home/ondera1/BP/TurretBaseStation"
 	},
 	"version" : 
